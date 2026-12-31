@@ -1,0 +1,2121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中学1・2年 社会完全マスター｜全25単元250問＋特設ドリル</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --surface-3: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --primary: #2563eb;
+    --primary-bg: #eff6ff;
+    --world: #2563eb;
+    --world-bg: #eff6ff;
+    --japan: #059669;
+    --japan-bg: #ecfdf5;
+    --hist: #d97706;
+    --hist-bg: #fffbeb;
+    --special: #7c3aed;
+    --special-bg: #f5f3ff;
+    --danger: #dc2626;
+    --danger-bg: #fef2f2;
+    --success: #16a34a;
+    --success-bg: #f0fdf4;
+    --warn: #d97706;
+    --warn-bg: #fffbeb;
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    --shadow-lg: 0 10px 28px rgba(15, 23, 42, 0.12);
+    --font-scale: 1;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-2: #334155;
+    --surface-3: #475569;
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-bg: rgba(59, 130, 246, 0.18);
+    --world-bg: rgba(59, 130, 246, 0.18);
+    --japan-bg: rgba(16, 185, 129, 0.18);
+    --hist-bg: rgba(245, 158, 11, 0.18);
+    --special-bg: rgba(139, 92, 246, 0.18);
+    --danger-bg: rgba(239, 68, 68, 0.18);
+    --success-bg: rgba(34, 197, 94, 0.18);
+    --warn-bg: rgba(245, 158, 11, 0.18);
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.5);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: calc(16px * var(--font-scale)); }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding-bottom: 84px;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  /* ヘッダー */
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .logo-badge {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--world), var(--japan), var(--hist));
+    color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0;
+  }
+  .nav-desktop { display: flex; gap: 4px; flex-wrap: wrap; }
+  .nav-btn {
+    border: none; background: transparent; color: var(--text-muted);
+    font-weight: 700; font-size: 0.88rem; padding: 8px 12px; border-radius: 10px;
+    cursor: pointer; transition: all 0.18s; display: flex; align-items: center; gap: 5px; font-family: inherit;
+  }
+  .nav-btn:hover { background: var(--surface-2); color: var(--text); }
+  .nav-btn.active { background: var(--primary-bg); color: var(--primary); }
+
+  .header-tools { display: flex; align-items: center; gap: 6px; }
+  .icon-btn {
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+    width: 34px; height: 34px; border-radius: 9px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; font-size: 1rem; transition: 0.15s;
+  }
+  .icon-btn:hover { border-color: var(--primary); }
+
+  /* モバイル下部ナビ */
+  .nav-mobile {
+    display: none; position: fixed; bottom: 0; left: 0; right: 0;
+    background: var(--surface); border-top: 1px solid var(--border); z-index: 100;
+    padding: 5px 4px calc(5px + env(safe-area-inset-bottom)); justify-content: space-around;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+  }
+  .nav-mobile .nav-btn {
+    flex-direction: column; font-size: 0.68rem; padding: 5px 4px; gap: 2px; flex: 1; justify-content: center;
+  }
+  .nav-mobile .nav-icon { font-size: 1.2rem; }
+
+  /* メイン */
+  main { max-width: 1120px; margin: 0 auto; padding: 20px 14px; }
+  .view { display: none; animation: fadeIn 0.22s ease; }
+  .view.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* 共通パーツ */
+  .card {
+    background: var(--surface); border-radius: var(--radius); padding: 20px;
+    box-shadow: var(--shadow); border: 1px solid var(--border); margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: 1.15rem; font-weight: 800; margin-bottom: 14px;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 10px 16px; border-radius: 11px; border: none; font-weight: 700;
+    font-size: 0.92rem; cursor: pointer; transition: all 0.15s; font-family: inherit;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover:not(:disabled) { filter: brightness(1.08); }
+  .btn-outline { background: var(--surface); color: var(--text); border: 1.5px solid var(--border); }
+  .btn-outline:hover:not(:disabled) { background: var(--surface-2); border-color: var(--primary); }
+  .btn-danger { background: var(--danger-bg); color: var(--danger); border: 1px solid rgba(220,38,38,0.3); }
+  .btn-success { background: var(--success); color: #fff; }
+  .btn-warn { background: var(--warn); color: #fff; }
+  .btn-special { background: var(--special); color: #fff; }
+  .btn-sm { padding: 6px 12px; font-size: 0.82rem; border-radius: 8px; }
+
+  .badge {
+    display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+    font-size: 0.74rem; font-weight: 800; white-space: nowrap;
+  }
+  .badge-world { background: var(--world-bg); color: var(--world); }
+  .badge-japan { background: var(--japan-bg); color: var(--japan); }
+  .badge-hist { background: var(--hist-bg); color: var(--hist); }
+  .badge-special { background: var(--special-bg); color: var(--special); }
+  .badge-master { background: var(--success-bg); color: var(--success); }
+  .badge-doing { background: var(--warn-bg); color: var(--warn); }
+  .badge-none { background: var(--surface-2); color: var(--text-muted); }
+
+  /* フォーム */
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .form-group label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin-bottom: 5px; }
+  select, input[type="text"], input[type="number"], textarea {
+    width: 100%; padding: 10px 13px; border-radius: 10px; border: 1.5px solid var(--border);
+    background: var(--surface); font-size: 0.94rem; font-family: inherit; color: var(--text); outline: none;
+  }
+  select:focus, input:focus, textarea:focus { border-color: var(--primary); }
+
+  .mode-toggle { display: flex; background: var(--surface-2); padding: 4px; border-radius: 11px; gap: 4px; }
+  .mode-toggle button {
+    flex: 1; border: none; background: transparent; padding: 8px 10px; border-radius: 8px;
+    font-weight: 700; font-size: 0.86rem; color: var(--text-muted); cursor: pointer; font-family: inherit;
+  }
+  .mode-toggle button.active { background: var(--surface); color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+
+  /* プログレスバー */
+  .progress-bar { height: 10px; background: var(--surface-3); border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; border-radius: 999px; transition: width 0.4s ease; }
+
+  /* ホーム */
+  .hero {
+    background: linear-gradient(135deg, #1d4ed8 0%, #059669 55%, #d97706 100%);
+    color: #fff; border-radius: var(--radius); padding: 22px; margin-bottom: 16px;
+    box-shadow: var(--shadow-lg); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .hero h1 { font-size: 1.35rem; font-weight: 900; margin-bottom: 4px; }
+  .hero p { font-size: 0.9rem; opacity: 0.94; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero-btns .btn { background: #fff; color: #1e3a8a; }
+  .hero-btns .btn-ghost { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.4); }
+
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .stat-card {
+    background: var(--surface); border-radius: var(--radius); padding: 15px;
+    border: 1px solid var(--border); box-shadow: var(--shadow); text-align: center;
+  }
+  .stat-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 700; }
+  .stat-value { font-size: 1.55rem; font-weight: 900; margin: 2px 0; }
+  .stat-sub { font-size: 0.75rem; color: var(--text-muted); }
+
+  .unit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+  .unit-item {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px; cursor: pointer; transition: 0.15s;
+  }
+  .unit-item:hover { border-color: var(--primary); transform: translateY(-1px); }
+  .unit-item-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .unit-name { font-weight: 800; font-size: 0.88rem; }
+
+  /* クイズ */
+  .quiz-q-text { font-size: 1.15rem; font-weight: 800; margin: 14px 0 18px; line-height: 1.65; }
+  .choices-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .choice-btn {
+    text-align: left; padding: 13px 16px; border-radius: 12px; border: 2px solid var(--border);
+    background: var(--surface); font-size: 0.98rem; font-weight: 700; color: var(--text);
+    cursor: pointer; transition: 0.15s; display: flex; align-items: center; gap: 12px; font-family: inherit;
+  }
+  .choice-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-bg); }
+  .choice-btn.correct { border-color: var(--success); background: var(--success-bg); color: var(--success); }
+  .choice-btn.wrong { border-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+  .choice-num {
+    width: 26px; height: 26px; border-radius: 7px; background: var(--surface-2);
+    display: inline-flex; align-items: center; justify-content: center; font-size: 0.82rem; flex-shrink: 0;
+  }
+  .feedback-box { margin-top: 16px; padding: 16px; border-radius: 12px; border: 1.5px solid var(--border); display: none; }
+  .feedback-box.show { display: block; animation: fadeIn 0.2s; }
+  .feedback-box.ok { background: var(--success-bg); border-color: var(--success); }
+  .feedback-box.ng { background: var(--danger-bg); border-color: var(--danger); }
+
+  /* 特設ドリルタブ */
+  .sub-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .sub-tab {
+    padding: 8px 14px; border-radius: 10px; border: 1.5px solid var(--border);
+    background: var(--surface); font-weight: 700; font-size: 0.86rem; cursor: pointer; color: var(--text-muted); font-family: inherit;
+  }
+  .sub-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  /* 地図記号SVG */
+  .map-sym-box {
+    width: 120px; height: 120px; margin: 12px auto; background: #fff; border-radius: 16px;
+    border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; padding: 12px;
+  }
+  .sym-catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+  .sym-card {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px; text-align: center;
+  }
+  .sym-card svg { width: 54px; height: 54px; background: #fff; border-radius: 8px; padding: 4px; }
+
+  /* 時代順並べ替え */
+  .sort-item {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border: 1.5px solid var(--border); margin-bottom: 8px;
+  }
+  .sort-btns { display: flex; gap: 4px; flex-shrink: 0; }
+
+  /* フラッシュカード */
+  .flashcard-scene { perspective: 1000px; max-width: 640px; margin: 16px auto; }
+  .flashcard {
+    width: 100%; min-height: 270px; position: relative; transform-style: preserve-3d;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); cursor: pointer;
+  }
+  .flashcard.flipped { transform: rotateY(180deg); }
+  .fc-face {
+    position: absolute; inset: 0; backface-visibility: hidden; background: var(--surface);
+    border-radius: 18px; border: 2px solid var(--border); box-shadow: var(--shadow-lg);
+    padding: 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  }
+  .fc-back { transform: rotateY(180deg); background: var(--surface-2); border-color: var(--primary); }
+
+  /* 赤シート＆比較表＆年表 */
+  .red-bar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    background: var(--danger-bg); border: 1.5px solid rgba(220,38,38,0.35); padding: 11px 16px; border-radius: 12px; margin-bottom: 14px;
+  }
+  .red-term { color: var(--danger); font-weight: 800; padding: 1px 5px; border-radius: 4px; cursor: pointer; transition: 0.15s; }
+  body.red-on .red-term { background: var(--danger); color: var(--danger); user-select: none; }
+  body.red-on .red-term.rev { background: var(--danger-bg); color: var(--danger); }
+
+  .comp-table-wrap { overflow-x: auto; margin-bottom: 16px; }
+  table.comp-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 560px; }
+  table.comp-table th, table.comp-table td {
+    border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top;
+  }
+  table.comp-table th { background: var(--surface-2); font-weight: 800; }
+
+  .tl-grid { display: grid; grid-template-columns: 110px 1fr 1fr; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+  .tl-head { font-weight: 800; background: var(--surface-2); padding: 10px; border-radius: 8px; }
+
+  /* モーダル */
+  .modal-overlay {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55);
+    display: none; align-items: center; justify-content: center; z-index: 200; padding: 16px;
+  }
+  .modal-overlay.show { display: flex; }
+  .modal-box { background: var(--surface); border-radius: var(--radius); padding: 22px; max-width: 440px; width: 100%; box-shadow: var(--shadow-lg); }
+
+  .toast {
+    position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%);
+    background: #0f172a; color: #fff; padding: 10px 18px; border-radius: 999px;
+    font-size: 0.86rem; font-weight: 700; z-index: 300; opacity: 0; pointer-events: none; transition: 0.25s;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(-6px); }
+
+  @media (max-width: 820px) {
+    .nav-desktop { display: none; }
+    .nav-mobile { display: flex; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .tl-grid { grid-template-columns: 1fr; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo" onclick="switchView('home')">
+      <div class="logo-badge">🌏</div>
+      <span>社会完全マスター</span>
+    </div>
+    <nav class="nav-desktop">
+      <button class="nav-btn active" data-view="home" onclick="switchView('home')">🏠 ホーム</button>
+      <button class="nav-btn" data-view="quiz" onclick="switchView('quiz')">✏️ 演習・模試</button>
+      <button class="nav-btn" data-view="special" onclick="switchView('special')">🎯 特設ドリル</button>
+      <button class="nav-btn" data-view="cards" onclick="switchView('cards')">🗂️ 暗記カード</button>
+      <button class="nav-btn" data-view="study" onclick="switchView('study')">📖 まとめ・年表</button>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="btn-sound" title="効果音 ON/OFF" onclick="toggleSound()">🔊</button>
+      <button class="icon-btn" id="btn-font" title="文字サイズ切替" onclick="cycleFontSize()">あ</button>
+      <button class="icon-btn" id="btn-theme" title="ダーク/ライト切替" onclick="toggleTheme()">🌙</button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-mobile">
+  <button class="nav-btn active" data-view="home" onclick="switchView('home')"><span class="nav-icon">🏠</span><span>ホーム</span></button>
+  <button class="nav-btn" data-view="quiz" onclick="switchView('quiz')"><span class="nav-icon">✏️</span><span>演習</span></button>
+  <button class="nav-btn" data-view="special" onclick="switchView('special')"><span class="nav-icon">🎯</span><span>特設</span></button>
+  <button class="nav-btn" data-view="cards" onclick="switchView('cards')"><span class="nav-icon">🗂️</span><span>カード</span></button>
+  <button class="nav-btn" data-view="study" onclick="switchView('study')"><span class="nav-icon">📖</span><span>まとめ</span></button>
+</nav>
+
+<main>
+  <!-- 1. ホーム（ダッシュボード） -->
+  <section id="view-home" class="view active">
+    <div class="hero">
+      <div>
+        <h1>中学1・2年 社会 全25単元・250問完全網羅</h1>
+        <p>世界地理・日本地理・歴史＋47都道府県・地図記号・時代並べ替え・時差計算までこれ1つで完結！</p>
+      </div>
+      <div class="hero-btns">
+        <button class="btn" onclick="quickStart('smart', 10)">🧠 スマート復習10問</button>
+        <button class="btn btn-ghost" onclick="quickStart('weak', 0)">🔥 弱点克服</button>
+        <button class="btn btn-ghost" onclick="quickStart('unlearned', 10)">🌱 未学習10問</button>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">全体習得率</div>
+        <div class="stat-value" id="st-mastery">0%</div>
+        <div class="stat-sub" id="st-mastery-sub">0 / 250 問</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">今日の目標</div>
+        <div class="stat-value" id="st-today">0 / 20</div>
+        <div class="stat-sub"><button class="btn btn-outline btn-sm" style="padding:2px 8px; font-size:0.72rem; margin-top:2px;" onclick="openGoalModal()">目標変更</button></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">連続学習日数</div>
+        <div class="stat-value" id="st-days">0日</div>
+        <div class="stat-sub" id="st-acc">累計正答率 0%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">苦手登録</div>
+        <div class="stat-value" id="st-weak" style="color:var(--danger);">0</div>
+        <div class="stat-sub">復習で克服しよう</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">📊 分野別 達成率</div>
+      <div id="home-field-bars" style="display:grid; gap:12px;"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <span>📚 全25単元 習熟度マップ（タップで即演習）</span>
+        <select id="home-unit-filter" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="renderHome()">
+          <option value="all">すべて表示</option>
+          <option value="world">🌏 世界地理（8単元）</option>
+          <option value="japan">🗾 日本地理（11単元）</option>
+          <option value="hist">🏯 歴史（6単元）</option>
+        </select>
+      </div>
+      <div class="unit-grid" id="home-unit-grid"></div>
+    </div>
+
+    <div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+      <div>
+        <div style="font-weight:800;">💾 学習データのバックアップ・管理</div>
+        <div style="font-size:0.82rem; color:var(--text-muted);">進捗・苦手・マイメモは自動保存されます。JSONでバックアップも可能です。</div>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn btn-outline btn-sm" onclick="exportJSON()">📤 エクスポート</button>
+        <button class="btn btn-outline btn-sm" onclick="document.getElementById('import-file').click()">📥 インポート</button>
+        <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importJSON(event)">
+        <button class="btn btn-danger btn-sm" onclick="openResetModal()">🗑️ リセット</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 演習・模擬テスト -->
+  <section id="view-quiz" class="view">
+    <div id="quiz-setup" class="card">
+      <div class="section-title">✏️ 演習・模擬テスト設定</div>
+      <div style="margin-bottom:14px;">
+        <label style="display:block; font-size:0.82rem; font-weight:700; color:var(--text-muted); margin-bottom:5px;">出題モード</label>
+        <div class="mode-toggle">
+          <button id="m-choice" class="active" onclick="setQuizMode('choice')">4択クイズ</button>
+          <button id="m-input" onclick="setQuizMode('input')">一問一答（入力＋自己採点）</button>
+          <button id="m-exam" onclick="setQuizMode('exam')">⏱️ 模擬テスト</button>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>出題範囲</label>
+          <select id="q-scope" onchange="updateQuizUnitSelect()">
+            <option value="all">全範囲ランダム（全250問）</option>
+            <option value="smart">🧠 スマート復習（正答率低・未復習優先）</option>
+            <option value="weak">🔥 弱点克服（間違い＋苦手マーク）</option>
+            <option value="unlearned">🌱 未学習のみ</option>
+            <option value="world">🌏 世界地理（8単元）</option>
+            <option value="japan">🗾 日本地理（11単元）</option>
+            <option value="hist">🏯 歴史（6単元）</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>単元で絞り込み</label>
+          <select id="q-unit"><option value="all">指定なし</option></select>
+        </div>
+        <div class="form-group">
+          <label>問題数</label>
+          <select id="q-count">
+            <option value="10">10問</option>
+            <option value="20">20問</option>
+            <option value="30">30問</option>
+            <option value="50">50問</option>
+            <option value="0">範囲すべて</option>
+          </select>
+        </div>
+      </div>
+      <div id="q-setup-err" style="color:var(--danger); font-weight:700; font-size:0.88rem; margin-bottom:10px; display:none;"></div>
+      <button class="btn btn-primary" style="width:100%; padding:13px;" onclick="startQuiz()">🚀 スタート！（ショートカット：1〜4 / Enter）</button>
+    </div>
+
+    <div id="quiz-play" class="card" style="display:none;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span id="qp-badge" class="badge badge-world">分野</span>
+          <span id="qp-unit" style="font-size:0.82rem; color:var(--text-muted); font-weight:700;"></span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span id="qp-timer" style="font-weight:800; color:var(--danger); display:none;">⏱️ 00:00</span>
+          <span id="qp-prog" style="font-weight:800;">1 / 10</span>
+          <button class="btn btn-outline btn-sm" onclick="abortQuiz()">中断</button>
+        </div>
+      </div>
+      <div class="progress-bar" style="height:7px; margin-bottom:12px;">
+        <div id="qp-bar" class="progress-fill" style="width:10%; background:var(--primary);"></div>
+      </div>
+
+      <div id="qp-text" class="quiz-q-text"></div>
+      <div id="qp-choices" class="choices-grid"></div>
+
+      <div id="qp-input-area" style="display:none; flex-direction:column; gap:10px;">
+        <div style="display:flex; gap:8px;">
+          <input type="text" id="qa-input" placeholder="漢字またはひらがなで入力（空欄でも可）" autocomplete="off">
+          <button class="btn btn-outline btn-sm" onclick="showQaHint()" style="white-space:nowrap;">💡 1文字ヒント</button>
+        </div>
+        <div id="qa-hint-text" style="font-size:0.85rem; color:var(--warn); font-weight:700; display:none;"></div>
+        <button class="btn btn-primary" id="qa-submit-btn" onclick="submitQaInput()">判定する（Enter）</button>
+        <div id="qa-self-box" style="display:none; background:var(--surface-2); padding:14px; border-radius:12px;">
+          <div style="font-size:0.82rem; color:var(--text-muted); font-weight:700;">正解：</div>
+          <div id="qa-ans-show" style="font-size:1.25rem; font-weight:900; color:var(--primary); margin:4px 0 10px;"></div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-success" style="flex:1;" onclick="gradeQaManual(true)">⭕ 正解にした</button>
+            <button class="btn btn-danger" style="flex:1;" onclick="gradeQaManual(false)">❌ 間違えた</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="qp-fb" class="feedback-box">
+        <div id="fb-title" style="font-weight:900; font-size:1.05rem; margin-bottom:6px;"></div>
+        <div id="fb-exp" style="font-size:0.92rem; margin-bottom:10px;"></div>
+        <div style="margin-bottom:10px;">
+          <input type="text" id="fb-memo" placeholder="📝 この問題のマイメモを保存（自動保存）" style="font-size:0.84rem; padding:7px 10px;" oninput="saveCurrentMemo()">
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <button id="fb-weak-btn" class="btn btn-outline btn-sm" onclick="toggleCurrentWeak()">☆ 苦手登録</button>
+          <button id="fb-next-btn" class="btn btn-primary" onclick="nextQuestion()">次の問題へ →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="quiz-result" class="card" style="display:none;">
+      <div style="text-align:center; padding:12px 0;">
+        <div id="res-rank" style="width:78px; height:78px; border-radius:50%; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; font-size:2.2rem; font-weight:900; color:#fff; background:linear-gradient(135deg,var(--primary),var(--special));">S</div>
+        <h2 id="res-score" style="font-size:1.4rem; font-weight:900;"></h2>
+        <p id="res-msg" style="color:var(--text-muted); margin:4px 0 16px;"></p>
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:8px;">
+          <button id="res-retry-btn" class="btn btn-warn" onclick="retryWrong()" style="display:none;">🔥 間違えた問題だけ再挑戦</button>
+          <button class="btn btn-primary" onclick="resetQuizUI()">もう一度設定する</button>
+          <button class="btn btn-outline" onclick="switchView('home')">ホームへ</button>
+        </div>
+      </div>
+      <div id="res-unit-chart" style="margin-top:18px;"></div>
+      <div id="res-wrong-list" style="margin-top:18px;"></div>
+    </div>
+  </section>
+
+  <!-- 3. 特設トレーニング（4種） -->
+  <section id="view-special" class="view">
+    <div class="sub-tabs">
+      <button class="sub-tab active" data-sp="pref" onclick="switchSpecial('pref')">🗾 47都道府県</button>
+      <button class="sub-tab" data-sp="map" onclick="switchSpecial('map')">🗺️ 地図記号SVG</button>
+      <button class="sub-tab" data-sp="sort" onclick="switchSpecial('sort')">⏳ 時代順並べ替え</button>
+      <button class="sub-tab" data-sp="time" onclick="switchSpecial('time')">🕒 時差計算ドリル</button>
+    </div>
+
+    <!-- 特設1: 47都道府県 -->
+    <div id="sp-pref" class="card">
+      <div class="section-title">🗾 都道府県・県庁所在地マスター（全47都道府県）</div>
+      <div class="form-grid" style="margin-bottom:12px;">
+        <div class="form-group">
+          <label>地方で絞り込み</label>
+          <select id="pref-region" onchange="nextPrefQ()">
+            <option value="all">全国ランダム（47都道府県）</option>
+            <option value="北海道・東北">北海道・東北</option>
+            <option value="関東">関東</option>
+            <option value="中部">中部</option>
+            <option value="近畿">近畿</option>
+            <option value="中国・四国">中国・四国</option>
+            <option value="九州・沖縄">九州・沖縄</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>出題方向</label>
+          <select id="pref-dir" onchange="nextPrefQ()">
+            <option value="p2c">都道府県名 → 県庁所在地</option>
+            <option value="c2p">県庁所在地 → 都道府県名</option>
+          </select>
+        </div>
+      </div>
+      <div id="pref-q" class="quiz-q-text" style="margin-top:8px;"></div>
+      <div id="pref-hint" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:12px;"></div>
+      <div id="pref-choices" class="choices-grid"></div>
+      <div id="pref-fb" class="feedback-box"></div>
+    </div>
+
+    <!-- 特設2: 地図記号 -->
+    <div id="sp-map" class="card" style="display:none;">
+      <div class="section-title">
+        <span>🗺️ 地図記号ビジュアルクイズ（全22種）</span>
+        <div class="mode-toggle" style="width:200px;">
+          <button id="map-m-q" class="active" onclick="setMapMode('quiz')">クイズ</button>
+          <button id="map-m-c" onclick="setMapMode('catalog')">図鑑一覧</button>
+        </div>
+      </div>
+      <div id="map-quiz-area">
+        <div class="map-sym-box" id="map-svg-target"></div>
+        <div style="text-align:center; font-weight:800; margin-bottom:12px;">この地図記号は何を表しているか？</div>
+        <div id="map-choices" class="choices-grid"></div>
+        <div id="map-fb" class="feedback-box"></div>
+      </div>
+      <div id="map-catalog-area" style="display:none;">
+        <div class="sym-catalog" id="map-catalog-grid"></div>
+      </div>
+    </div>
+
+    <!-- 特設3: 時代順並べ替え -->
+    <div id="sp-sort" class="card" style="display:none;">
+      <div class="section-title">⏳ 歴史・時代順並べ替えクイズ</div>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:12px;">以下の4つの出来事を、<strong>古い順（上から1→4）</strong>に並べ替えて判定しよう！</p>
+      <div id="sort-list"></div>
+      <div style="display:flex; gap:10px; margin-top:12px;">
+        <button class="btn btn-primary" id="sort-check-btn" onclick="checkSortAnswer()">判定する</button>
+        <button class="btn btn-outline" onclick="newSortQuestion()">次の問題へ →</button>
+      </div>
+      <div id="sort-fb" class="feedback-box"></div>
+    </div>
+
+    <!-- 特設4: 時差計算ランダムドリル -->
+    <div id="sp-time" class="card" style="display:none;">
+      <div class="section-title">🕒 時差計算ランダムドリル（途中式解説付き）</div>
+      <div id="time-q" class="quiz-q-text" style="margin-top:6px;"></div>
+      <div id="time-note" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:12px;"></div>
+      <div id="time-choices" class="choices-grid"></div>
+      <div id="time-fb" class="feedback-box"></div>
+    </div>
+  </section>
+
+  <!-- 4. 暗記カード -->
+  <section id="view-cards" class="view">
+    <div class="card">
+      <div class="section-title">🗂️ 暗記カード（フラッシュカード）</div>
+      <div class="form-grid" style="margin-bottom:8px;">
+        <div class="form-group">
+          <label>分野・条件</label>
+          <select id="fc-scope" onchange="updateFcUnits(); initFlashcards();">
+            <option value="all">全範囲（250問）</option>
+            <option value="weak">🔥 苦手登録のみ</option>
+            <option value="unlearned">🌱 未習得のみ</option>
+            <option value="world">🌏 世界地理</option>
+            <option value="japan">🗾 日本地理</option>
+            <option value="hist">🏯 歴史</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>単元</label>
+          <select id="fc-unit" onchange="initFlashcards()"><option value="all">すべて</option></select>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.86rem; font-weight:700; color:var(--text-muted);">
+        <span id="fc-count">残り 0 枚</span>
+        <button class="btn btn-outline btn-sm" onclick="shuffleFc()">🔀 シャッフル</button>
+      </div>
+    </div>
+
+    <div id="fc-empty" class="card" style="display:none; text-align:center; padding:36px;">
+      <div style="font-size:2.2rem;">🎉</div>
+      <div style="font-weight:900; font-size:1.1rem; margin:6px 0;">すべてのカードを周回完了！</div>
+      <button class="btn btn-primary btn-sm" onclick="initFlashcards()">最初からやり直す</button>
+    </div>
+
+    <div id="fc-wrap">
+      <div class="flashcard-scene">
+        <div class="flashcard" id="flashcard" onclick="flipFc()">
+          <div class="fc-face">
+            <span id="fc-badge" class="badge badge-world" style="position:absolute; top:14px; left:16px;">分野</span>
+            <div id="fc-term" style="font-size:1.5rem; font-weight:900;"></div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:12px;">タップまたはSpaceキーで解説を表示</div>
+          </div>
+          <div class="fc-face fc-back">
+            <div id="fc-q-back" style="font-weight:800; color:var(--primary); margin-bottom:8px; font-size:0.95rem;"></div>
+            <div id="fc-exp-back" style="font-size:0.92rem; line-height:1.65;"></div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+        <button class="btn btn-warn" onclick="answerFc(false)">🔥 まだ（後ろへ回す）</button>
+        <button class="btn btn-success" onclick="answerFc(true)">✅ 覚えた！（完了）</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. まとめ・比較表・年表・検索 -->
+  <section id="view-study" class="view">
+    <div class="red-bar">
+      <div>
+        <div style="font-weight:800; color:var(--danger);">🔴 赤シート暗記モード</div>
+        <div style="font-size:0.8rem; color:var(--text-muted);">ONで重要語句を隠します。タップで1つずつ確認できます。</div>
+      </div>
+      <button id="red-btn" class="btn btn-danger btn-sm" onclick="toggleRedSheet()">赤シート：OFF</button>
+    </div>
+
+    <div class="sub-tabs">
+      <button class="sub-tab active" data-st="comp" onclick="switchStudy('comp')">📊 重要比較表</button>
+      <button class="sub-tab" data-st="summary" onclick="switchStudy('summary')">📘 全25単元まとめ</button>
+      <button class="sub-tab" data-st="timeline" onclick="switchStudy('timeline')">⏳ 日本×世界 対比年表</button>
+      <button class="sub-tab" data-st="search" onclick="switchStudy('search')">🔍 用語検索＆マイメモ</button>
+    </div>
+
+    <div id="st-comp"></div>
+    <div id="st-summary" style="display:none;">
+      <select id="sum-filter" style="margin-bottom:12px;" onchange="renderSummary()">
+        <option value="all">すべての分野</option>
+        <option value="world">🌏 世界地理</option>
+        <option value="japan">🗾 日本地理</option>
+        <option value="hist">🏯 歴史</option>
+      </select>
+      <div id="sum-list"></div>
+    </div>
+    <div id="st-timeline" style="display:none;">
+      <div class="card">
+        <div class="section-title">
+          <span>⏳ 日本史 × 世界史 対比年表</span>
+          <select id="tl-era-filter" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="renderTimeline()">
+            <option value="all">全時代</option>
+            <option value="古代">古代（〜平安）</option>
+            <option value="中世">中世（鎌倉・室町）</option>
+            <option value="近世">近世（安土桃山・江戸）</option>
+            <option value="幕末">開国・幕末</option>
+          </select>
+        </div>
+        <div class="tl-grid tl-head"><div>年代・時代</div><div>🇯🇵 日本の出来事</div><div>🌍 世界の動き</div></div>
+        <div id="tl-body"></div>
+      </div>
+    </div>
+    <div id="st-search" style="display:none;">
+      <div class="card">
+        <input type="text" id="search-box" placeholder="キーワード検索（例：時差、シラス、大化の改新、参勤交代、ペリー...）" oninput="runSearch()">
+        <div id="search-meta" style="font-size:0.82rem; color:var(--text-muted); margin-top:6px; font-weight:700;"></div>
+      </div>
+      <div id="search-list"></div>
+    </div>
+  </section>
+</main>
+
+<!-- モーダル類 -->
+<div id="reset-modal" class="modal-overlay">
+  <div class="modal-box">
+    <h3 style="margin-bottom:8px;">学習データをリセットしますか？</h3>
+    <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:16px;">習得状況・正答履歴・苦手リスト・マイメモがすべて初期化されます。</p>
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button class="btn btn-outline btn-sm" onclick="closeModal('reset-modal')">キャンセル</button>
+      <button class="btn btn-danger btn-sm" onclick="confirmReset()">リセットする</button>
+    </div>
+  </div>
+</div>
+
+<div id="goal-modal" class="modal-overlay">
+  <div class="modal-box">
+    <h3 style="margin-bottom:8px;">今日の目標問題数を設定</h3>
+    <input type="number" id="goal-input" min="5" max="200" step="5" value="20" style="margin-bottom:14px;">
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button class="btn btn-outline btn-sm" onclick="closeModal('goal-modal')">キャンセル</button>
+      <button class="btn btn-primary btn-sm" onclick="saveGoal()">保存</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+// =========================================================
+// 1. 分野・全25単元マスタ
+// =========================================================
+const FIELDS = {
+  world: { name: "世界地理", color: "var(--world)", badge: "badge-world", icon: "🌏" },
+  japan: { name: "日本地理", color: "var(--japan)", badge: "badge-japan", icon: "🗾" },
+  hist:  { name: "歴史",     color: "var(--hist)",  badge: "badge-hist",  icon: "🏯" }
+};
+
+const UNITS = [
+  // 世界地理 8単元
+  { id:"w1", f:"world", name:"1. 世界の姿と地球儀・地図" },
+  { id:"w2", f:"world", name:"2. 世界の気候と人々の生活" },
+  { id:"w3", f:"world", name:"3. アジア州" },
+  { id:"w4", f:"world", name:"4. ヨーロッパ州" },
+  { id:"w5", f:"world", name:"5. アフリカ州" },
+  { id:"w6", f:"world", name:"6. 北アメリカ州" },
+  { id:"w7", f:"world", name:"7. 南アメリカ州" },
+  { id:"w8", f:"world", name:"8. オセアニア州" },
+  // 日本地理 11単元
+  { id:"j1", f:"japan", name:"9. 日本の姿と領域・都道府県" },
+  { id:"j2", f:"japan", name:"10. 日本の地形と気候" },
+  { id:"j3", f:"japan", name:"11. 日本の人口・資源・産業・交通" },
+  { id:"j4", f:"japan", name:"12. 九州地方" },
+  { id:"j5", f:"japan", name:"13. 中国・四国地方" },
+  { id:"j6", f:"japan", name:"14. 近畿地方" },
+  { id:"j7", f:"japan", name:"15. 中部地方" },
+  { id:"j8", f:"japan", name:"16. 関東地方" },
+  { id:"j9", f:"japan", name:"17. 東北地方" },
+  { id:"j10",f:"japan", name:"18. 北海道地方" },
+  { id:"j11",f:"japan", name:"19. 身近な地域の調査と地形図" },
+  // 歴史 6単元
+  { id:"h1", f:"hist",  name:"20. 古代の日本①（文明〜飛鳥）" },
+  { id:"h2", f:"hist",  name:"21. 古代の日本②（奈良・平安）" },
+  { id:"h3", f:"hist",  name:"22. 中世の日本（鎌倉・室町）" },
+  { id:"h4", f:"hist",  name:"23. 近世の日本①（大航海〜桃山）" },
+  { id:"h5", f:"hist",  name:"24. 近世の日本②（江戸幕府・改革）" },
+  { id:"h6", f:"hist",  name:"25. 欧米の近代化と開国・幕末" }
+];
+
+// =========================================================
+// 2. 全25単元・250問データ [id, f, u, q, a, [別解/ひらがな], [4択], 解説]
+// =========================================================
+const RAW_Q = [
+  // --- w1: 世界の姿と地球儀・地図 ---
+  [1,"world","w1","六大陸のうち最も面積が大きい大陸は？","ユーラシア大陸",["ゆーらしあたいりく","ゆーらしあ"],["ユーラシア大陸","アフリカ大陸","北アメリカ大陸","南アメリカ大陸"],"アジア州とヨーロッパ州にまたがる世界最大の大陸です。"],
+  [2,"world","w1","三大洋は太平洋・大西洋とあと1つは？","インド洋",["いんどよう"],["インド洋","北極海","南極海","地中海"],"三大洋は太平洋・大西洋・インド洋で、太平洋が最大です。"],
+  [3,"world","w1","緯度0度で地球を南北に分ける線は？","赤道",["せきどう"],["赤道","本初子午線","日付変更線","北回帰線"],"赤道より北を北半球、南を南半球といいます。"],
+  [4,"world","w1","ロンドンを通る経度0度の経線を何というか？","本初子午線",["ほんしょしごせん"],["本初子午線","赤道","標準時子午線","日付変更線"],"本初子午線から東へ180度が東経、西へ180度が西経です。"],
+  [5,"world","w1","経度が何度ちがうと1時間の時差が生じるか？","15度",["15","じゅうごど"],["15度","10度","30度","45度"],"360度÷24時間＝15度です。"],
+  [6,"world","w1","角度が正しく航海図に使われるが、高緯度ほど面積が大きくゆがむ図法は？","メルカトル図法",["めるかとるずほう","めるかとる"],["メルカトル図法","正距方位図法","モルワイデ図法","グード図法"],"緯線と経線が直角に交わるため、等角航路が直線になります。"],
+  [7,"world","w1","中心からの距離と方位が正しく、航空図に使われる図法は？","正距方位図法",["せいきょほういずほう"],["正距方位図法","メルカトル図法","モルワイデ図法","サンソン図法"],"中心からの最短コース（大圏航路）が直線で表されます。"],
+  [8,"world","w1","スイスやモンゴルのように、海に面していない国を何というか？","内陸国",["ないりくこく"],["内陸国","島国","海洋国","緩衝国"],"周囲を他国に囲まれており、貿易は陸路や河川を利用します。"],
+  [9,"world","w1","経度180度付近に設定され、西から東へ越えると日付を1日戻す線は？","日付変更線",["ひづけへんこうせん"],["日付変更線","本初子午線","赤道","標準時子午線"],"島や国を分断しないように一部曲がって引かれています。"],
+  [10,"world","w1","川や山脈などの地形を利用した国境を何というか？","自然的国境",["しぜんてきこっきょう","しぜんこっきょう"],["自然的国境","人為的国境","領海線","等高線"],"アフリカなどに多い緯線・経線に沿った直線は「人為的国境」です。"],
+
+  // --- w2: 世界の気候と人々の生活 ---
+  [11,"world","w2","赤道付近に見られ、一年中高温でスコールが降る気候は？","熱帯雨林気候",["ねったいうりんきこう"],["熱帯雨林気候","サバナ気候","ステップ気候","地中海性気候"],"ジャングルが広がり、高床式の住居が見られます。"],
+  [12,"world","w2","熱帯のうち、雨季と乾季がはっきり分かれる気候は？","サバナ気候",["さばなきこう"],["サバナ気候","熱帯雨林気候","砂漠気候","西岸海洋性気候"],"背の高い草や疎林が広がり、野生動物が多く生息します。"],
+  [13,"world","w2","乾燥帯のうち、わずかに雨が降り短い草が生え、遊牧が行われる気候は？","ステップ気候",["すてっぷきこう"],["ステップ気候","砂漠気候","ツンドラ気候","氷雪気候"],"モンゴルなどでは移動式住居のゲルが使われます。"],
+  [14,"world","w2","温帯のうち、夏に乾燥し冬に雨が降り、オリーブやぶどうを栽培する気候は？","地中海性気候",["ちちゅうかいせいきこう"],["地中海性気候","西岸海洋性気候","温暖湿潤気候","亜寒帯"],"地中海沿岸に見られ、夏の乾燥に強い作物が育ちます。"],
+  [15,"world","w2","高緯度でも暖流と偏西風で冬も比較的温暖な気候は？","西岸海洋性気候",["せいがんかいようせいきこう"],["西岸海洋性気候","地中海性気候","温暖湿潤気候","冷帯"],"ヨーロッパ北西部のイギリスやフランスなどに見られます。"],
+  [16,"world","w2","冷帯（亜寒帯）に広がる針葉樹林の密林をロシア語で何というか？","タイガ",["たいが"],["タイガ","ツンドラ","セルバ","パンパ"],"シベリアやカナダ北部に広がり、林業が盛んです。"],
+  [17,"world","w2","寒帯のうち、夏だけ氷がとけてコケ類が生え、地下に永久凍土がある気候は？","ツンドラ気候",["つんどらきこう"],["ツンドラ気候","氷雪気候","冷帯","高山気候"],"トナカイの遊牧や高床式住居などの工夫が見られます。"],
+  [18,"world","w2","アンデス山脈など標高が高く、赤道付近でも一年中涼しい気候は？","高山気候",["こうざんきこう"],["高山気候","温帯","寒帯","サバナ気候"],"標高100mごとに気温は約0.6℃下がり、じゃがいもやリャマが育てられます。"],
+  [19,"world","w2","豚肉や飲酒が禁じられ、メッカに向かって礼拝する宗教は？","イスラム教",["いすらむきょう"],["イスラム教","キリスト教","仏教","ヒンドゥー教"],"聖典は『コーラン』で、断食月（ラマダン）があります。"],
+  [20,"world","w2","世界三大宗教はキリスト教・イスラム教とあと1つは？","仏教",["ぶっきょう"],["仏教","ヒンドゥー教","ユダヤ教","神道"],"仏教はインドで始まり、東南アジアや東アジアへ広まりました。"],
+
+  // --- w3: アジア州 ---
+  [21,"world","w3","アジアの気候に大きな影響を与え、季節によって風向きが変わる風は？","季節風",["きせつふう","もんすーん","モンスーン"],["季節風","偏西風","貿易風","やませ"],"夏の湿った季節風が雨をもたらし、稲作が盛んです。"],
+  [22,"world","w3","中国沿岸部に設けられ、外国企業を誘致して経済発展の原動力となった地域は？","経済特区",["けいざいとっく"],["経済特区","工業団地","自由貿易港","プランテーション"],"深圳などが代表例で、中国は「世界の工場」へ成長しました。"],
+  [23,"world","w3","東南アジアの10か国が加盟し、経済連携や地域の安定を目指す組織は？","ASEAN",["あせあん","東南アジア諸国連合"],["ASEAN","EU","OPEC","NAFTA"],"域内の関税撤廃を進め、工業化が急速に進んでいます。"],
+  [24,"world","w3","インド南部のバンガロールを中心に急成長している産業は？","ICT産業",["it産業","ＩＴ産業","情報通信技術産業"],["ICT産業","自動車産業","造船業","鉄鋼業"],"英語に堪能な理数系人材とアメリカとの時差を活かしています。"],
+  [25,"world","w3","インドで多くの人々が信仰し、牛を神聖視する民族宗教は？","ヒンドゥー教",["ひんどぅーきょう"],["ヒンドゥー教","イスラム教","仏教","キリスト教"],"牛肉を食べない食習慣があり、ガンジス川を聖なる川とします。"],
+  [26,"world","w3","西アジアのペルシャ湾岸に豊富に埋蔵されている地下資源は？","石油",["せきゆ","げんゆ","原油"],["石油","石炭","鉄鉱石","ウラン"],"サウジアラビアなど世界有数の産油国が集まっています。"],
+  [27,"world","w3","石油の生産量や価格を調整するため産油国が結成した組織の略称は？","OPEC",["おぺっく","石油輸出国機構"],["OPEC","ASEAN","EU","UN"],"西アジア諸国を中心に世界の石油市場に大きな影響力をもちます。"],
+  [28,"world","w3","中国で急速な人口増加を抑えるため1979年から約35年間実施された政策は？","一人っ子政策",["ひとりっこせいさく"],["一人っ子政策","改革開放政策","白豪主義","鎖国政策"],"現在は廃止されましたが、少子高齢化が課題となっています。"],
+  [29,"world","w3","東南アジアなどで、同じ田んぼで1年に2回米をつくる農業を何というか？","二期作",["にきさく"],["二期作","二毛作","輪作","焼畑農業"],"温暖で降水量が多い気候を活かしています。"],
+  [30,"world","w3","中央アジアのカザフスタンとウズベキスタンの間にある、灌漑で縮小した湖は？","アラル海",["あらるかい"],["アラル海","カスピ海","バイカル湖","ビクトリア湖"],"綿花栽培のための過度な取水により湖面が激減しました。"],
+
+  // --- w4: ヨーロッパ州 ---
+  [31,"world","w4","ヨーロッパ北西部の気候を温暖にしている暖流は？","北大西洋海流",["きたたいせいようかいりゅう"],["北大西洋海流","黒潮","メキシコ湾流","ペルー海流"],"北大西洋海流の上を吹く偏西風が暖かい空気を運びます。"],
+  [32,"world","w4","ヨーロッパ中部〜北部で広く行われる、穀物栽培と家畜飼育を組み合わせた農業は？","混合農業",["こんごうのうぎょう"],["混合農業","酪農","地中海式農業","企業的農業"],"小麦やライ麦・飼料作物と豚・牛の飼育を組み合わせます。"],
+  [33,"world","w4","ヨーロッパの多くの国が加盟し、人や物の自由な移動を進める統合体は？","EU",["いーゆー","ヨーロッパ連合"],["EU","ASEAN","NATO","OPEC"],"政治・経済の統合を進め、平和と発展を目指しています。"],
+  [34,"world","w4","EU加盟国の多くで導入されている共通通貨は？","ユーロ",["ゆーろ"],["ユーロ","ドル","ポンド","フラン"],"両替の手間や為替リスクが減り、域内貿易が活発になりました。"],
+  [35,"world","w4","ドイツ西部を流れ、ヨーロッパの物流の大動脈となっている国際河川は？","ライン川",["らいんがわ"],["ライン川","ドナウ川","セーヌ川","テムズ川"],"河口のロッテルダム港はヨーロッパ最大の貿易港です。"],
+  [36,"world","w4","デンマークやオランダなど冷涼な地域で盛んな、乳牛を育て乳製品を作る農業は？","酪農",["らくのう"],["酪農","混合農業","地中海式農業","放牧"],"チーズやバターなどが世界各地へ輸出されています。"],
+  [37,"world","w4","ノルウェーの海岸などに見られる、氷河に削られてできた深い入り江は？","フィヨルド",["ふぃよるど"],["フィヨルド","リアス海岸","カルデラ","三角州"],"切り立った崖と深い海が特徴で、観光資源にもなっています。"],
+  [38,"world","w4","フランス・ドイツ・イギリスなどが共同開発した大型旅客機メーカーは？","エアバス",["えあばす"],["エアバス","ボーイング","ルノー","ベンツ"],"国境を越えた国際分業（水平分業）の代表例です。"],
+  [39,"world","w4","ヨーロッパの南部（イタリア・スペインなど）の主な言語系統は？","ラテン系",["らてんけい"],["ラテン系","ゲルマン系","スラブ系","ウラル系"],"北部はゲルマン系（英語・ドイツ語）、東部はスラブ系（ロシア語など）です。"],
+  [40,"world","w4","ドイツ西部にあり、かつて石炭を背景に重工業が栄えた工業地域は？","ルール工業地域",["るーるこうぎょうちいき"],["ルール工業地域","京浜工業地帯","シリコンバレー","中京工業地帯"],"現在は環境産業や先端技術産業への転換が進んでいます。"],
+
+  // --- w5: アフリカ州 ---
+  [41,"world","w5","アフリカ北部に広がる世界最大の砂漠は？","サハラ砂漠",["さはらさばく"],["サハラ砂漠","ゴビ砂漠","ナミブ砂漠","カラハリ砂漠"],"サハラ砂漠を境に北はアラブ・イスラム文化圏、南は多様な民族文化が広がります。"],
+  [42,"world","w5","特定の農産物や鉱産資源の輸出に頼る、アフリカ諸国に多い経済構造は？","モノカルチャー経済",["ものかるちゃーけいざい"],["モノカルチャー経済","計画経済","多角化経済","市場経済"],"国際価格の変動や天候不良の影響を受けやすい課題があります。"],
+  [43,"world","w5","植民地時代に欧米資本が作った、カカオやコーヒーなどを栽培する大農園は？","プランテーション",["ぷらんてーしょん"],["プランテーション","コルホーズ","キブツ","エステート"],"安価な現地労働力を使い、輸出向けの商品作物を単一栽培します。"],
+  [44,"world","w5","スマートフォンやEVに不可欠で、アフリカ南部に豊富に産出する希少金属は？","レアメタル",["れあめたる","希少金属"],["レアメタル","鉄鉱石","石炭","ボーキサイト"],"南アフリカ共和国やコンゴ民主共和国などが主要な産地です。"],
+  [45,"world","w5","サハラ砂漠の南縁（サヘル地域）で、過放牧や森林伐採により深刻化している問題は？","砂漠化",["さばくか"],["砂漠化","酸性雨","海洋汚染","ヒートアイランド"],"干ばつと人口増加が重なり、農地や牧草地が失われています。"],
+  [46,"world","w5","アフリカに直線的な国境線が多い主な理由は？","欧米の植民地支配",["植民地支配","しょくみんちしはい"],["欧米の植民地支配","砂漠が多いから","地震が多いから","川が直線だから"],"民族の分布を無視して列強が分割したため、独立後に民族紛争の原因となりました。"],
+  [47,"world","w5","開発途上国の生産者から適正な価格で商品を買い取り、自立を支援する貿易は？","フェアトレード",["ふぇあとれーど","公正貿易"],["フェアトレード","自由貿易","保護貿易","中継貿易"],"コーヒーやカカオ、綿花などで広がっています。"],
+  [48,"world","w5","南アフリカ共和国で1990年代まで行われていた人種隔離政策を何というか？","アパルトヘイト",["あぱるとへいと"],["アパルトヘイト","白豪主義","カースト制度","鎖国"],"ネルソン・マンデラらの運動により撤廃されました。"],
+  [49,"world","w5","アフリカ東部を南北に走り、世界最長級の長さをもつ大河は？","ナイル川",["ないるがわ"],["ナイル川","アマゾン川","コンゴ川","ニジェール川"],"エジプト文明をはぐくみ、地中海へ注ぎます。"],
+  [50,"world","w5","アフリカ大陸の経済成長に伴い、近年とくにインフラ投資を強めているアジアの国は？","中国",["ちゅうごく"],["中国","日本","インド","韓国"],"資源確保と市場開拓のため、鉄道や港湾の建設を進めています。"],
+
+  // --- w6: 北アメリカ州 ---
+  [51,"world","w6","北アメリカ大陸の西部を南北に連なる険しい山脈は？","ロッキー山脈",["ろっきーさんみゃく"],["ロッキー山脈","アパラチア山脈","アンデス山脈","アルプス山脈"],"東部のなだらかな山脈はアパラチア山脈です。"],
+  [52,"world","w6","アメリカの農業に見られる、気候や土壌に最も合った作物を大規模に作る方式は？","適地適作",["てきちてきさく"],["適地適作","二毛作","近郊農業","焼畑農業"],"西経100度線を境に東はトウモロコシ・綿花、西は小麦・放牧が盛んです。"],
+  [53,"world","w6","アメリカ南部〜西部の北緯37度以南で、先端産業が発達した地域は？","サンベルト",["さんべると"],["サンベルト","ラストベルト","太平洋ベルト","コーンベルト"],"温暖な気候と安い地価を背景に、航空宇宙やICT産業が集まりました。"],
+  [54,"world","w6","カリフォルニア州サンフランシスコ郊外にあり、世界的なIT企業が集積する地域は？","シリコンバレー",["しりこんばれー"],["シリコンバレー","デトロイト","シアトル","ヒューストン"],"スタンフォード大学を中心に研究開発と起業が盛んです。"],
+  [55,"world","w6","世界中に子会社や工場をもち、国境を越えて活動する大企業を何というか？","多国籍企業",["たこくせききぎょう"],["多国籍企業","中小企業","公営企業","ベンチャー企業"],"自動車・IT・食品などアメリカ発の多国籍企業が世界市場をリードします。"],
+  [56,"world","w6","アメリカで近年人口が急増している、メキシコなど中南米出身のスペイン語系住民は？","ヒスパニック",["ひすぱにっく"],["ヒスパニック","アングロサクソン","イヌイット","マオリ"],"アメリカ国内で最大の少数派グループとなっています。"],
+  [57,"world","w6","アメリカ合衆国の中央部を南へ流れ、メキシコ湾に注ぐ大河は？","ミシシッピ川",["みししっぴがわ"],["ミシシッピ川","アマゾン川","コロラド川","セントローレンス川"],"肥沃な平野をつくり、穀物の輸送ルートにもなっています。"],
+  [58,"world","w6","五大湖周辺にあり、かつて「世界の自動車の都」と呼ばれた都市は？","デトロイト",["でとろいと"],["デトロイト","ニューヨーク","ロサンゼルス","シアトル"],"自動車産業の衰退で人口が減少し、産業再生が課題となっています。"],
+  [59,"world","w6","アメリカの大規模農業で、種まきから加工・流通まで一貫して行う巨大企業を何というか？","アグリビジネス",["あぐりびじねす"],["アグリビジネス","プランテーション","フェアトレード","エコタウン"],"穀物メジャーと呼ばれる企業が世界の食料市場に強い影響力をもちます。"],
+  [60,"world","w6","アメリカ・カナダ・メキシコの3か国が結んでいる自由貿易協定（旧NAFTA）は？","USMCA",["ゆーえすえむしーえー","NAFTA"],["USMCA","EU","ASEAN","TPP"],"北米域内での関税撤廃と自動車部品の現地調達率などを定めています。"],
+
+  // --- w7: 南アメリカ州 ---
+  [61,"world","w7","南アメリカ大陸の西岸を南北に走る、標高の高い大山脈は？","アンデス山脈",["あんですさんみゃく"],["アンデス山脈","ロッキー山脈","ヒマラヤ山脈","アルプス山脈"],"環太平洋造山帯に属し、火山や地震が多い地域です。"],
+  [62,"world","w7","ブラジル北部を流れ、流域面積が世界最大の河川は？","アマゾン川",["あまぞんがわ"],["アマゾン川","ナイル川","ミシシッピ川","ラプラタ川"],"流域には広大な熱帯雨林（セルバ）が広がっています。"],
+  [63,"world","w7","アマゾン川流域の熱帯雨林を現地で何と呼ぶか？","セルバ",["せるば"],["セルバ","パンパ","タイガ","サバナ"],"農地や牧場開発、道路建設による森林破壊が地球温暖化の原因と懸念されています。"],
+  [64,"world","w7","ブラジルでサトウキビから製造され、自動車の燃料として広く使われる植物由来燃料は？","バイオエタノール",["ばいおえたのーる","バイオ燃料"],["バイオエタノール","シェールガス","液化天然ガス","水素燃料"],"石油への依存を減らし、CO2排出削減にも役立っています。"],
+  [65,"world","w7","アルゼンチンに広がり、小麦栽培や牛の放牧が盛んな温帯草原を何というか？","パンパ",["ぱんぱ"],["パンパ","セルバ","ステップ","ツンドラ"],"肥沃な土壌を活かし、世界有数の穀物・牛肉の輸出地帯となっています。"],
+  [66,"world","w7","ブラジルが世界トップクラスの産出量・輸出量を誇る鉱産資源は？","鉄鉱石",["てっこうせき"],["鉄鉱石","石炭","ウラン","原油"],"カラジャス鉱山などで露天掘りされ、日本や中国へ輸出されます。"],
+  [67,"world","w7","15〜16世紀にアンデス山脈の高地で栄え、マチュピチュなどの遺跡を残した帝国は？","インカ帝国",["いんかていこく"],["インカ帝国","アステカ帝国","マヤ文明","ローマ帝国"],"スペインの征服により滅ぼされ、その後南米はスペイン・ポルトガルの植民地となりました。"],
+  [68,"world","w7","ブラジルで公用語となっているヨーロッパの言語は？","ポルトガル語",["ぽるとがるご"],["ポルトガル語","スペイン語","英語","フランス語"],"南米の多くの国はスペイン語ですが、ブラジルはポルトガル領だったためポルトガル語です。"],
+  [69,"world","w7","20世紀初頭から多くの日本人がコーヒー農園などで働くため移住し、現在世界最大の日系人社会がある国は？","ブラジル",["ぶらじる"],["ブラジル","ペルー","アルゼンチン","チリ"],"サンパウロなどには日本人街があり、日本と深い結びつきがあります。"],
+  [70,"world","w7","チリが世界第1位の産出量を誇る鉱産資源は？","銅",["どう","どうこうせき"],["銅","鉄鉱石","原油","ダイヤモンド"],"アンデス山脈の鉱山で採掘され、日本にも多く輸入されています。"],
+
+  // --- w8: オセアニア州 ---
+  [71,"world","w8","オーストラリア北東岸に広がる世界最大のサンゴ礁地帯は？","グレートバリアリーフ",["ぐれーとばりありーふ"],["グレートバリアリーフ","フィヨルド","シラス台地","リアス海岸"],"世界自然遺産に登録されていますが、海水温上昇による白化現象が懸念されています。"],
+  [72,"world","w8","オーストラリア内陸部の乾燥地帯で、羊の放牧に利用される地下水源は？","掘り抜き井戸",["ほりぬきいど","だいさんせいぼんち"],["掘り抜き井戸","オアシス","カナート","ため池"],"大鑽井盆地（グレートアーテジアン盆地）の地下水をくみ上げています。"],
+  [73,"world","w8","オーストラリアで鉄鉱石や石炭を地表から大規模に採掘する方法は？","露天掘り",["ろてんぼり"],["露天掘り","坑内掘り","海底掘削","水圧破砕"],"大型重機で効率よく採掘でき、コストを抑えられます。"],
+  [74,"world","w8","オーストラリアがかつて白人以外の移民を制限していた政策を何というか？","白豪主義",["はくごうしゅぎ"],["白豪主義","アパルトヘイト","多文化主義","鎖国政策"],"1970年代に廃止され、現在はアジア系移民も多く受け入れる多文化主義へ転換しました。"],
+  [75,"world","w8","現在のオーストラリアが、さまざまな民族の文化を尊重し共存を目指す政策は？","多文化主義",["たぶんかしゅぎ"],["多文化主義","白豪主義","同化政策","保護主義"],"先住民アボリジニの権利回復も進められています。"],
+  [76,"world","w8","オーストラリアの最大の貿易相手地域はどこか？","アジア",["あじあ","中国・日本"],["アジア","ヨーロッパ","北アメリカ","アフリカ"],"かつてのイギリス中心から、現在は中国・日本などアジア諸国との結びつきが圧倒的です。"],
+  [77,"world","w8","オーストラリア大陸の先住民を何というか？","アボリジニ",["あぼりじに"],["アボリジニ","マオリ","イヌイット","アイヌ"],"聖地ウルル（エアーズロック）は現在登山が禁止され、文化が尊重されています。"],
+  [78,"world","w8","ニュージーランドの先住民を何というか？","マオリ",["まおり"],["マオリ","アボリジニ","イヌイット","インディオ"],"マオリ語は英語とともにニュージーランドの公用語です。"],
+  [79,"world","w8","オーストラリアの首都はどこか？","キャンベラ",["きゃんべら"],["キャンベラ","シドニー","メルボルン","パース"],"シドニーとメルボルンの対立を避けるため、中間に計画都市として造られました。"],
+  [80,"world","w8","太平洋の島国（ツバルやキリバスなど）で深刻化している地球規模の環境問題は？","海面上昇",["かいめんじょうしょう","地球温暖化"],["海面上昇","砂漠化","酸性雨","森林伐採"],"地球温暖化によりサンゴ礁の低い島々が水没する危機に直面しています。"],
+
+  // --- j1: 日本の姿と領域・都道府県 ---
+  [81,"japan","j1","国の主権が及ぶ領域は、領土・領空と沿岸から12海里の何か？","領海",["りょうかい"],["領海","排他的経済水域","公海","大陸棚"],"領海の上空が領空です。"],
+  [82,"japan","j1","沿岸から200海里以内で、水産資源や鉱産資源の権利が沿岸国に認められる水域は？","排他的経済水域",["はいたてきけいざいすいいき","EEZ","ｅｅｚ"],["排他的経済水域","領海","公海","接続水域"],"日本のEEZ面積は世界第6位と非常に広大です。"],
+  [83,"japan","j1","日本の最東端にある東京都の島は？","南鳥島",["みなみとりしま"],["南鳥島","沖ノ鳥島","択捉島","与那国島"],"北＝択捉島、南＝沖ノ鳥島、東＝南鳥島、西＝与那国島です。"],
+  [84,"japan","j1","日本の最南端にある東京都の島は？","沖ノ鳥島",["おきのとりしま"],["沖ノ鳥島","南鳥島","与那国島","石垣島"],"広大なEEZを守るため、波による浸食を防ぐ護岸工事が行われています。"],
+  [85,"japan","j1","日本の最西端にある沖縄県の島は？","与那国島",["よなぐにじま"],["与那国島","石垣島","宮古島","択捉島"],"台湾まで約110kmの距離にあります。"],
+  [86,"japan","j1","日本の標準時子午線（東経135度）が通る兵庫県内の都市は？","明石市",["あかしし","あかし"],["明石市","神戸市","姫路市","西宮市"],"東経135度なのでロンドン（0度）より9時間進んでいます。"],
+  [87,"japan","j1","太平洋側を南から北へ流れる暖流を何というか？","黒潮",["くろしお","日本海流"],["黒潮","親潮","対馬海流","リマン海流"],"別名は日本海流で、温暖な気候と豊かな魚をもたらします。"],
+  [88,"japan","j1","太平洋側を北から南へ流れる寒流を何というか？","親潮",["おやしお","千島海流"],["親潮","黒潮","対馬海流","リマン海流"],"黒潮とぶつかる三陸沖は「潮目」と呼ばれ世界有数の漁場です。"],
+  [89,"japan","j1","日本海側を南から北へ流れる暖流は？","対馬海流",["つしまかいりゅう"],["対馬海流","リマン海流","黒潮","親潮"],"冬の北西季節風に対馬海流が水蒸気を供給するため、日本海側は大雪になります。"],
+  [90,"japan","j1","日本の都道府県の中で最も面積が大きいのは？","北海道",["ほっかいどう"],["北海道","岩手県","福島県","長野県"],"最も面積が小さいのは香川県です。"],
+
+  // --- j2: 日本の地形と気候 ---
+  [91,"japan","j2","日本列島が属し、地震や火山活動が非常に活発な造山帯は？","環太平洋造山帯",["かんたいへいようぞうざんたい"],["環太平洋造山帯","アルプス・ヒマラヤ造山帯","安定陸塊","古期造山帯"],"複数のプレートがぶつかり合う境界に位置するため地震が多いです。"],
+  [92,"japan","j2","本州の中央部を南北に縦断する大きな地溝帯（大地溝帯）は？","フォッサマグナ",["ふぉっさまぐな"],["フォッサマグナ","中央構造線","日本海溝","奥羽山脈"],"西端は糸魚川静岡構造線で、火山や温泉が多く分布します。"],
+  [93,"japan","j2","飛騨・木曽・赤石の3つの山脈をまとめて何と呼ぶか？","日本アルプス",["にほんあるぷす"],["日本アルプス","奥羽山脈","中国山地","紀伊山地"],"標高3000m級の険しい山々が連なり、「日本の屋根」と呼ばれます。"],
+  [94,"japan","j2","川が山地から平野に出るところに土砂が扇状に積もってできる地形は？","扇状地",["せんじょうち"],["扇状地","三角州","リアス海岸","カルデラ"],"水はけがよく、甲府盆地などでは果樹園として利用されます。"],
+  [95,"japan","j2","川の河口に細かい土砂が積もってできる平坦な地形は？","三角州",["さんかくす","でるた","デルタ"],["三角州","扇状地","台地","盆地"],"広島市や大阪市など、多くの大都市が三角州の上に発達しました。"],
+  [96,"japan","j2","三陸海岸や志摩半島に見られる、入り江と岬が複雑に入り組んだ海岸は？","リアス海岸",["りあすかいがん"],["リアス海岸","フィヨルド","干潟","砂浜海岸"],"波が静かで水深が深く養殖業に適しますが、津波が高くなりやすい特徴もあります。"],
+  [97,"japan","j2","冬に北西の季節風の影響で降水量（雪）が多くなる日本の気候区分は？","日本海の気候",["にほんかいのきこう","日本海側の気候"],["日本海の気候","太平洋の気候","瀬戸内の気候","中央高地の気候"],"太平洋側は逆に夏に雨が多く、冬は乾燥して晴天が続きます。"],
+  [98,"japan","j2","中国山地と四国山地に挟まれ、一年中降水量が少なく温暖な気候区分は？","瀬戸内の気候",["せとうちのきこう"],["瀬戸内の気候","中央高地の気候","南西諸島の気候","太平洋の気候"],"雨が少ないため古くからため池が多く作られました。"],
+  [99,"japan","j2","長野県や山梨県など内陸部にあり、夏と冬、昼と夜の気温差が大きい気候区分は？","中央高地の気候",["ちゅうおうこうちのきこう","内陸の気候"],["中央高地の気候","北海道の気候","瀬戸内の気候","日本海の気候"],"標高が高いため夏も涼しく、高冷地農業が盛んです。"],
+  [100,"japan","j2","災害時の浸水予想区域や避難場所を示した地図を何というか？","ハザードマップ",["はざーどまっぷ","防災マップ"],["ハザードマップ","地形図","土地利用図","天気図"],"日頃から自宅周辺の危険箇所と避難経路を確認しておくことが大切です。"],
+
+  // --- j3: 日本の人口・資源・産業・交通 ---
+  [101,"japan","j3","65歳以上の割合が高まり、子どもの数が減り続ける日本の人口問題は？","少子高齢化",["しょうしこうれいか"],["少子高齢化","人口爆発","過密化","都市化"],"労働力不足や社会保障費の増大が大きな課題となっています。"],
+  [102,"japan","j3","農山村から若者が都市へ流出し、地域の生活維持が困難になる現象は？","過疎化",["かそか"],["過疎化","過密化","ヒートアイランド","空洞化"],"逆に大都市に人口が集中しすぎる問題は「過密」といいます。"],
+  [103,"japan","j3","日本の三大都市圏は、東京大都市圏・名古屋大都市圏とあと1つは？","大阪大都市圏",["おおさかだいとしけん","京阪神大都市圏"],["大阪大都市圏","札幌都市圏","福岡都市圏","仙台都市圏"],"日本の総人口の約半分が三大都市圏に集中しています。"],
+  [104,"japan","j3","日本のカロリーベースの食料自給率は近年およそ何％前後か？","約38%",["38","38%","約38"],["約38%","約65%","約80%","約15%"],"食生活の欧米化（肉・油脂・小麦の増加）により先進国で低水準です。"],
+  [105,"japan","j3","東京・名古屋・大阪・北九州を結ぶ、日本の工業地域が帯状に連なるエリアは？","太平洋ベルト",["たいへいようべると"],["太平洋ベルト","サンベルト","フォッサマグナ","中央構造線"],"原料の輸入や製品の輸出に便利な太平洋沿岸に集中しています。"],
+  [106,"japan","j3","現在の日本の発電量で最も大きな割合（約7割）を占める発電方法は？","火力発電",["かりょくはつでん"],["火力発電","水力発電","原子力発電","太陽光発電"],"LNG（液化天然ガス）や石炭を使い、CO2排出削減が課題です。"],
+  [107,"japan","j3","太陽光・風力・地熱・バイオマスなど、枯渇せず環境にやさしいエネルギーは？","再生可能エネルギー",["さいせいかのうえねるぎー"],["再生可能エネルギー","化石燃料","原子力エネルギー","シェールガス"],"エネルギー自給率向上と脱炭素社会に向けて導入が進んでいます。"],
+  [108,"japan","j3","日本企業が安い労働力を求めて海外に工場を移し、国内産業が衰える現象は？","産業の空洞化",["さんぎょうのくうどうか"],["産業の空洞化","過疎化","ストロー現象","ドーナツ化現象"],"国内の雇用減少や技術継承の課題が生じました。"],
+  [109,"japan","j3","大都市の近くで新鮮な野菜や花を栽培し、すぐ出荷する農業は？","近郊農業",["きんこうのうぎょう"],["近郊農業","促成栽培","抑制栽培","輪作"],"輸送費を抑え、鮮度の高い農産物を消費地へ届けます。"],
+  [110,"japan","j3","成田国際空港や関西国際空港など、24時間運用や国際線の拠点となる空港の役割は？","ハブ空港",["はぶくうこう","国際拠点空港"],["ハブ空港","地方空港","貨物港","特定重要港湾"],"ICなど軽くて高価な製品の航空輸送にも重要な役割を果たします。"],
+
+  // --- j4: 九州地方 ---
+  [111,"japan","j4","熊本県の阿蘇山などに見られる、火山の噴火でできた大きなくぼ地を何というか？","カルデラ",["かるでら"],["カルデラ","扇状地","リアス海岸","シラス台地"],"阿蘇山のカルデラ内には鉄道や住宅地、牧草地が広がっています。"],
+  [112,"japan","j4","鹿児島県・宮崎県に広がる、火山灰が積もった水はけのよい台地は？","シラス台地",["しらすだいち"],["シラス台地","関東ローム層","根釧台地","牧之原台地"],"稲作に向かないため、さつまいも・茶の栽培や豚・肉用牛の畜産が盛んです。"],
+  [113,"japan","j4","温暖な宮崎平野などでビニールハウスを使い、出荷時期を早める農業は？","促成栽培",["そくせいさいばい"],["促成栽培","抑制栽培","近郊農業","輪作"],"きゅうりやピーマンなどを冬〜春に出荷し高値で取引されます。"],
+  [114,"japan","j4","九州地方に半導体（IC）工場が多く集積していることから呼ばれる別名は？","シリコンアイランド",["しりこんあいらんど"],["シリコンアイランド","シリコンバレー","エコアイランド","バイオアイランド"],"豊富な水と空港整備を背景に、ICや自動車工場が進出しています。"],
+  [115,"japan","j4","北九州市がかつての公害を克服した経験を活かし、リサイクル産業を集めた事業は？","エコタウン事業",["えこたうんじぎょう","エコタウン"],["エコタウン事業","テクノポリス","ニュータウン","スマートシティ"],"環境モデル都市として国内外から注目されています。"],
+  [116,"japan","j4","熊本県水俣市で工場排水中のメチル水銀が原因で発生した四大公害病の1つは？","水俣病",["みなまたびょう"],["水俣病","イタイイタイ病","四日市ぜんそく","新潟水俣病"],"公害の教訓を活かし、環境保全と持続可能なまちづくりが進められています。"],
+  [117,"japan","j4","福岡県北九州市を中心に、1901年操業の官営八幡製鉄所から発展した工業地帯は？","北九州工業地帯",["きたきゅうしゅうこうぎょうちたい"],["北九州工業地帯","中京工業地帯","阪神工業地帯","京浜工業地帯"],"かつては筑豊炭田の石炭を背景に鉄鋼業で栄えました。"],
+  [118,"japan","j4","福岡県と佐賀県に広がり、筑後川の水を利用した九州最大の米どころは？","筑紫平野",["つくしへいや"],["筑紫平野","宮崎平野","熊本平野","石狩平野"],"クリーク（水路網）が張り巡らされ、米と麦の二毛作も行われます。"],
+  [119,"japan","j4","沖縄県で温暖な気候を活かして栽培される代表的な農作物は？","さとうきび",["さとうきび","パイナップル"],["さとうきび","りんご","てんさい","小麦"],"美しいサンゴ礁や独自の琉球文化を活かした観光業も主要産業です。"],
+  [120,"japan","j4","大分県の別府や熊本県の阿蘇など、九州で豊かな火山エネルギーを利用した発電は？","地熱発電",["ちねつはつでん"],["地熱発電","風力発電","潮力発電","原子力発電"],"天候に左右されず安定して発電できる再生可能エネルギーです。"],
+
+  // --- j5: 中国・四国地方 ---
+  [121,"japan","j5","瀬戸内海沿岸に多く見られる、石油精製工場と石油化学工場がパイプで結ばれた施設群は？","石油化学コンビナート",["せきゆかがくこんびなーと"],["石油化学コンビナート","鉄鋼コンビナート","工業団地","エコタウン"],"倉敷市（水島）や周南市などに立地しています。"],
+  [122,"japan","j5","本州と四国を結ぶ3ルートのうち、岡山県と香川県を結ぶ道路・鉄道併用橋は？","瀬戸大橋",["せとおおはし"],["瀬戸大橋","明石海峡大橋","しまなみ海道","関門橋"],"他に神戸・鳴門ルート（明石海峡大橋）と尾道・今治ルート（しまなみ海道）があります。"],
+  [123,"japan","j5","交通網の整備で、地方の人口や経済力が大都市に吸い取られてしまう現象は？","ストロー現象",["すとろーげんしょう"],["ストロー現象","ドーナツ化現象","ヒートアイランド","空洞化"],"本州四国連絡橋の開通により便利になった一方、関西圏への流出も課題となりました。"],
+  [124,"japan","j5","高知平野で黒潮の温暖な気候を活かして盛んな、なすやピーマンの栽培方法は？","促成栽培",["そくせいさいばい"],["促成栽培","抑制栽培","近郊農業","輪作"],"全国トップクラスの出荷量を誇ります。"],
+  [125,"japan","j5","鳥取県に見られ、らっきょうやながいもの栽培、観光地として有名な地形は？","鳥取砂丘",["とっとりさきゅう"],["鳥取砂丘","カルスト台地","シラス台地","リアス海岸"],"千代川が運んだ砂が日本海の風で吹き寄せられてできました。"],
+  [126,"japan","j5","広島湾や瀬戸内海で盛んな、いかだを使った代表的な養殖業は？","かき",["かき","牡蠣"],["かき","ほたて","うなぎ","こんぶ"],"広島県はかきの養殖生産量が全国1位です。"],
+  [127,"japan","j5","中国山地の山間部や四国山地で深刻化している人口問題は？","過疎化",["かそか"],["過疎化","過密化","ヒートアイランド","人口爆発"],"特産品開発や移住促進などの地域おこしが進められています。"],
+  [128,"japan","j5","愛媛県の宇和海沿岸やみかん栽培で有名な、斜面に階段状につくられた畑は？","段々畑",["だんだんばたけ"],["段々畑","輪中","棚田","干拓地"],"日当たりと水はけがよく、温州みかんの栽培に適しています。"],
+  [129,"japan","j5","山口県にある、石灰岩が雨水に溶けてできた日本最大級のカルスト台地は？","秋吉台",["あきよしだい"],["秋吉台","シラス台地","根釧台地","関東ローム層"],"地下には秋芳洞などの鍾乳洞が広がっています。"],
+  [130,"japan","j5","徳島県上勝町のように、地域の特産品（つまもの・葉っぱ等）を活かす取り組みを何というか？","地域おこし",["ちいきおこし","町おこし","村おこし"],["地域おこし","産業の空洞化","過疎化","ストロー現象"],"高齢者が活躍し、過疎地域の活性化モデルとして知られます。"],
+
+  // --- j6: 近畿地方 ---
+  [131,"japan","j6","滋賀県にあり、「近畿の水がめ」と呼ばれる日本最大の湖は？","琵琶湖",["びわこ"],["琵琶湖","霞ヶ浦","サロマ湖","猪苗代湖"],"京阪神の約1450万人の飲料水や工業用水を支えています。"],
+  [132,"japan","j6","大阪・京都・神戸を中心に形成された西日本最大の大都市圏は？","京阪神大都市圏",["けいはんしんだいとしけん","大阪大都市圏"],["京阪神大都市圏","中京大都市圏","東京大都市圏","北九州都市圏"],"商業の大阪、歴史文化の京都・奈良、国際貿易港の神戸からなります。"],
+  [133,"japan","j6","大阪湾岸に広がり、中小企業の高い技術力や鉄鋼・金属・化学が盛んな工業地帯は？","阪神工業地帯",["はんしんこうぎょうちたい"],["阪神工業地帯","中京工業地帯","京浜工業地帯","瀬戸内工業地域"],"東大阪市などには世界的な技術をもつ町工場が多く集まります。"],
+  [134,"japan","j6","京都市や奈良市で、建物の高さや看板の色を制限して守っているものは？","歴史的景観",["れきしてきけいかん","景観"],["歴史的景観","工業用地","干拓地","高層ビル群"],"古都保存法や景観条例により伝統的な町並みが保全されています。"],
+  [135,"japan","j6","高度経済成長期に大阪郊外（千里など）に建設された大規模な計画住宅地は？","ニュータウン",["にゅーたうん"],["ニュータウン","エコタウン","城下町","門前町"],"近年は住民の高齢化と施設の老朽化が課題となっています。"],
+  [136,"japan","j6","紀伊山地（奈良県吉野・三重県尾鷲など）の多雨な気候を活かして盛んな産業は？","林業",["りんぎょう"],["林業","酪農","稲作","石油化学工業"],"吉野すぎ・尾鷲ひのきなどのブランド木材が生産されます。"],
+  [137,"japan","j6","三重県の志摩半島（英虞湾など）のリアス海岸で盛んな養殖業は？","真珠",["しんじゅ","真珠の養殖"],["真珠","ほたて","さけ","こんぶ"],"御木本幸吉が世界で初めて真珠の養殖に成功しました。"],
+  [138,"japan","j6","和歌山県が全国1位の生産量を誇る果物は？","みかん",["みかん","うめ","梅"],["みかん","りんご","ぶどう","さくらんぼ"],"温暖な気候と斜面の畑を活かし、みかん・梅・柿の生産が盛んです。"],
+  [139,"japan","j6","琵琶湖の水質悪化（赤潮発生）を防ぐため、1970年代に滋賀県民が起こした運動は？","せっけん運動",["せっけんうんどう","粉せっけん運動"],["せっけん運動","エコタウン運動","地産地消運動","緑化運動"],"リンを含む合成洗剤の使用をやめ、琵琶湖条例の制定につながりました。"],
+  [140,"japan","j6","兵庫県淡路島と神戸市を結ぶ世界最大級のつり橋は？","明石海峡大橋",["あかしかいきょうおおはし"],["明石海峡大橋","瀬戸大橋","関門橋","レインボーブリッジ"],"近畿と四国を結ぶ重要な交通路です。"],
+
+  // --- j7: 中部地方 ---
+  [141,"japan","j7","中部地方は気候や地形の特徴から、北陸・中央高地とあと1つ何に分けられるか？","東海",["とうかい"],["東海","関東","近畿","瀬戸内"],"それぞれ日本海側・内陸・太平洋側の特色をもちます。"],
+  [142,"japan","j7","愛知県豊田市を中心に自動車工業が極めて盛んで、工業製品出荷額日本一の地域は？","中京工業地帯",["ちゅうきょうこうぎょうちたい"],["中京工業地帯","京浜工業地帯","阪神工業地帯","北九州工業地帯"],"輸送機械（自動車）の割合が非常に高いのが特徴です。"],
+  [143,"japan","j7","長野県野辺山原など中央高地の涼しい夏を活かし、レタスやキャベツを栽培する農業は？","抑制栽培",["よくせいさいばい","高冷地農業"],["抑制栽培","促成栽培","近郊農業","二期作"],"平地で夏野菜が出回りにくい時期に出荷できます。"],
+  [144,"japan","j7","山梨県の甲府盆地などの扇状地で盛んな農業は？","果樹栽培",["かじゅさいばい","ぶどう・もも"],["果樹栽培","稲作","酪農","茶の栽培"],"水はけのよさと昼夜の寒暖差を活かし、ぶどう・ももが全国1位です。"],
+  [145,"japan","j7","新潟県の越後平野で、信濃川の水と肥沃な土壌を活かして盛んな農業は？","稲作",["いなさく","米作り"],["稲作","畑作","酪農","果樹栽培"],"コシヒカリなどの銘柄米が生産される日本有数の穀倉地帯です。"],
+  [146,"japan","j7","静岡県（牧之原台地など）で生産が盛んな代表的な農作物は？","茶",["ちゃ","お茶","緑茶"],["茶","りんご","てんさい","じゃがいも"],"温暖な気候と水はけのよい台地が茶の栽培に適しています。"],
+  [147,"japan","j7","石川県の輪島塗や新潟県燕市の金属洋食器のように、地域の歴史と技術を受け継ぐ製品は？","伝統的工芸品",["でんとうてきこうげいひん"],["伝統的工芸品","先端技術製品","工業製品","特産農産物"],"北陸地方では冬場の副業から発展した伝統工業が多くあります。"],
+  [148,"japan","j7","岐阜県白川郷や富山県五箇山に見られる、豪雪に耐える急傾斜の屋根をもつ伝統家屋は？","合掌造り",["がっしょうづくり"],["合掌造り","寝殿造","書院造","高床住居"],"世界文化遺産に登録されています。"],
+  [149,"japan","j7","静岡県浜松市を中心に楽器やオートバイなどの工業が発達した地域は？","東海工業地域",["とうかいこうぎょうちいき"],["東海工業地域","北陸工業地域","瀬戸内工業地域","関東内陸工業地域"],"富士市周辺では豊富な湧水を活かした製紙・パルプ工業も盛んです。"],
+  [150,"japan","j7","岐阜県・愛知県・三重県にまたがり、かつて洪水から集落を守るために築かれた堤防の囲いは？","輪中",["わじゅう"],["輪中","段々畑","干拓地","クリーク"],"木曽三川（木曽川・長良川・揖斐川）の下流部に見られました。"],
+
+  // --- j8: 関東地方 ---
+  [151,"japan","j8","関東平野の台地をおおう、富士山などの火山灰が積もった赤土の層は？","関東ローム層",["かんとうろーむそう"],["関東ローム層","シラス台地","カルスト台地","沖積平野"],"水はけがよく畑作や宅地開発に利用されます。"],
+  [152,"japan","j8","関東平野を流れ、流域面積が日本最大の川は？","利根川",["とねがわ"],["利根川","信濃川","石狩川","筑後川"],"長さ日本一は信濃川、流域面積日本一は利根川です。"],
+  [153,"japan","j8","政治・経済・文化の中枢機能が東京に集中しすぎる現象を何というか？","東京一極集中",["とうきょういっきょくしゅうちゅう","一極集中"],["東京一極集中","過疎化","ストロー現象","空洞化"],"通勤ラッシュや住宅難、大地震時の機能マヒなどが課題です。"],
+  [154,"japan","j8","東京・横浜・川崎の臨海部に広がり、印刷・出版や機械工業が盛んな工業地帯は？","京浜工業地帯",["けいひんこうぎょうちたい"],["京浜工業地帯","京葉工業地域","中京工業地帯","阪神工業地帯"],"近年は工場の移転や跡地の再開発が進んでいます。"],
+  [155,"japan","j8","千葉県の東京湾岸の埋め立て地に広がり、石油化学・鉄鋼業が盛んな地域は？","京葉工業地域",["けいようこうぎょうちいき"],["京葉工業地域","京浜工業地帯","関東内陸工業地域","東海工業地域"],"千葉港を中心に石油化学コンビナートが並んでいます。"],
+  [156,"japan","j8","東京都心部でアスファルト舗装や排熱により周囲より気温が高くなる現象は？","ヒートアイランド現象",["ひーとあいらんどげんしょう"],["ヒートアイランド現象","フェーン現象","ドーナツ化現象","エルニーニョ現象"],"屋上緑化や風の道づくりなどの対策が進められています。"],
+  [157,"japan","j8","千葉県や茨城県などで、東京大都市圏向けに新鮮な野菜を出荷する農業は？","近郊農業",["きんこうのうぎょう"],["近郊農業","促成栽培","抑制栽培","輪作"],"キャベツ・ねぎ・ほうれんそうなどの生産が盛んです。"],
+  [158,"japan","j8","群馬県の嬬恋村などで、夏の涼しさを活かして盛んに栽培される高原野菜は？","キャベツ",["きゃべつ"],["キャベツ","みかん","さとうきび","茶"],"抑制栽培により夏〜秋にかけて全国へ出荷されます。"],
+  [159,"japan","j8","都心から離れた郊外に人口が増え、都心の夜間人口が減少する現象は？","ドーナツ化現象",["どーなつかげんしょう"],["ドーナツ化現象","ヒートアイランド","ストロー現象","過疎化"],"近年は都心部の高層マンション増加により「都心回帰」も見られます。"],
+  [160,"japan","j8","茨城県に建設され、国の研究機関や大学が集まる計画都市は？","筑波研究学園都市",["つくばけんきゅうがくえんとし","つくば市"],["筑波研究学園都市","関西文化学術研究都市","多摩ニュータウン","幕張新都心"],"東京一極集中の緩和と科学技術の発展を目指して造られました。"],
+
+  // --- j9: 東北地方 ---
+  [161,"japan","j9","東北地方の中央を南北に縦断する脊梁（せきりょう）山脈は？","奥羽山脈",["おううさんみゃく"],["奥羽山脈","飛騨山脈","中国山地","日高山脈"],"日本海側と太平洋側の気候を分ける役割をしています。"],
+  [162,"japan","j9","東北地方の太平洋側に夏に吹き、冷害をもたらすことがある冷たく湿った北東風は？","やませ",["やませ","山背"],["やませ","からっ風","フェーン","季節風"],"やませによる冷害を克服するため、寒さに強い稲の品種改良が進められました。"],
+  [163,"japan","j9","東北地方の三陸沖が世界三大漁場の1つとなっている主な理由は？","黒潮と親潮がぶつかる",["潮目","しおめ"],["黒潮と親潮がぶつかる","水温が一年中高い","浅瀬が多い","川がない"],"プランクトンが豊富に発生し、さんま・かつお・さばなどが多く集まります。"],
+  [164,"japan","j9","青森県の津軽平野で全国1位の生産量を誇る果物は？","りんご",["りんご"],["りんご","さくらんぼ","ぶどう","みかん"],"山形県はさくらんぼと西洋なしが全国1位です。"],
+  [165,"japan","j9","秋田県の八郎潟を干拓してつくられた大規模な稲作の村は？","大潟村",["おおがたむら"],["大潟村","白川郷","飛鳥村","上勝町"],"大型農業機械を使った効率的な米作りが行われています。"],
+  [166,"japan","j9","2011年3月11日に発生し、東北太平洋岸に甚大な津波被害をもたらした地震は？","東日本大震災",["ひがしにほんだいしんさい","東北地方太平洋沖地震"],["東日本大震災","阪神・淡路大震災","熊本地震","関東大震災"],"高台移転や防潮堤整備、震災遺構による防災教育が進められています。"],
+  [167,"japan","j9","東北地方の代表的な夏祭りの1つで、青森市で行われる巨大な灯籠の山車が練り歩く祭りは？","青森ねぶた祭",["ねぶた祭","ねぶた"],["青森ねぶた祭","仙台七夕まつり","秋田竿燈まつり","祇園祭"],"東北の短い夏を彩る伝統行事として多くの観光客が訪れます。"],
+  [168,"japan","j9","東北地方で高速道路や新幹線沿線に多く進出した、小さく付加価値の高い工業は？","電子部品・IC工業",["ic工業","電子工業"],["電子部品・IC工業","石油化学工業","造船業","鉄鋼業"],"豊富な労働力と高速交通網を活かして誘致されました。"],
+  [169,"japan","j9","岩手県盛岡市などの伝統的工芸品で、南部藩の時代から受け継がれる鉄器は？","南部鉄器",["なんぶてっき"],["南部鉄器","輪島塗","西陣織","有田焼"],"海外でも人気が高く、伝統産業の新たな展開として注目されています。"],
+  [170,"japan","j9","東北地方の日本海側（庄内平野・秋田平野・津軽平野など）で最も盛んな農業は？","稲作",["いなさく","米作り"],["稲作","酪農","促成栽培","茶の栽培"],"雪解け水と肥沃な平野を活かし、日本を代表する米どころとなっています。"],
+
+  // --- j10: 北海道地方 ---
+  [171,"japan","j10","北海道の十勝平野で行われる、同じ畑で作物を毎年変えて連作障害を防ぐ方法は？","輪作",["りんさく"],["輪作","二毛作","二期作","焼畑農業"],"じゃがいも・てんさい・小麦・豆類を順番に栽培します。"],
+  [172,"japan","j10","北海道東部の根釧台地で、冷涼で濃霧の多い気候を活かして盛んな農業は？","酪農",["らくのう"],["酪農","稲作","果樹栽培","促成栽培"],"北海道の生乳生産量は全国の半分以上を占めます。"],
+  [173,"japan","j10","北海道中央部の石狩平野などで泥炭地を改良して盛んになった農業は？","稲作",["いなさく","米作り"],["稲作","茶の栽培","みかん栽培","さとうきび栽培"],"客土（良い土を入れる）や品種改良（ゆめぴりか等）で全国有数の米産地になりました。"],
+  [174,"japan","j10","北海道の先住民族で、独自の言語・文化・自然観をもつ人々は？","アイヌ民族",["あいぬみんぞく","アイヌ"],["アイヌ民族","マオリ","アボリジニ","イヌイット"],"白老町に民族共生象徴空間「ウポポイ」が開設され、文化の復興が進められています。"],
+  [175,"japan","j10","ロシアが不法に占拠し続け、日本が返還を求めている択捉・国後・色丹・歯舞の4島を何というか？","北方領土",["ほっぽうりょうど"],["北方領土","竹島","尖閣諸島","小笠原諸島"],"戦後まもなくソ連に占領されて以来、日本の重要な外交課題となっています。"],
+  [176,"japan","j10","北海道の寒冷地で見られる、冬の寒さや雪を防ぐための住宅の工夫は？","二重窓・断熱構造",["二重窓","無落雪屋根"],["二重窓・断熱構造","高床住居","石垣と赤瓦","白壁と小窓"],"屋根の雪を下ろさずにすむ無落雪屋根やロードヒーティングも普及しています。"],
+  [177,"japan","j10","明治時代に北海道の開拓と警備を兼ねて移住した人々を何というか？","屯田兵",["とんでんへい"],["屯田兵","御家人","防人","遣唐使"],"格子状の道路や広大な区画（札幌や旭川など）は開拓時代の名残です。"],
+  [178,"japan","j10","北海道のオホーツク海沿岸や太平洋沿岸で盛んな漁業（獲る漁業）と、近年重視される育てる漁業は？","栽培漁業・養殖業",["栽培漁業","養殖業"],["栽培漁業・養殖業","遠洋漁業","捕鯨業","内水面漁業"],"ホタテガイの養殖やさけのふ化放流などが盛んです。"],
+  [179,"japan","j10","北海道の東部にあり、世界自然遺産に登録されている半島は？","知床半島",["しれとこはんとう","知床"],["知床半島","積丹半島","渡島半島","根室半島"],"流氷が運ぶプランクトンが海と陸の豊かな生態系を支えています。"],
+  [180,"japan","j10","北海道で生産量が全国1位の砂糖の原料となる畑作物は？","てんさい",["てんさい","ビート","甜菜"],["てんさい","さとうきび","大豆","とうもろこし"],"冷涼な気候に適しており、十勝平野などで輪作に組み込まれています。"],
+
+  // --- j11: 身近な地域の調査と地形図 ---
+  [181,"japan","j11","2万5000分の1の地形図で、地図上の4cmは実際の距離で何kmか？","1km",["1","1キロ","1000m"],["1km","2km","0.5km","4km"],"4cm × 25,000 ＝ 100,000cm ＝ 1,000m ＝ 1kmです。"],
+  [182,"japan","j11","5万分の1の地形図で、地図上の2cmは実際の距離で何kmか？","1km",["1","1キロ","1000m"],["1km","2km","5km","0.5km"],"2cm × 50,000 ＝ 100,000cm ＝ 1kmです。"],
+  [183,"japan","j11","地形図で、同じ標高の地点を結んだ線を何というか？","等高線",["とうこうせん"],["等高線","等圧線","等温線","経線"],"等高線の間隔がせまいほど傾斜が急、広いほどなだらかです。"],
+  [184,"japan","j11","2万5000分の1の地形図で、10mごとに引かれる細い等高線を何というか？","主曲線",["しゅきょくせん"],["主曲線","計曲線","補助曲線","基準線"],"50mごとに引かれる太い線は「計曲線」です。"],
+  [185,"japan","j11","5万分の1の地形図で、太い等高線（計曲線）は何mごとに引かれるか？","100m",["100","100メートル"],["100m","50m","20m","10m"],"主曲線は20mごと、計曲線はその5本分の100mごとです。"],
+  [186,"japan","j11","地形図の記号で、丸の中に点（◎）で表される施設は？","市役所",["しやくしょ"],["市役所","町村役場","警察署","郵便局"],"町村役場は「○」で表されます。"],
+  [187,"japan","j11","地形図の記号で、「〒」で表される施設は？","郵便局",["ゆうびんきょく"],["郵便局","病院","図書館","税務署"],"通信の「テ」に由来する日本の郵便マークです。"],
+  [188,"japan","j11","地形図の記号で、「文」を丸で囲んでいない記号が表す学校は？","小・中学校",["小中学校","しょうちゅうがっこう"],["小・中学校","高等学校","大学","専門学校"],"「文」を丸で囲んだ記号が高等学校です。"],
+  [189,"japan","j11","地形図の記号で、たて棒2本（||）で表される土地利用は？","田",["た","水田"],["田","畑","果樹園","茶畑"],"畑は「V」、果樹園は「りんご型」、茶畑は「∴」です。"],
+  [190,"japan","j11","実際に現地へ足を運んで観察・聞き取りを行う地理の調査方法を何というか？","野外調査",["やがいちょうさ","フィールドワーク"],["野外調査","文献調査","統計調査","アンケート調査"],"地形図や空中写真とあわせて地域の特徴や変化を捉えます。"],
+
+  // --- h1: 古代の日本①（文明〜飛鳥） ---
+  [191,"hist","h1","ナイル川流域で栄え、ピラミッドや象形文字を残した古代文明は？","エジプト文明",["えじぷとぶんめい"],["エジプト文明","メソポタミア文明","インダス文明","中国文明"],"太陽暦も発達しました。"],
+  [192,"hist","h1","チグリス・ユーフラテス川流域で栄え、くさび形文字やハンムラビ法典を残した文明は？","メソポタミア文明",["めそぽたみあぶんめい"],["メソポタミア文明","エジプト文明","インダス文明","中国文明"],"太陰暦や60進法が生まれました。"],
+  [193,"hist","h1","中国の殷の時代に亀の甲や獣の骨に刻まれ、漢字のもとになった文字は？","甲骨文字",["こうこつもじ"],["甲骨文字","くさび形文字","象形文字","アルファベット"],"占いの結果を記録するために使われました。"],
+  [194,"hist","h1","打製石器を使い、ナウマンゾウなどを追って移動生活をしていた時代は？","旧石器時代",["きゅうせっきじだい"],["旧石器時代","縄文時代","弥生時代","古墳時代"],"群馬県の岩宿遺跡で相沢忠洋が打製石器を発見しました。"],
+  [195,"hist","h1","磨製石器・縄文土器を使い、竪穴住居に住んで狩猟採集をした時代は？","縄文時代",["じょうもんじだい"],["縄文時代","旧石器時代","弥生時代","古墳時代"],"青森県の三内丸山遺跡や貝塚、土偶が残っています。"],
+  [196,"hist","h1","大陸から稲作と金属器が伝わり、貧富の差やムラ同士の争いが生まれた時代は？","弥生時代",["やよいじだい"],["弥生時代","縄文時代","古墳時代","飛鳥時代"],"高床倉庫や環濠集落（吉野ヶ里遺跡）がつくられました。"],
+  [197,"hist","h1","3世紀ごろ『魏志倭人伝』に記された、中国の魏に使いを送った邪馬台国の女王は？","卑弥呼",["ひみこ"],["卑弥呼","推古天皇","持統天皇","額田王"],"「親魏倭王」の称号と金印・銅鏡を授かりました。"],
+  [198,"hist","h1","推古天皇の摂政となり、冠位十二階・十七条の憲法・遣隋使を行った人物は？","聖徳太子",["しょうとくたいし","厩戸王"],["聖徳太子","中大兄皇子","聖武天皇","藤原道長"],"法隆寺を建て、仏教を保護して飛鳥文化が栄えました。"],
+  [199,"hist","h1","645年、中大兄皇子と中臣鎌足が蘇我氏を倒して始めた政治改革は？","大化の改新",["たいかのかいしん"],["大化の改新","壬申の乱","承久の乱","建武の新政"],"公地公民制を打ち出し、天皇中心の国家づくりを進めました。"],
+  [200,"hist","h1","663年、百済復興を助けるため出兵した日本が唐・新羅連合軍に大敗した戦いは？","白村江の戦い",["はくすきのえのたたかい","はくそんこうのたたかい"],["白村江の戦い","壬申の乱","壇ノ浦の戦い","長篠の戦い"],"敗戦後、九州北部に水城や防人を置いて防衛を固めました。"],
+
+  // --- h2: 古代の日本②（奈良・平安） ---
+  [201,"hist","h2","701年に完成し、律令国家のしくみを整えた法律は？","大宝律令",["たいほうりつりょう"],["大宝律令","御成敗式目","武家諸法度","十七条の憲法"],"全国を国・郡・里に分け、班田収授法や租・庸・調の税制を定めました。"],
+  [202,"hist","h2","710年に唐の長安にならって造られた奈良時代の都は？","平城京",["へいじょうきょう"],["平城京","平安京","藤原京","長岡京"],"「なんと（710）立派な平城京」で覚えられます。"],
+  [203,"hist","h2","743年、新しく開墾した土地の永久私有を認め、荘園の始まりとなった法律は？","墾田永年私財法",["こんでんえいねんしざいほう"],["墾田永年私財法","班田収授法","三世一身の法","徳政令"],"公地公民の原則がくずれ、貴族や寺社が私有地（荘園）を広げました。"],
+  [204,"hist","h2","奈良時代に栄えた、唐やシルクロードの影響を受けた国際色豊かな仏教文化は？","天平文化",["てんぴょうぶんか"],["天平文化","飛鳥文化","国風文化","東山文化"],"東大寺の大仏、正倉院、唐招提寺（鑑真）、『万葉集』が代表作です。"],
+  [205,"hist","h2","794年に桓武天皇が都を移し、約400年続く平安時代が始まった都は？","平安京",["へいあんきょう"],["平安京","平城京","長岡京","福原京"],"「鳴くよ（794）うぐいす平安京」で覚えられます。"],
+  [206,"hist","h2","11世紀前半、娘を天皇のきさきにして摂政・関白を独占し、藤原氏の全盛期を築いた人物は？","藤原道長",["ふじわらのみちなが"],["藤原道長","藤原頼通","菅原道真","平清盛"],"子の頼通は宇治に平等院鳳凰堂を建てました。"],
+  [207,"hist","h2","894年に菅原道真の提案で停止された、唐への使節派遣は？","遣唐使",["けんとうし"],["遣唐使","遣隋使","勘合貿易","日宋貿易"],"唐の衰退により停止され、日本独自の文化が育つきっかけになりました。"],
+  [208,"hist","h2","平安時代中期にかな文字の発明とともに栄えた日本独自の貴族文化は？","国風文化",["こくふうぶんか"],["国風文化","天平文化","北山文化","元禄文化"],"『源氏物語』（紫式部）、『枕草子』（清少納言）、寝殿造、大和絵が代表作です。"],
+  [209,"hist","h2","1086年、白河上皇が天皇の位を譲ったあとも政治の実権を握ったしくみは？","院政",["いんせい"],["院政","摂関政治","執権政治","幕藩体制"],"藤原氏の勢力を抑えましたが、武士が朝廷の警備などで力を伸ばしました。"],
+  [210,"hist","h2","10世紀に東国で平将門が、西国で藤原純友が起こした武士の反乱をまとめて何というか？","承平・天慶の乱",["しょうへいてんぎょうのらん"],["承平・天慶の乱","保元の乱","平治の乱","応仁の乱"],"地方の治安悪化の中で、源氏や平氏などの武士団が成長しました。"],
+
+  // --- h3: 中世の日本（鎌倉・室町） ---
+  [211,"hist","h3","1167年に武士として初めて太政大臣となり、日宋貿易で栄えた人物は？","平清盛",["たいらのきよもり"],["平清盛","源頼朝","源義経","足利尊氏"],"大輪田泊（神戸港）を整備し、厳島神社を信仰しました。"],
+  [212,"hist","h3","1192年に征夷大将軍となり、鎌倉幕府を開いた人物は？","源頼朝",["みなもとのよりとも"],["源頼朝","源義経","北条時宗","足利尊氏"],"全国に守護・地頭を置き、御家人と「御恩と奉公」の封建制度を結びました。"],
+  [213,"hist","h3","1221年、後鳥羽上皇が幕府打倒を企てて敗れ、幕府が六波羅探題を置くきっかけとなった乱は？","承久の乱",["じょうきゅうのらん"],["承久の乱","保元の乱","応仁の乱","壬申の乱"],"この乱の勝利で幕府の支配は西国にも完全に及びました。"],
+  [214,"hist","h3","1232年に執権・北条泰時が定めた、武士のための最初の法律は？","御成敗式目",["ごせいばいしきもく","貞永式目"],["御成敗式目","大宝律令","武家諸法度","禁中並公家諸法度"],"51か条からなり、公平な裁判の基準となりました。"],
+  [215,"hist","h3","13世紀後半にフビライ・ハン率いる元が2度日本へ攻めてきた出来事は？","元寇",["げんこう","蒙古襲来"],["元寇","倭寇","承久の乱","応仁の乱"],"文永の役・弘安の役で撃退しましたが、恩賞不足で幕府が衰退しました。"],
+  [216,"hist","h3","鎌倉時代に栄え、運慶・快慶の金剛力士像や『平家物語』、新仏教が生まれた文化は？","鎌倉文化",["かまくらぶんか"],["鎌倉文化","国風文化","北山文化","東山文化"],"法然（浄土宗）、親鸞（浄土真宗）、日蓮（日蓮宗）、栄西・道元（禅宗）が広まりました。"],
+  [217,"hist","h3","1338年に征夷大将軍となり、京都に室町幕府を開いた人物は？","足利尊氏",["あしかがたかうじ"],["足利尊氏","足利義満","足利義政","後醍醐天皇"],"後醍醐天皇の建武の新政が武士の不満で失敗したあとに幕府を開きました。"],
+  [218,"hist","h3","3代将軍・足利義満が明と行った、倭寇と区別する証明書を使った貿易は？","勘合貿易",["かんごうぼうえき","日明貿易"],["勘合貿易","日宋貿易","南蛮貿易","朱印船貿易"],"義満は南北朝を統一し、金閣（北山文化）を建てました。"],
+  [219,"hist","h3","1467年に始まり京都が焼け野原になり、戦国時代へと突入するきっかけとなった大乱は？","応仁の乱",["おうにんのらん"],["応仁の乱","承久の乱","島原・天草一揆","大塩平八郎の乱"],"このあと下の者が上の者を倒す「下剋上」の風潮が広がりました。"],
+  [220,"hist","h3","室町時代に農民が自治組織「惣」を中心に団結し、借金帳消しを求めて起こした蜂起は？","土一揆",["つちいっき","徳政一揆"],["土一揆","一向一揆","百姓一揆","打ちこわし"],"1428年の正長の土一揆が最初で、8代義政のころには銀閣・書院造の東山文化が栄えました。"],
+
+  // --- h4: 近世の日本①（大航海〜桃山） ---
+  [221,"hist","h4","14〜16世紀にイタリアで始まり、人間らしさや古代ギリシャ・ローマ文化を復興しようとした動きは？","ルネサンス",["るねさんす","文芸復興"],["ルネサンス","宗教改革","産業革命","市民革命"],"レオナルド・ダ・ヴィンチやミケランジェロらが活躍しました。"],
+  [222,"hist","h4","16世紀初め、ドイツで免罪符の販売を批判して宗教改革を始めた人物は？","ルター",["るたー"],["ルター","カルバン","コロンブス","ザビエル"],"プロテスタントが生まれ、カトリック側は海外布教のためイエズス会をつくりました。"],
+  [223,"hist","h4","1492年に大西洋を横断し、アメリカ大陸（西インド諸島）に到達した人物は？","コロンブス",["ころんぶす"],["コロンブス","バスコ・ダ・ガマ","マゼラン","ペリー"],"バスコ・ダ・ガマはインド航路を発見、マゼラン一行は世界周航を達成しました。"],
+  [224,"hist","h4","1543年、ポルトガル人によって鹿児島県の種子島に伝えられた武器は？","鉄砲",["てっぽう"],["鉄砲","大砲","火薬","羅針盤"],"堺や国友で大量生産され、戦国時代の戦術を大きく変えました。"],
+  [225,"hist","h4","1549年に鹿児島へ来日し、日本にキリスト教を伝えたイエズス会の宣教師は？","フランシスコ・ザビエル",["ざびえる","ふらんしすこざびえる"],["フランシスコ・ザビエル","ルイス・フロイス","ハリス","ペリー"],"その後ポルトガル・スペインとの南蛮貿易が盛んになりました。"],
+  [226,"hist","h4","織田信長が城下町の商業を活発にするため、市場の税を免除し座の特権を廃止した政策は？","楽市・楽座",["らくいちらくざ","楽市楽座"],["楽市・楽座","太閤検地","刀狩","株仲間"],"長篠の戦いで鉄砲を活用して武田軍を破りましたが、1582年本能寺の変で倒れました。"],
+  [227,"hist","h4","豊臣秀吉が全国の田畑の面積や収穫量（石高）を統一基準で測量した政策は？","太閤検地",["たいこうけんち"],["太閤検地","刀狩","楽市・楽座","地租改正"],"全国の土地と農民を把握し、年貢の基準を統一しました。"],
+  [228,"hist","h4","豊臣秀吉が農民から武器を取り上げ、武士と農民の身分を分けた政策は？","刀狩",["かたながり"],["刀狩","太閤検地","人掃令","バテレン追放令"],"太閤検地と刀狩により「兵農分離」が進みました。"],
+  [229,"hist","h4","全国統一を果たした豊臣秀吉が明の征服を目指して2度行った海外出兵は？","朝鮮出兵",["ちょうせんしゅっぺい","文禄・慶長の役"],["朝鮮出兵","元寇","アヘン戦争","日清戦争"],"朝鮮の激しい抵抗と秀吉の死により撤退し、豊臣氏の力が衰えました。"],
+  [230,"hist","h4","織田信長・豊臣秀吉の時代に栄えた、姫路城や狩野永徳の障壁画など豪華な文化は？","桃山文化",["ももやまぶんか"],["桃山文化","東山文化","元禄文化","化政文化"],"千利休のわび茶や出雲の阿国のかぶき踊りも生まれました。"],
+
+  // --- h5: 近世の日本②（江戸幕府・改革） ---
+  [231,"hist","h5","1600年に徳川家康が石田三成らを破り、江戸幕府樹立（1603年）を決定づけた戦いは？","関ヶ原の戦い",["せきがはらのたたかい"],["関ヶ原の戦い","大坂の陣","長篠の戦い","姉川の戦い"],"幕府と藩が全国を支配する「幕藩体制」が確立しました。"],
+  [232,"hist","h5","江戸幕府が大名を統制するために定めた法律は？","武家諸法度",["ぶけしょはっと"],["武家諸法度","禁中並公家諸法度","御成敗式目","大宝律令"],"3代家光は1年おきに江戸と領地を往復させる「参勤交代」を制度化しました。"],
+  [233,"hist","h5","1637年の島原・天草一揆ののち、1639年にポルトガル船の来航を禁じて完成した政策は？","鎖国",["さこく"],["鎖国","開国","白豪主義","兵農分離"],"長崎（出島）・対馬藩・薩摩藩・松前藩の「四つの口」で外交・貿易を行いました。"],
+  [234,"hist","h5","江戸時代に農村で年貢納入や犯罪防止を連帯責任で行わせた組織は？","五人組",["ごにんぐみ"],["五人組","惣村","株仲間","座"],"絵踏や寺請制度とともに幕府の民衆支配を支えました。"],
+  [235,"hist","h5","5代綱吉のころ上方（京都・大坂）中心に栄え、井原西鶴・近松門左衛門・松尾芭蕉が活躍した文化は？","元禄文化",["げんろくぶんか"],["元禄文化","化政文化","桃山文化","国風文化"],"町人の経済力向上を背景に、現実的で活気ある文化が花開きました。"],
+  [236,"hist","h5","8代将軍・徳川吉宗が行った、倹約令・新田開発・目安箱の設置・公事方御定書などの改革は？","享保の改革",["きょうほうのかいかく"],["享保の改革","寛政の改革","天保の改革","大化の改新"],"江戸の三大改革の最初で、幕府財政の再建を目指しました。"],
+  [237,"hist","h5","18世紀後半、商人の株仲間を奨励して営業税を集め、商業を重視した老中は？","田沼意次",["たぬまおきつぐ"],["田沼意次","松平定信","水野忠邦","井伊直弼"],"わいろ政治への批判や天明の飢饉により失脚しました。"],
+  [238,"hist","h5","1787年から松平定信が行った、棄捐令や寛政異学の禁、囲い米などの改革は？","寛政の改革",["かんせいのかいかく"],["寛政の改革","享保の改革","天保の改革","安政の改革"],"厳格な倹約令で庶民の不満を招きました。"],
+  [239,"hist","h5","1841年から水野忠邦が行った、株仲間の解散や人返しの法などの改革は？","天保の改革",["てんぽうのかいかく"],["天保の改革","寛政の改革","享保の改革","大化の改新"],"1837年の大塩平八郎の乱の直後に行われましたが、約2年で失敗しました。"],
+  [240,"hist","h5","19世紀前半に江戸中心に栄え、葛飾北斎・歌川広重・十返舎一九らが活躍した文化は？","化政文化",["かせいぶんか"],["化政文化","元禄文化","桃山文化","東山文化"],"本居宣長の国学、杉田玄白らの蘭学（『解体新書』）、伊能忠敬の測量も進みました。"],
+
+  // --- h6: 欧米の近代化と開国・幕末 ---
+  [241,"hist","h6","17世紀イギリスで議会が王権を制限し、権利の章典を認めさせた無血の革命は？","名誉革命",["めいよかくめい"],["名誉革命","清教徒革命","フランス革命","産業革命"],"1642年のピューリタン（清教徒）革命とともに議会政治の基礎を築きました。"],
+  [242,"hist","h6","1776年に独立宣言を発表し、イギリスから独立した国は？","アメリカ合衆国",["あめりか","あめりかがっしゅうこく"],["アメリカ合衆国","フランス","ドイツ","ブラジル"],"初代大統領はワシントンです。"],
+  [243,"hist","h6","1789年のフランス革命で発表され、自由・平等・国民主権をうたった宣言は？","人権宣言",["じんけんせんげん"],["人権宣言","独立宣言","権利の章典","五箇条の御誓文"],"その後ナポレオンがヨーロッパに革命の理念を広げました。"],
+  [244,"hist","h6","18世紀後半にイギリスで蒸気機関の改良などから始まり、工場制機械工業へ変化した出来事は？","産業革命",["さんぎょうかくめい"],["産業革命","市民革命","宗教改革","ルネサンス"],"綿織物工業から始まり、イギリスは「世界の工場」となりました。"],
+  [245,"hist","h6","1840年、イギリスが清との貿易赤字解消のため起こし、南京条約で香港を得た戦争は？","アヘン戦争",["あへんせんそう"],["アヘン戦争","日清戦争","南北戦争","クリミア戦争"],"東アジアへの欧米列強の進出が本格化しました。"],
+  [246,"hist","h6","1853年に黒船4隻を率いて浦賀に来航し、日本に開国を求めたアメリカの使節は？","ペリー",["ぺりー"],["ペリー","ハリス","ザビエル","マッカーサー"],"翌1854年に下田・箱館の2港を開く「日米和親条約」を結び鎖国が終わりました。"],
+  [247,"hist","h6","1858年に大老・井伊直弼が調印した、領事裁判権の承認と関税自主権の欠如を含む不平等条約は？","日米修好通商条約",["にちべいしゅうこうつうしょうじょうやく"],["日米修好通商条約","日米和親条約","南京条約","日露和親条約"],"アメリカ総領事ハリスと結び、5港での貿易が始まりました。"],
+  [248,"hist","h6","井伊直弼が条約反対派の吉田松陰らを弾圧した事件を何というか？","安政の大獄",["あんせいのたいごく"],["安政の大獄","桜田門外の変","生麦事件","禁門の変"],"反発した水戸藩士らにより1860年「桜田門外の変」で井伊直弼は暗殺されました。"],
+  [249,"hist","h6","1866年、坂本龍馬らの仲介で薩摩藩（西郷隆盛ら）と長州藩（木戸孝允ら）が結んだ同盟は？","薩長同盟",["さっちょうどうめい"],["薩長同盟","日英同盟","公武合体","三国同盟"],"対立していた両藩が手を組み、倒幕運動が一気に加速しました。"],
+  [250,"hist","h6","1867年、15代将軍・徳川慶喜が政権を朝廷に返上した出来事は？","大政奉還",["たいせいほうかん"],["大政奉還","王政復古の大号令","版籍奉還","廃藩置県"],"同年12月の「王政復古の大号令」で新政府が樹立され、260年以上続いた江戸幕府が滅亡しました。"]
+];
+
+const QUESTIONS = RAW_Q.map(r => ({
+  id: r[0], f: r[1], u: r[2], q: r[3], a: r[4], y: r[5], c: r[6], e: r[7]
+}));
+
+// =========================================================
+// 3. 特設トレーニング用データ（47都道府県・22地図記号・年表・時差都市）
+// =========================================================
+const PREFS = [
+  ["北海道","札幌市","北海道・東北","面積日本一、酪農・大規模畑作"],["青森県","青森市","北海道・東北","りんご生産量日本一、ねぶた祭"],
+  ["岩手県","盛岡市","北海道・東北","本州最大の面積、南部鉄器"],["宮城県","仙台市","北海道・東北","東北最大の都市、七夕まつり"],
+  ["秋田県","秋田市","北海道・東北","あきたこまち、大潟村、竿燈まつり"],["山形県","山形市","北海道・東北","さくらんぼ生産量日本一、蔵王"],
+  ["福島県","福島市","北海道・東北","猪苗代湖、もも栽培が盛ん"],["茨城県","水戸市","関東","筑波研究学園都市、霞ヶ浦"],
+  ["栃木県","宇都宮市","関東","いちご生産量日本一、日光東照宮"],["群馬県","前橋市","関東","嬬恋村のキャベツ、富岡製糸場"],
+  ["埼玉県","さいたま市","関東","東京のベッドタウン、秩父山地"],["千葉県","千葉市","関東","成田国際空港、京葉工業地域"],
+  ["東京都","新宿区","関東","日本の首都、東京一極集中"],["神奈川県","横浜市","関東","京浜工業地帯、横浜港"],
+  ["新潟県","新潟市","中部","越後平野の米作り、佐渡島"],["富山県","富山市","中部","黒部ダム、チューリップ・ほたるいか"],
+  ["石川県","金沢市","中部","兼六園、輪島塗・九谷焼"],["福井県","福井市","中部","恐竜博物館、メガネフレーム日本一"],
+  ["山梨県","甲府市","中部","甲府盆地のぶどう・もも、富士山"],["長野県","長野市","中部","日本アルプス、野辺山原の抑制栽培"],
+  ["岐阜県","岐阜市","中部","白川郷の合掌造り、輪中"],["静岡県","静岡市","中部","茶・みかん、富士山、浜松の工業"],
+  ["愛知県","名古屋市","中部","中京工業地帯、自動車出荷額日本一"],["三重県","津市","近畿","伊勢神宮、志摩半島の真珠養殖"],
+  ["滋賀県","大津市","近畿","日本最大の湖・琵琶湖、彦根城"],["京都府","京都市","近畿","千年以上の古都、西陣織・清水寺"],
+  ["大阪府","大阪市","近畿","西日本最大の商業都市、阪神工業地帯"],["兵庫県","神戸市","近畿","明石市（東経135度）、姫路城・神戸港"],
+  ["奈良県","奈良市","近畿","平城京、東大寺の大仏、吉野の林業"],["和歌山県","和歌山市","近畿","みかん・梅の生産量日本一、紀伊山地"],
+  ["鳥取県","鳥取市","中国・四国","鳥取砂丘、二十世紀梨・らっきょう"],["島根県","松江市","中国・四国","出雲大社、石見銀山、宍道湖"],
+  ["岡山県","岡山市","中国・四国","水島の石油化学コンビナート、瀬戸大橋"],["広島県","広島市","中国・四国","かきの養殖日本一、厳島神社・原爆ドーム"],
+  ["山口県","山口市","中国・四国","秋吉台のカルスト台地、関門海峡"],["徳島県","徳島市","中国・四国","阿波おどり、鳴門のうず潮"],
+  ["香川県","高松市","中国・四国","面積最小の県、讃岐うどん、瀬戸大橋"],["愛媛県","松山市","中国・四国","みかんの段々畑、道後温泉、今治タオル"],
+  ["高知県","高知市","中国・四国","高知平野の促成栽培、四万十川"],["福岡県","福岡市","九州・沖縄","九州最大の都市、北九州工業地帯"],
+  ["佐賀県","佐賀市","九州・沖縄","吉野ヶ里遺跡、有田焼・伊万里焼"],["長崎県","長崎市","九州・沖縄","出島、リアス海岸、造船業"],
+  ["熊本県","熊本市","九州・沖縄","阿蘇山のカルデラ、熊本城、すいか"],["大分県","大分市","九州・沖縄","別府・湯布院の温泉、地熱発電"],
+  ["宮崎県","宮崎市","九州・沖縄","宮崎平野の促成栽培、マンゴー・畜産"],["鹿児島県","鹿児島市","九州・沖縄","シラス台地、桜島、種子島"],
+  ["沖縄県","那覇市","九州・沖縄","さとうきび、サンゴ礁、与那国島"]
+];
+
+const MAP_SYMBOLS = [
+  { name:"市役所", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="none" stroke="#111" stroke-width="3.5"/><circle cx="30" cy="30" r="8" fill="none" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"町村役場", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="16" fill="none" stroke="#111" stroke-width="4"/></svg>` },
+  { name:"小・中学校", svg:`<svg viewBox="0 0 60 60"><text x="30" y="42" text-anchor="middle" font-size="36" font-weight="800" fill="#111">文</text></svg>` },
+  { name:"高等学校", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#111" stroke-width="3"/><text x="30" y="40" text-anchor="middle" font-size="28" font-weight="800" fill="#111">文</text></svg>` },
+  { name:"病院", svg:`<svg viewBox="0 0 60 60"><path d="M12 12 H48 V36 L30 50 L12 36 Z" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 20 V36 M22 28 H38" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"郵便局", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#111" stroke-width="3"/><path d="M18 22 H42 M18 29 H42 M30 29 V43" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"警察署", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="20" fill="none" stroke="#111" stroke-width="3.5"/><path d="M16 16 L44 44 M44 16 L16 44" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"消防署", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 V48 M18 16 C18 28 42 28 42 16" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>` },
+  { name:"神社", svg:`<svg viewBox="0 0 60 60"><path d="M12 18 H48 M16 26 H44 M22 18 V48 M38 18 V48" fill="none" stroke="#111" stroke-width="4"/></svg>` },
+  { name:"寺院", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 V48 M12 30 H48 M30 12 H46 M30 48 H14 M12 30 V14 M48 30 V46" fill="none" stroke="#111" stroke-width="3.8"/></svg>` },
+  { name:"工場", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 10 V20 M30 40 V50 M10 30 H20 M40 30 H50 M16 16 L23 23 M37 37 L44 44 M44 16 L37 23 M23 37 L16 44" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"発電所", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 10 V20 M30 40 V50 M10 30 H20 M40 30 H50 M16 16 L23 23 M37 37 L44 44 M44 16 L37 23 M23 37 L16 44" stroke="#111" stroke-width="3"/><circle cx="30" cy="30" r="4" fill="#111"/></svg>` },
+  { name:"果樹園", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="34" r="14" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 20 V10 M30 14 L38 10" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
+  { name:"茶畑", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="20" r="5" fill="#111"/><circle cx="20" cy="38" r="5" fill="#111"/><circle cx="40" cy="38" r="5" fill="#111"/></svg>` },
+  { name:"桑畑", svg:`<svg viewBox="0 0 60 60"><path d="M30 48 V18 M30 28 L16 16 M30 28 L44 16" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>` },
+  { name:"田", svg:`<svg viewBox="0 0 60 60"><path d="M22 14 V46 M38 14 V46" stroke="#111" stroke-width="4.5" stroke-linecap="round"/></svg>` },
+  { name:"畑", svg:`<svg viewBox="0 0 60 60"><path d="M16 16 L30 44 L44 16" fill="none" stroke="#111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
+  { name:"広葉樹林", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="24" r="13" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 37 V50" stroke="#111" stroke-width="3.5"/></svg>` },
+  { name:"針葉樹林", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 L16 38 M30 12 L44 38 M30 12 V50" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
+  { name:"老人ホーム", svg:`<svg viewBox="0 0 60 60"><path d="M12 28 L30 12 L48 28 V48 H12 Z" fill="none" stroke="#111" stroke-width="3.5"/><path d="M28 42 V28 C28 24 34 24 34 28" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
+  { name:"図書館", svg:`<svg viewBox="0 0 60 60"><path d="M12 20 C20 16 26 18 30 22 C34 18 40 16 48 20 V44 C40 40 34 42 30 46 C26 42 20 40 12 44 Z M30 22 V46" fill="none" stroke="#111" stroke-width="3.2"/></svg>` },
+  { name:"博物館", svg:`<svg viewBox="0 0 60 60"><path d="M12 24 L30 12 L48 24 Z M14 46 H46 M18 24 V46 M30 24 V46 M42 24 V46" fill="none" stroke="#111" stroke-width="3.2"/></svg>` }
+];
+
+const TIMELINE_DATA = [
+  { y:239, label:"3世紀ごろ", era:"古代", jp:"邪馬台国の女王<span class='red-term'>卑弥呼</span>が魏に使いを送る", world:"中国は三国時代（魏・呉・蜀）" },
+  { y:538, label:"538年ごろ", era:"古代", jp:"百済から日本へ<span class='red-term'>仏教</span>が伝わる", world:"ヨーロッパでフランク王国が拡大" },
+  { y:593, label:"593年", era:"古代", jp:"<span class='red-term'>聖徳太子</span>が摂政となる（遣隋使・十七条の憲法）", world:"中国で隋が南北朝を統一（589年）" },
+  { y:645, label:"645年", era:"古代", jp:"中大兄皇子らが蘇我氏を倒す（<span class='red-term'>大化の改新</span>）", world:"イスラム帝国が西アジアで拡大" },
+  { y:663, label:"663年", era:"古代", jp:"<span class='red-term'>白村江の戦い</span>で唐・新羅に大敗", world:"中国は唐の全盛期" },
+  { y:701, label:"701年", era:"古代", jp:"<span class='red-term'>大宝律令</span>が完成し律令国家が整う", world:"唐の制度が東アジアに広がる" },
+  { y:710, label:"710年", era:"古代", jp:"<span class='red-term'>平城京</span>へ遷都（奈良時代の始まり）", world:"イスラム勢力がイベリア半島へ進出" },
+  { y:743, label:"743年", era:"古代", jp:"<span class='red-term'>墾田永年私財法</span>（荘園の始まり）", world:"聖武天皇が東大寺の大仏造立を命じる" },
+  { y:794, label:"794年", era:"古代", jp:"桓武天皇が<span class='red-term'>平安京</span>へ遷都（平安時代）", world:"カール大帝が西ローマ皇帝に戴冠（800年）" },
+  { y:894, label:"894年", era:"古代", jp:"菅原道真の提案で<span class='red-term'>遣唐使</span>を停止", world:"唐が衰退し907年に滅亡" },
+  { y:1016, label:"11世紀前半", era:"古代", jp:"<span class='red-term'>藤原道長</span>が摂関政治の全盛期、国風文化", world:"中国は宋の時代（日宋貿易へ）" },
+  { y:1192, label:"1192年", era:"中世", jp:"<span class='red-term'>源頼朝</span>が征夷大将軍となり鎌倉幕府を開く", world:"ヨーロッパで十字軍の遠征が続く" },
+  { y:1221, label:"1221年", era:"中世", jp:"<span class='red-term'>承久の乱</span>で幕府が朝廷に勝利", world:"チンギス・ハンがモンゴル帝国を拡大" },
+  { y:1232, label:"1232年", era:"中世", jp:"北条泰時が<span class='red-term'>御成敗式目</span>を定める", world:"イギリスで大憲章マグナ・カルタ（1215年）" },
+  { y:1274, label:"1274・81年", era:"中世", jp:"<span class='red-term'>元寇</span>（文永の役・弘安の役）", world:"フビライ・ハンが中国に元を建国（1271年）" },
+  { y:1338, label:"1338年", era:"中世", jp:"<span class='red-term'>足利尊氏</span>が室町幕府を開く", world:"英仏で百年戦争始まる（1337年）" },
+  { y:1404, label:"1404年", era:"中世", jp:"足利義満が明と<span class='red-term'>勘合貿易</span>を開始", world:"イタリアでルネサンスが本格化" },
+  { y:1467, label:"1467年", era:"中世", jp:"<span class='red-term'>応仁の乱</span>が始まり戦国時代へ", world:"コロンブスがアメリカ大陸到達（1492年）" },
+  { y:1543, label:"1543年", era:"近世", jp:"種子島に<span class='red-term'>鉄砲</span>が伝来（1549年ザビエル来日）", world:"ルターの宗教改革（1517年）・大航海時代" },
+  { y:1582, label:"1582年", era:"近世", jp:"<span class='red-term'>本能寺の変</span>（織田信長倒れる）→豊臣秀吉が統一", world:"イギリスがスペイン無敵艦隊を破る（1588年）" },
+  { y:1600, label:"1600年", era:"近世", jp:"<span class='red-term'>関ヶ原の戦い</span>→1603年徳川家康が江戸幕府を開く", world:"イギリス東インド会社設立（1600年）" },
+  { y:1639, label:"1639年", era:"近世", jp:"ポルトガル船来航禁止で<span class='red-term'>鎖国</span>完成", world:"イギリスで清教徒革命（1642年）・名誉革命（1688年）" },
+  { y:1716, label:"1716年", era:"近世", jp:"徳川吉宗の<span class='red-term'>享保の改革</span>（のち寛政・天保）", world:"アメリカ独立宣言（1776年）・フランス革命（1789年）" },
+  { y:1853, label:"1853年", era:"幕末", jp:"アメリカの<span class='red-term'>ペリー</span>が黒船で浦賀に来航", world:"イギリス産業革命・アヘン戦争（1840年）" },
+  { y:1858, label:"1858年", era:"幕末", jp:"<span class='red-term'>日米修好通商条約</span>（不平等条約）・安政の大獄", world:"アメリカで南北戦争（1861年）" },
+  { y:1867, label:"1867年", era:"幕末", jp:"<span class='red-term'>大政奉還</span>・<span class='red-term'>王政復古の大号令</span>（江戸幕府滅亡）", world:"欧米列強の帝国主義・アジア進出が加速" }
+];
+
+const TIME_CITIES = [
+  { name:"ロンドン（イギリス）", lon:0, dir:"E", note:"本初子午線（経度0°）" },
+  { name:"パリ（フランス）", lon:15, dir:"E", note:"標準時子午線は東経15°" },
+  { name:"カイロ（エジプト）", lon:30, dir:"E", note:"標準時子午線は東経30°" },
+  { name:"バンコク（タイ）", lon:105, dir:"E", note:"標準時子午線は東経105°" },
+  { name:"北京（中国）", lon:120, dir:"E", note:"標準時子午線は東経120°" },
+  { name:"シドニー（オーストラリア）", lon:150, dir:"E", note:"標準時子午線は東経150°" },
+  { name:"ホノルル（ハワイ）", lon:-150, dir:"W", note:"標準時子午線は西経150°" },
+  { name:"ロサンゼルス（アメリカ）", lon:-120, dir:"W", note:"標準時子午線は西経120°" },
+  { name:"ニューヨーク（アメリカ）", lon:-75, dir:"W", note:"標準時子午線は西経75°" },
+  { name:"サンパウロ（ブラジル）", lon:-45, dir:"W", note:"標準時子午線は西経45°" }
+];
+
+// =========================================================
+// 4. 学習データ＆設定（localStorage）
+// =========================================================
+const STORE_KEY = "jh_social_complete_v2";
+let state = {
+  stats: {},       // { qId: { ok:0, ng:0, last: timestamp } }
+  weak: [],        // 苦手ID
+  memos: {},       // { qId: "メモ" }
+  todayDate: "",
+  todayCount: 0,
+  goal: 20,
+  streakDays: 0,
+  lastStudyDate: "",
+  settings: { theme:"light", font:1, sound:true }
+};
+
+function todayStr() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const p = JSON.parse(raw);
+      state = Object.assign(state, p);
+      state.settings = Object.assign({ theme:"light", font:1, sound:true }, p.settings || {});
+    }
+  } catch(e) {}
+  const t = todayStr();
+  if (state.todayDate !== t) {
+    state.todayDate = t;
+    state.todayCount = 0;
+  }
+  applySettings();
+}
+
+function saveState() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function applySettings() {
+  document.documentElement.setAttribute("data-theme", state.settings.theme);
+  document.getElementById("btn-theme").textContent = state.settings.theme === "dark" ? "☀️" : "🌙";
+  document.documentElement.style.setProperty("--font-scale", state.settings.font);
+  document.getElementById("btn-sound").textContent = state.settings.sound ? "🔊" : "🔇";
+}
+
+function toggleTheme() {
+  state.settings.theme = state.settings.theme === "dark" ? "light" : "dark";
+  saveState(); applySettings();
+}
+function cycleFontSize() {
+  const sizes = [0.9, 1, 1.15];
+  const idx = (sizes.indexOf(state.settings.font) + 1) % sizes.length;
+  state.settings.font = sizes[idx];
+  saveState(); applySettings();
+  showToast("文字サイズ：" + (idx===0?"小":idx===1?"標準":"大"));
+}
+function toggleSound() {
+  state.settings.sound = !state.settings.sound;
+  saveState(); applySettings();
+  if (state.settings.sound) playTone(true);
+}
+
+// Web Audio API 効果音
+let audioCtx = null;
+function playTone(isOk) {
+  if (!state.settings.sound) return;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    const now = audioCtx.currentTime;
+    if (isOk) {
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(660, now);
+      osc.frequency.setValueAtTime(880, now + 0.08);
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+      osc.start(now); osc.stop(now + 0.25);
+    } else {
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(220, now);
+      osc.frequency.setValueAtTime(170, now + 0.1);
+      gain.gain.setValueAtTime(0.08, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+      osc.start(now); osc.stop(now + 0.25);
+    }
+  } catch(e) {}
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 2000);
+}
+
+function recordStudyActivity(qId, isOk) {
+  if (!state.stats[qId]) state.stats[qId] = { ok:0, ng:0, last:0 };
+  if (isOk) state.stats[qId].ok++; else state.stats[qId].ng++;
+  state.stats[qId].last = Date.now();
+
+  const t = todayStr();
+  if (state.todayDate !== t) { state.todayDate = t; state.todayCount = 0; }
+  state.todayCount++;
+  if (state.lastStudyDate !== t) {
+    const yest = new Date(Date.now() - 86400000);
+    const yStr = `${yest.getFullYear()}-${String(yest.getMonth()+1).padStart(2,"0")}-${String(yest.getDate()).padStart(2,"0")}`;
+    state.streakDays = (state.lastStudyDate === yStr) ? state.streakDays + 1 : 1;
+    state.lastStudyDate = t;
+  }
+  saveState();
+}
+
+function isMastered(qId) {
+  const s = state.stats[qId];
+  return s && s.ok > 0 && s.ok >= s.ng;
+}
+
+// =========================================================
+// 5. ナビゲーション＆ホーム
+// =========================================================
+function switchView(id) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById("view-" + id).classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === id));
+  if (id === "home") renderHome();
+  if (id === "cards") initFlashcards();
+  window.scrollTo({ top:0, behavior:"smooth" });
+}
+
+function renderHome() {
+  const total = QUESTIONS.length;
+  const mastered = QUESTIONS.filter(q => isMastered(q.id)).length;
+  let sumOk = 0, sumAll = 0;
+  Object.values(state.stats).forEach(s => { sumOk += s.ok; sumAll += s.ok + s.ng; });
+  const acc = sumAll ? Math.round((sumOk / sumAll) * 100) : 0;
+
+  document.getElementById("st-mastery").textContent = Math.round((mastered / total) * 100) + "%";
+  document.getElementById("st-mastery-sub").textContent = `${mastered} / ${total} 問`;
+  document.getElementById("st-today").textContent = `${state.todayCount} / ${state.goal}`;
+  document.getElementById("st-days").textContent = `${state.streakDays}日`;
+  document.getElementById("st-acc").textContent = `累計正答率 ${acc}%`;
+  document.getElementById("st-weak").textContent = state.weak.length;
+
+  // 分野別バー
+  const fWrap = document.getElementById("home-field-bars");
+  fWrap.innerHTML = Object.keys(FIELDS).map(fk => {
+    const f = FIELDS[fk];
+    const qs = QUESTIONS.filter(q => q.f === fk);
+    const m = qs.filter(q => isMastered(q.id)).length;
+    const pct = Math.round((m / qs.length) * 100);
+    return `
+      <div>
+        <div style="display:flex; justify-content:space-between; font-size:0.86rem; font-weight:800; margin-bottom:4px;">
+          <span>${f.icon} ${f.name}</span><span>${m} / ${qs.length} 問 (${pct}%)</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${pct}%; background:${f.color};"></div></div>
+      </div>`;
+  }).join("");
+
+  // 25単元マップ
+  const filter = document.getElementById("home-unit-filter").value;
+  const uGrid = document.getElementById("home-unit-grid");
+  const targetUnits = filter === "all" ? UNITS : UNITS.filter(u => u.f === filter);
+  uGrid.innerHTML = targetUnits.map(u => {
+    const qs = QUESTIONS.filter(q => q.u === u.id);
+    const m = qs.filter(q => isMastered(q.id)).length;
+    const tried = qs.filter(q => state.stats[q.id]).length;
+    const pct = Math.round((m / qs.length) * 100);
+    let bCls = "badge-none", bTxt = "未着手";
+    if (pct >= 80) { bCls = "badge-master"; bTxt = "マスター"; }
+    else if (tried > 0) { bCls = "badge-doing"; bTxt = "学習中"; }
+    return `
+      <div class="unit-item" onclick="quickStartUnit('${u.f}','${u.id}')">
+        <div class="unit-item-top">
+          <span class="badge ${FIELDS[u.f].badge}">${FIELDS[u.f].name}</span>
+          <span class="badge ${bCls}">${bTxt} ${pct}%</span>
+        </div>
+        <div class="unit-name">${u.name}</div>
+        <div class="progress-bar" style="height:6px; margin-top:8px;"><div class="progress-fill" style="width:${pct}%; background:${FIELDS[u.f].color};"></div></div>
+      </div>`;
+  }).join("");
+}
+
+function quickStart(scope, count) {
+  switchView("quiz");
+  setQuizMode("choice");
+  document.getElementById("q-scope").value = scope;
+  updateQuizUnitSelect();
+  document.getElementById("q-count").value = String(count);
+  startQuiz();
+}
+function quickStartUnit(field, unitId) {
+  switchView("quiz");
+  setQuizMode("choice");
+  document.getElementById("q-scope").value = field;
+  updateQuizUnitSelect();
+  document.getElementById("q-unit").value = unitId;
+  document.getElementById("q-count").value = "10";
+  startQuiz();
+}
+
+// バックアップ・リセット・目標設定
+function openGoalModal() {
+  document.getElementById("goal-input").value = state.goal;
+  document.getElementById("goal-modal").classList.add("show");
+}
+function saveGoal() {
+  const v = Math.max(5, Math.min(200, parseInt(document.getElementById("goal-input").value, 10) || 20));
+  state.goal = v; saveState(); closeModal("goal-modal"); renderHome(); showToast("今日の目標を更新しました");
+}
+function openResetModal() { document.getElementById("reset-modal").classList.add("show"); }
+function closeModal(id) { document.getElementById(id).classList.remove("show"); }
+function confirmReset() {
+  state.stats = {}; state.weak = []; state.memos = {}; state.todayCount = 0; state.streakDays = 0;
+  saveState(); closeModal("reset-modal"); renderHome(); showToast("学習データをリセットしました");
+}
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type:"application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `social_master_backup_${todayStr()}.json`;
+  a.click();
+  showToast("バックアップを保存しました");
+}
+function importJSON(e) {
+  const file = e.target.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      if (parsed && typeof parsed === "object" && parsed.stats) {
+        state = Object.assign(state, parsed);
+        saveState(); applySettings(); renderHome(); showToast("データを復元しました！");
+      } else showToast("ファイル形式が正しくありません");
+    } catch(err) { showToast("読み込みに失敗しました"); }
+  };
+  reader.readAsText(file);
+  e.target.value = "";
+}
+
+// =========================================================
+// 6. 演習・模擬テスト
+// =========================================================
+let quizMode = "choice"; // choice | input | exam
+let qList = [], qIdx = 0, qScore = 0, qWrong = [], qAnswered = false;
+let examTimer = null, examSec = 0;
+
+function setQuizMode(m) {
+  quizMode = m;
+  document.getElementById("m-choice").classList.toggle("active", m==="choice");
+  document.getElementById("m-input").classList.toggle("active", m==="input");
+  document.getElementById("m-exam").classList.toggle("active", m==="exam");
+}
+
+function updateQuizUnitSelect() {
+  const sc = document.getElementById("q-scope").value;
+  const sel = document.getElementById("q-unit");
+  sel.innerHTML = '<option value="all">指定なし</option>';
+  const list = ["world","japan","hist"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
+  list.forEach(u => {
+    const o = document.createElement("option"); o.value = u.id; o.textContent = u.name; sel.appendChild(o);
+  });
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i=a.length-1; i>0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+
+function startQuiz(customList = null) {
+  const errEl = document.getElementById("q-setup-err");
+  errEl.style.display = "none";
+  let pool = [];
+
+  if (customList) {
+    pool = shuffle(customList);
+  } else {
+    const sc = document.getElementById("q-scope").value;
+    const un = document.getElementById("q-unit").value;
+    const cnt = parseInt(document.getElementById("q-count").value, 10);
+
+    if (sc === "smart") {
+      pool = [...QUESTIONS].sort((a, b) => {
+        const sa = state.stats[a.id], sb = state.stats[b.id];
+        const scoreA = sa ? (sa.ok / (sa.ok + sa.ng + 0.1)) + (Date.now() - sa.last > 86400000*3 ? -0.3 : 0) : 0.2;
+        const scoreB = sb ? (sb.ok / (sb.ok + sb.ng + 0.1)) + (Date.now() - sb.last > 86400000*3 ? -0.3 : 0) : 0.2;
+        return scoreA - scoreB;
+      });
+      if (un !== "all") pool = pool.filter(q => q.u === un);
+    } else {
+      pool = QUESTIONS.filter(q => {
+        if (sc === "weak") {
+          const s = state.stats[q.id];
+          const isW = state.weak.includes(q.id) || (s && s.ng > s.ok);
+          if (!isW) return false;
+        } else if (sc === "unlearned") {
+          if (state.stats[q.id]) return false;
+        } else if (sc !== "all" && q.f !== sc) return false;
+        if (un !== "all" && q.u !== un) return false;
+        return true;
+      });
+      pool = shuffle(pool);
+    }
+    if (pool.length === 0) {
+      errEl.textContent = "該当する問題がありません。別の条件を選んでください。";
+      errEl.style.display = "block";
+      return;
+    }
+    if (cnt > 0 && pool.length > cnt) pool = pool.slice(0, cnt);
+  }
+
+  qList = pool; qIdx = 0; qScore = 0; qWrong = [];
+  document.getElementById("quiz-setup").style.display = "none";
+  document.getElementById("quiz-result").style.display = "none";
+  document.getElementById("quiz-play").style.display = "block";
+
+  clearInterval(examTimer);
+  const tEl = document.getElementById("qp-timer");
+  if (quizMode === "exam") {
+    examSec = qList.length * 25; // 1問25秒目安
+    tEl.style.display = "inline";
+    updateExamTimer();
+    examTimer = setInterval(() => {
+      examSec--; updateExamTimer();
+      if (examSec <= 0) { clearInterval(examTimer); showQuizResult(); showToast("時間切れです！"); }
+    }, 1000);
+  } else {
+    tEl.style.display = "none";
+  }
+  renderQuizQ();
+}
+
+function updateExamTimer() {
+  const m = String(Math.floor(examSec / 60)).padStart(2, "0");
+  const s = String(examSec % 60).padStart(2, "0");
+  document.getElementById("qp-timer").textContent = `⏱️ ${m}:${s}`;
+}
+
+function renderQuizQ() {
+  qAnswered = false;
+  const q = qList[qIdx];
+  const f = FIELDS[q.f];
+  const u = UNITS.find(x => x.id === q.u);
+
+  const b = document.getElementById("qp-badge");
+  b.className = "badge " + f.badge; b.textContent = f.name;
+  document.getElementById("qp-unit").textContent = u ? u.name : "";
+  document.getElementById("qp-prog").textContent = `${qIdx + 1} / ${qList.length}`;
+  document.getElementById("qp-bar").style.width = `${((qIdx + 1) / qList.length) * 100}%`;
+  document.getElementById("qp-text").textContent = `Q${qIdx + 1}. ${q.q}`;
+  document.getElementById("qp-fb").className = "feedback-box";
+
+  if (quizMode === "choice" || quizMode === "exam") {
+    document.getElementById("qp-choices").style.display = "grid";
+    document.getElementById("qp-input-area").style.display = "none";
+    const wrap = document.getElementById("qp-choices");
+    wrap.innerHTML = "";
+    shuffle(q.c).forEach((txt, i) => {
+      const btn = document.createElement("button");
+      btn.className = "choice-btn";
+      btn.innerHTML = `<span class="choice-num">${i+1}</span><span>${txt}</span>`;
+      btn.onclick = () => pickChoice(btn, txt, q.a);
+      wrap.appendChild(btn);
+    });
+  } else {
+    document.getElementById("qp-choices").style.display = "none";
+    document.getElementById("qp-input-area").style.display = "flex";
+    const inp = document.getElementById("qa-input");
+    inp.value = ""; inp.disabled = false; inp.focus();
+    document.getElementById("qa-hint-text").style.display = "none";
+    document.getElementById("qa-submit-btn").style.display = "inline-flex";
+    document.getElementById("qa-self-box").style.display = "none";
+  }
+}
+
+function pickChoice(btn, selected, correct) {
+  if (qAnswered) return;
+  qAnswered = true;
+  const isOk = selected === correct;
+  document.querySelectorAll("#qp-choices .choice-btn").forEach(b => {
+    b.disabled = true;
+    const t = b.querySelector("span:last-child").textContent;
+    if (t === correct) b.classList.add("correct");
+    else if (b === btn && !isOk) b.classList.add("wrong");
+  });
+  finishQuestion(isOk);
+}
+
+function showQaHint() {
+  const q = qList[qIdx];
+  const h = document.getElementById("qa-hint-text");
+  h.textContent = `💡 ヒント：最初の1文字は「${q.a.charAt(0)}」（読み：${q.y[0].charAt(0)}…）`;
+  h.style.display = "block";
+}
+
+function normalizeAns(s) {
+  return s.trim().toLowerCase().replace(/[・\s　\-ー（）()]/g, "");
+}
+
+function submitQaInput() {
+  if (qAnswered) return;
+  const q = qList[qIdx];
+  const val = normalizeAns(document.getElementById("qa-input").value);
+  const validList = [q.a, ...q.y].map(normalizeAns);
+  if (val && validList.includes(val)) {
+    qAnswered = true;
+    document.getElementById("qa-input").disabled = true;
+    document.getElementById("qa-submit-btn").style.display = "none";
+    finishQuestion(true);
+  } else {
+    document.getElementById("qa-input").disabled = true;
+    document.getElementById("qa-submit-btn").style.display = "none";
+    document.getElementById("qa-ans-show").textContent = `${q.a}（${q.y[0]}）`;
+    document.getElementById("qa-self-box").style.display = "block";
+  }
+}
+
+function gradeQaManual(isOk) {
+  if (qAnswered) return;
+  qAnswered = true;
+  document.getElementById("qa-self-box").style.display = "none";
+  finishQuestion(isOk);
+}
+
+function finishQuestion(isOk) {
+  const q = qList[qIdx];
+  playTone(isOk);
+  recordStudyActivity(q.id, isOk);
+  if (isOk) qScore++; else qWrong.push(q);
+
+  const fb = document.getElementById("qp-fb");
+  fb.className = "feedback-box show " + (isOk ? "ok" : "ng");
+  document.getElementById("fb-title").textContent = isOk ? "⭕ 正解！" : `❌ 不正解… 正解：${q.a}`;
+  document.getElementById("fb-exp").textContent = q.e;
+  document.getElementById("fb-memo").value = state.memos[q.id] || "";
+  updateWeakBtn(q.id);
+  document.getElementById("fb-next-btn").textContent = (qIdx + 1 === qList.length) ? "結果を見る →" : "次の問題へ →";
+}
+
+function saveCurrentMemo() {
+  const qId = qList[qIdx].id;
+  const v = document.getElementById("fb-memo").value;
+  if (v.trim()) state.memos[qId] = v; else delete state.memos[qId];
+  saveState();
+}
+
+function updateWeakBtn(qId) {
+  const btn = document.getElementById("fb-weak-btn");
+  const on = state.weak.includes(qId);
+  btn.textContent = on ? "★ 苦手登録済み（解除）" : "☆ 苦手登録";
+  btn.className = on ? "btn btn-danger btn-sm" : "btn btn-outline btn-sm";
+}
+function toggleCurrentWeak() {
+  const id = qList[qIdx].id;
+  if (state.weak.includes(id)) state.weak = state.weak.filter(x => x !== id);
+  else state.weak.push(id);
+  saveState(); updateWeakBtn(id);
+}
+
+function nextQuestion() {
+  qIdx++;
+  if (qIdx < qList.length) renderQuizQ();
+  else { clearInterval(examTimer); showQuizResult(); }
+}
+
+function showQuizResult() {
+  document.getElementById("quiz-play").style.display = "none";
+  document.getElementById("quiz-result").style.display = "block";
+  const pct = Math.round((qScore / qList.length) * 100);
+  let r = "C", m = "解説を見直して再チャレンジしよう！";
+  if (pct === 100) { r = "S"; m = "パーフェクト！素晴らしい実力です！"; }
+  else if (pct >= 80) { r = "A"; m = "高得点！この調子で全単元マスターを目指そう！"; }
+  else if (pct >= 60) { r = "B"; m = "まずまず！間違えた問題を復習すると完璧です。"; }
+
+  document.getElementById("res-rank").textContent = r;
+  document.getElementById("res-score").textContent = `${qScore} / ${qList.length} 問正解（${pct}%）`;
+  document.getElementById("res-msg").textContent = m;
+
+  // 単元別正答率グラフ
+  const uMap = {};
+  qList.forEach(q => {
+    if (!uMap[q.u]) uMap[q.u] = { total:0, ng:0 };
+    uMap[q.u].total++;
+  });
+  qWrong.forEach(q => { if (uMap[q.u]) uMap[q.u].ng++; });
+  const chart = document.getElementById("res-unit-chart");
+  chart.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">📊 単元別正答率</div>` +
+    Object.keys(uMap).map(uId => {
+      const u = UNITS.find(x => x.id === uId);
+      const ok = uMap[uId].total - uMap[uId].ng;
+      const p = Math.round((ok / uMap[uId].total) * 100);
+      return `<div style="margin-bottom:8px; font-size:0.84rem;">
+        <div style="display:flex; justify-content:space-between; font-weight:700;"><span>${u?u.name:uId}</span><span>${ok}/${uMap[uId].total} (${p}%)</span></div>
+        <div class="progress-bar" style="height:7px;"><div class="progress-fill" style="width:${p}%; background:${p>=80?'var(--success)':p>=50?'var(--warn)':'var(--danger)'};"></div></div>
+      </div>`;
+    }).join("");
+
+  const retryBtn = document.getElementById("res-retry-btn");
+  const wWrap = document.getElementById("res-wrong-list");
+  if (qWrong.length > 0) {
+    retryBtn.style.display = "inline-flex";
+    wWrap.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">📝 間違えた問題の振り返り（${qWrong.length}問）</div>` +
+      qWrong.map(q => `<div style="padding:12px; background:var(--surface-2); border-left:4px solid var(--danger); border-radius:10px; margin-bottom:8px;">
+        <div style="font-weight:800; font-size:0.92rem;">${q.q}</div>
+        <div style="color:var(--danger); font-weight:800; margin:3px 0;">正解：${q.a}</div>
+        <div style="font-size:0.84rem; color:var(--text-muted);">${q.e}</div>
+      </div>`).join("");
+  } else {
+    retryBtn.style.display = "none"; wWrap.innerHTML = "";
+  }
+}
+
+function retryWrong() { if (qWrong.length) startQuiz([...qWrong]); }
+function abortQuiz() { clearInterval(examTimer); resetQuizUI(); }
+function resetQuizUI() {
+  document.getElementById("quiz-play").style.display = "none";
+  document.getElementById("quiz-result").style.display = "none";
+  document.getElementById("quiz-setup").style.display = "block";
+}
+
+// =========================================================
+// 7. 特設トレーニング（4種）
+// =========================================================
+function switchSpecial(id) {
+  document.querySelectorAll("#view-special .sub-tab").forEach(b => b.classList.toggle("active", b.dataset.sp === id));
+  ["pref","map","sort","time"].forEach(k => document.getElementById("sp-"+k).style.display = k===id ? "block" : "none");
+}
+
+// 7-1. 47都道府県
+let curPref = null;
+function nextPrefQ() {
+  const reg = document.getElementById("pref-region").value;
+  const dir = document.getElementById("pref-dir").value;
+  const pool = reg === "all" ? PREFS : PREFS.filter(p => p[2] === reg);
+  curPref = pool[Math.floor(Math.random() * pool.length)];
+  const ask = dir === "p2c" ? curPref[0] : curPref[1];
+  const ans = dir === "p2c" ? curPref[1] : curPref[0];
+  document.getElementById("pref-q").textContent = dir === "p2c"
+    ? `「${ask}」の都道府県庁所在地はどこか？`
+    : `「${ask}」を都道府県庁所在地とする都道府県はどこか？`;
+  document.getElementById("pref-hint").textContent = `💡 特徴ヒント：${curPref[3]}（${curPref[2]}地方）`;
+  document.getElementById("pref-fb").className = "feedback-box";
+
+  const wrongs = shuffle(PREFS.filter(p => p[0] !== curPref[0])).slice(0, 3).map(p => dir === "p2c" ? p[1] : p[0]);
+  const wrap = document.getElementById("pref-choices");
+  wrap.innerHTML = "";
+  shuffle([ans, ...wrongs]).forEach((txt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "choice-btn";
+    btn.innerHTML = `<span class="choice-num">${i+1}</span><span>${txt}</span>`;
+    btn.onclick = () => {
+      const ok = txt === ans; playTone(ok);
+      wrap.querySelectorAll("button").forEach(b => {
+        b.disabled = true;
+        const t = b.querySelector("span:last-child").textContent;
+        if (t === ans) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
+      });
+      const fb = document.getElementById("pref-fb");
+      fb.className = "feedback-box show " + (ok ? "ok" : "ng");
+      fb.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+ans+"」"}</div>
+        <button class="btn btn-primary btn-sm" onclick="nextPrefQ()">次の都道府県へ →</button>`;
+    };
+    wrap.appendChild(btn);
+  });
+}
+
+// 7-2. 地図記号SVG
+function setMapMode(m) {
+  document.getElementById("map-m-q").classList.toggle("active", m==="quiz");
+  document.getElementById("map-m-c").classList.toggle("active", m==="catalog");
+  document.getElementById("map-quiz-area").style.display = m==="quiz" ? "block" : "none";
+  document.getElementById("map-catalog-area").style.display = m==="catalog" ? "block" : "none";
+}
+function nextMapQ() {
+  const target = MAP_SYMBOLS[Math.floor(Math.random() * MAP_SYMBOLS.length)];
+  document.getElementById("map-svg-target").innerHTML = target.svg;
+  document.getElementById("map-fb").className = "feedback-box";
+  const wrongs = shuffle(MAP_SYMBOLS.filter(s => s.name !== target.name)).slice(0, 3).map(s => s.name);
+  const wrap = document.getElementById("map-choices");
+  wrap.innerHTML = "";
+  shuffle([target.name, ...wrongs]).forEach((txt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "choice-btn";
+    btn.innerHTML = `<span class="choice-num">${i+1}</span><span>${txt}</span>`;
+    btn.onclick = () => {
+      const ok = txt === target.name; playTone(ok);
+      wrap.querySelectorAll("button").forEach(b => {
+        b.disabled = true;
+        const t = b.querySelector("span:last-child").textContent;
+        if (t === target.name) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
+      });
+      const fb = document.getElementById("map-fb");
+      fb.className = "feedback-box show " + (ok ? "ok" : "ng");
+      fb.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+target.name+"」"}</div>
+        <button class="btn btn-primary btn-sm" onclick="nextMapQ()">次の地図記号へ →</button>`;
+    };
+    wrap.appendChild(btn);
+  });
+}
+function renderMapCatalog() {
+  document.getElementById("map-catalog-grid").innerHTML = MAP_SYMBOLS.map(s => `
+    <div class="sym-card">${s.svg}<div style="font-weight:800; font-size:0.84rem; margin-top:4px;">${s.name}</div></div>
+  `).join("");
+}
+
+// 7-3. 歴史・時代順並べ替え
+let sortItems = [];
+function newSortQuestion() {
+  sortItems = shuffle(TIMELINE_DATA).slice(0, 4);
+  document.getElementById("sort-fb").className = "feedback-box";
+  document.getElementById("sort-check-btn").disabled = false;
+  renderSortList();
+}
+function renderSortList() {
+  const wrap = document.getElementById("sort-list");
+  wrap.innerHTML = sortItems.map((item, i) => `
+    <div class="sort-item">
+      <div><span class="badge badge-hist" style="margin-right:8px;">${i+1}番目</span>${item.jp.replace(/<[^>]+>/g,"")}</div>
+      <div class="sort-btns">
+        <button class="btn btn-outline btn-sm" onclick="moveSort(${i},-1)" ${i===0?"disabled":""}>▲</button>
+        <button class="btn btn-outline btn-sm" onclick="moveSort(${i},1)" ${i===3?"disabled":""}>▼</button>
+      </div>
+    </div>
+  `).join("");
+}
+function moveSort(idx, dir) {
+  const ni = idx + dir;
+  if (ni < 0 || ni >= sortItems.length) return;
+  [sortItems[idx], sortItems[ni]] = [sortItems[ni], sortItems[idx]];
+  renderSortList();
+}
+function checkSortAnswer() {
+  document.getElementById("sort-check-btn").disabled = true;
+  const correct = [...sortItems].sort((a,b) => a.y - b.y);
+  const ok = sortItems.every((it, i) => it.y === correct[i].y);
+  playTone(ok);
+  const fb = document.getElementById("sort-fb");
+  fb.className = "feedback-box show " + (ok ? "ok" : "ng");
+  fb.innerHTML = `<div style="font-weight:900; margin-bottom:8px;">${ok ? "⭕ 完璧！正しい古い順です！" : "❌ 惜しい！正しい古い順はこちら："}</div>` +
+    correct.map((c, i) => `<div style="font-size:0.88rem; margin-bottom:4px;"><strong>${i+1}. [${c.label}]</strong> ${c.jp.replace(/<[^>]+>/g,"")}</div>`).join("");
+}
+
+// 7-4. 時差計算ランダムドリル
+function nextTimeQ() {
+  const city = TIME_CITIES[Math.floor(Math.random() * TIME_CITIES.length)];
+  const jpHour = Math.floor(Math.random() * 24);
+  const diff = (city.lon - 135) / 15; // 日本からの時差（時間）
+  let rawH = jpHour + diff;
+  let dayStr = "同じ日";
+  if (rawH < 0) { rawH += 24; dayStr = "前日"; }
+  else if (rawH >= 24) { rawH -= 24; dayStr = "翌日"; }
+  const ans = `${dayStr}の ${rawH}時`;
+
+  document.getElementById("time-q").textContent = `日本（東経135度）が「10月10日の ${jpHour}時」のとき、${city.name}は何日の何時か？`;
+  document.getElementById("time-note").textContent = `※${city.note}。サマータイムは考慮しないものとする。`;
+  document.getElementById("time-fb").className = "feedback-box";
+
+  const wrongs = new Set();
+  while (wrongs.size < 3) {
+    const fakeOff = [-2,-1,1,2,3,-3][Math.floor(Math.random()*6)];
+    let fh = rawH + fakeOff, fd = dayStr;
+    if (fh < 0) { fh += 24; fd = dayStr==="同じ日"?"前日":"同じ日"; }
+    if (fh >= 24) { fh -= 24; fd = dayStr==="同じ日"?"翌日":"同じ日"; }
+    const cand = `${fd}の ${fh}時`;
+    if (cand !== ans) wrongs.add(cand);
+  }
+  const wrap = document.getElementById("time-choices");
+  wrap.innerHTML = "";
+  shuffle([ans, ...wrongs]).forEach((txt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "choice-btn";
+    btn.innerHTML = `<span class="choice-num">${i+1}</span><span>${txt}</span>`;
+    btn.onclick = () => {
+      const ok = txt === ans; playTone(ok);
+      wrap.querySelectorAll("button").forEach(b => {
+        b.disabled = true;
+        const t = b.querySelector("span:last-child").textContent;
+        if (t === ans) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
+      });
+      const fb = document.getElementById("time-fb");
+      fb.className = "feedback-box show " + (ok ? "ok" : "ng");
+      const lonDiff = Math.abs(135 - city.lon);
+      fb.innerHTML = `<div style="font-weight:900; margin-bottom:6px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+ans+"」"}</div>
+        <div style="font-size:0.88rem; margin-bottom:10px;">
+          <strong>【途中式】</strong><br>
+          ① 経度の差：|135° − (${city.lon}°)| ＝ ${lonDiff}°<br>
+          ② 時差：${lonDiff}° ÷ 15° ＝ ${Math.abs(diff)}時間（${city.name}は日本より${diff>=0?"進んでいる":"遅れている"}）<br>
+          ③ 時刻：${jpHour}時 ${diff>=0?"+":"−"} ${Math.abs(diff)}時間 ＝ <strong>${ans}</strong>
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="nextTimeQ()">次の時差問題へ →</button>`;
+    };
+    wrap.appendChild(btn);
+  });
+}
+
+// =========================================================
+// 8. 暗記カード（残りカード周回式）
+// =========================================================
+let fcQueue = [];
+function updateFcUnits() {
+  const sc = document.getElementById("fc-scope").value;
+  const sel = document.getElementById("fc-unit");
+  sel.innerHTML = '<option value="all">すべて</option>';
+  const list = ["world","japan","hist"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
+  list.forEach(u => { const o=document.createElement("option"); o.value=u.id; o.textContent=u.name; sel.appendChild(o); });
+}
+function initFlashcards() {
+  const sc = document.getElementById("fc-scope").value;
+  const un = document.getElementById("fc-unit").value;
+  fcQueue = QUESTIONS.filter(q => {
+    if (sc === "weak" && !state.weak.includes(q.id)) return false;
+    if (sc === "unlearned" && isMastered(q.id)) return false;
+    if (["world","japan","hist"].includes(sc) && q.f !== sc) return false;
+    if (un !== "all" && q.u !== un) return false;
+    return true;
+  });
+  renderFc();
+}
+function shuffleFc() { fcQueue = shuffle(fcQueue); renderFc(); }
+function renderFc() {
+  document.getElementById("fc-count").textContent = `残り ${fcQueue.length} 枚`;
+  if (fcQueue.length === 0) {
+    document.getElementById("fc-empty").style.display = "block";
+    document.getElementById("fc-wrap").style.display = "none";
+    return;
+  }
+  document.getElementById("fc-empty").style.display = "none";
+  document.getElementById("fc-wrap").style.display = "block";
+  const q = fcQueue[0];
+  document.getElementById("flashcard").classList.remove("flipped");
+  const b = document.getElementById("fc-badge");
+  b.className = "badge " + FIELDS[q.f].badge; b.textContent = FIELDS[q.f].name;
+  document.getElementById("fc-term").textContent = q.a;
+  document.getElementById("fc-q-back").textContent = q.q;
+  document.getElementById("fc-exp-back").textContent = q.e;
+}
+function flipFc() { document.getElementById("flashcard").classList.toggle("flipped"); }
+function answerFc(known) {
+  if (!fcQueue.length) return;
+  const q = fcQueue.shift();
+  playTone(known);
+  recordStudyActivity(q.id, known);
+  if (known) {
+    state.weak = state.weak.filter(id => id !== q.id);
+  } else {
+    if (!state.weak.includes(q.id)) state.weak.push(q.id);
+    fcQueue.push(q); // 後ろへ回す
+  }
+  saveState();
+  renderFc();
+}
+
+// =========================================================
+// 9. 赤シート・重要比較表・要点まとめ・対比年表・検索
+// =========================================================
+function toggleRedSheet() {
+  const on = document.body.classList.toggle("red-on");
+  document.getElementById("red-btn").textContent = on ? "赤シート：ON" : "赤シート：OFF";
+  if (!on) document.querySelectorAll(".red-term.rev").forEach(el => el.classList.remove("rev"));
+}
+document.addEventListener("click", e => {
+  if (e.target.classList.contains("red-term") && document.body.classList.contains("red-on")) {
+    e.target.classList.toggle("rev");
+  }
+});
+
+function switchStudy(id) {
+  document.querySelectorAll("#view-study .sub-tab").forEach(b => b.classList.toggle("active", b.dataset.st === id));
+  ["comp","summary","timeline","search"].forEach(k => document.getElementById("st-"+k).style.display = k===id ? "block" : "none");
+  if (id === "search") runSearch();
+}
+
+function renderComparisons() {
+  document.getElementById("st-comp").innerHTML = `
+    <div class="card">
+      <div class="section-title">🏛️ 江戸の三大改革 比較表</div>
+      <div class="comp-table-wrap"><table class="comp-table">
+        <tr><th>改革名</th><th>時期・中心人物</th><th>主な政策・特徴</th></tr>
+        <tr><td><span class="red-term">享保の改革</span></td><td>1716年〜 / 8代将軍 <span class="red-term">徳川吉宗</span></td><td>倹約令、新田開発、上げ米の制、<span class="red-term">目安箱</span>、<span class="red-term">公事方御定書</span></td></tr>
+        <tr><td><span class="red-term">寛政の改革</span></td><td>1787年〜 / 老中 <span class="red-term">松平定信</span></td><td>倹約令、<span class="red-term">棄捐令</span>（旗本・御家人の借金帳消し）、囲い米、寛政異学の禁</td></tr>
+        <tr><td><span class="red-term">天保の改革</span></td><td>1841年〜 / 老中 <span class="red-term">水野忠邦</span></td><td>厳しい倹約令、<span class="red-term">株仲間の解散</span>、人返しの法（約2年で失敗）</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="section-title">🎨 日本の主な文化 比較表（飛鳥〜化政）</div>
+      <div class="comp-table-wrap"><table class="comp-table">
+        <tr><th>文化名</th><th>時代・特色</th><th>代表作・人物</th></tr>
+        <tr><td><span class="red-term">天平文化</span></td><td>奈良時代 / 唐・シルクロードの影響、国際色豊か</td><td>東大寺大仏、正倉院、唐招提寺（鑑真）、『万葉集』</td></tr>
+        <tr><td><span class="red-term">国風文化</span></td><td>平安中期 / かな文字、日本独自の貴族文化</td><td>『源氏物語』（紫式部）、『枕草子』（清少納言）、平等院鳳凰堂</td></tr>
+        <tr><td><span class="red-term">鎌倉文化</span></td><td>鎌倉時代 / 武士の気風、力強く写実的</td><td>運慶・快慶の金剛力士像、『平家物語』、鎌倉新仏教（法然・親鸞ら）</td></tr>
+        <tr><td><span class="red-term">東山文化</span></td><td>室町後期 / 禅宗・わびさび、現在の和室の原型</td><td>銀閣（慈照寺）、<span class="red-term">書院造</span>、水墨画（雪舟） ※義満のころは金閣の北山文化</td></tr>
+        <tr><td><span class="red-term">桃山文化</span></td><td>安土桃山 / 大名・豪商の豪華で壮大な文化</td><td>姫路城、狩野永徳の障壁画、千利休のわび茶、かぶき踊り</td></tr>
+        <tr><td><span class="red-term">元禄文化</span></td><td>江戸前期 / 上方（京都・大坂）の町人文化</td><td>井原西鶴、近松門左衛門、<span class="red-term">松尾芭蕉</span>『奥の細道』、菱川師宣</td></tr>
+        <tr><td><span class="red-term">化政文化</span></td><td>江戸後期 / 江戸中心の庶民・町人文化</td><td><span class="red-term">葛飾北斎</span>、歌川広重、十返舎一九、国学（本居宣長）・蘭学（杉田玄白）</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="section-title">🌦️ 日本の6つの気候区分 比較表</div>
+      <div class="comp-table-wrap"><table class="comp-table">
+        <tr><th>気候区分</th><th>特徴</th></tr>
+        <tr><td><span class="red-term">太平洋の気候</span></td><td>夏は南東季節風で降水量が多く、冬は乾燥して晴天が多い。</td></tr>
+        <tr><td><span class="red-term">日本海の気候</span></td><td>冬に北西季節風が対馬海流の湿気を含み、大雪（降水量多）になる。</td></tr>
+        <tr><td><span class="red-term">瀬戸内の気候</span></td><td>中国山地・四国山地に挟まれ、一年中降水量が少なく温暖。</td></tr>
+        <tr><td><span class="red-term">中央高地の気候</span></td><td>内陸で標高が高く、夏と冬・昼と夜の気温差が大きい。降水量少なめ。</td></tr>
+        <tr><td><span class="red-term">北海道の気候</span></td><td>亜寒帯に属し、梅雨や台風の影響が少なく冬は厳しい寒さ。</td></tr>
+        <tr><td><span class="red-term">南西諸島の気候</span></td><td>一年中温暖で降水量が多く、台風がよく通過する。</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="section-title">🌍 世界の気候帯 比較表</div>
+      <div class="comp-table-wrap"><table class="comp-table">
+        <tr><th>気候帯</th><th>主な気候区分と特徴</th></tr>
+        <tr><td><span class="red-term">熱帯</span></td><td>熱帯雨林気候（一年中高温多雨・スコール）／サバナ気候（雨季と乾季）</td></tr>
+        <tr><td><span class="red-term">乾燥帯</span></td><td>砂漠気候（ほとんど雨なし）／ステップ気候（短い草・遊牧）</td></tr>
+        <tr><td><span class="red-term">温帯</span></td><td>地中海性気候（夏乾燥・冬雨）／西岸海洋性気候（暖流と偏西風で冬温暖）／温暖湿潤気候</td></tr>
+        <tr><td><span class="red-term">冷帯（亜寒帯）</span></td><td>冬は長く厳しい寒さ、夏は短い。針葉樹林の<span class="red-term">タイガ</span>が広がる。</td></tr>
+        <tr><td><span class="red-term">寒帯</span></td><td>ツンドラ気候（夏だけコケ・永久凍土）／氷雪気候（一年中氷雪）</td></tr>
+      </table></div>
+    </div>`;
+}
+
+function renderSummary() {
+  const f = document.getElementById("sum-filter").value;
+  const list = f === "all" ? UNITS : UNITS.filter(u => u.f === f);
+  document.getElementById("sum-list").innerHTML = list.map(u => {
+    const qs = QUESTIONS.filter(q => q.u === u.id);
+    return `<div class="card" style="padding:16px;">
+      <div style="font-weight:800; margin-bottom:10px;"><span class="badge ${FIELDS[u.f].badge}" style="margin-right:6px;">${FIELDS[u.f].name}</span>${u.name}</div>
+      <ul style="padding-left:18px; font-size:0.9rem; line-height:1.8;">
+        ${qs.map(q => `<li>${q.q} → <span class="red-term">${q.a}</span>（${q.e}）</li>`).join("")}
+      </ul>
+    </div>`;
+  }).join("");
+}
+
+function renderTimeline() {
+  const era = document.getElementById("tl-era-filter").value;
+  const list = era === "all" ? TIMELINE_DATA : TIMELINE_DATA.filter(t => t.era === era);
+  document.getElementById("tl-body").innerHTML = list.map(t => `
+    <div class="tl-grid">
+      <div><strong>${t.label}</strong> <span class="badge badge-hist">${t.era}</span></div>
+      <div>${t.jp}</div>
+      <div style="color:var(--text-muted);">${t.world}</div>
+    </div>
+  `).join("");
+}
+
+function runSearch() {
+  const kw = document.getElementById("search-box").value.trim().toLowerCase();
+  const hits = kw === "" ? QUESTIONS.slice(0, 25) : QUESTIONS.filter(q =>
+    q.a.toLowerCase().includes(kw) || q.q.toLowerCase().includes(kw) || q.e.toLowerCase().includes(kw) ||
+    q.y.some(y => y.toLowerCase().includes(kw)) || (state.memos[q.id] || "").toLowerCase().includes(kw)
+  );
+  document.getElementById("search-meta").textContent = kw === "" ? `全250問中 最初の25件を表示（検索すると全件から絞り込み）` : `「${kw}」の検索結果：${hits.length}件`;
+  document.getElementById("search-list").innerHTML = hits.map(q => `
+    <div class="card" style="padding:14px; margin-bottom:10px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+        <span style="font-weight:900; color:var(--primary); font-size:1.02rem;">${q.a} <span style="font-size:0.78rem; color:var(--text-muted);">(${q.y[0]})</span></span>
+        <span class="badge ${FIELDS[q.f].badge}">${FIELDS[q.f].name}</span>
+      </div>
+      <div style="font-weight:700; font-size:0.88rem; margin-bottom:4px;">${q.q}</div>
+      <div style="font-size:0.84rem; color:var(--text-muted); margin-bottom:8px;">${q.e}</div>
+      <input type="text" placeholder="📝 マイメモを入力（自動保存）" value="${(state.memos[q.id]||"").replace(/"/g,'&quot;')}"
+        style="font-size:0.82rem; padding:6px 10px;" oninput="saveMemoById(${q.id}, this.value)">
+    </div>
+  `).join("");
+}
+function saveMemoById(id, val) {
+  if (val.trim()) state.memos[id] = val; else delete state.memos[id];
+  saveState();
+}
+
+// =========================================================
+// 10. キーボードショートカット
+// =========================================================
+document.addEventListener("keydown", e => {
+  const tag = document.activeElement.tagName;
+  // 暗記カード Space反転
+  if (document.getElementById("view-cards").classList.contains("active") && e.code === "Space" && tag !== "INPUT") {
+    e.preventDefault(); flipFc(); return;
+  }
+  // クイズプレイ中
+  if (document.getElementById("view-quiz").classList.contains("active") && document.getElementById("quiz-play").style.display === "block") {
+    if (!qAnswered && (quizMode === "choice" || quizMode === "exam") && ["1","2","3","4"].includes(e.key)) {
+      const btns = document.querySelectorAll("#qp-choices .choice-btn");
+      const idx = parseInt(e.key, 10) - 1;
+      if (btns[idx]) btns[idx].click();
+    } else if (e.key === "Enter") {
+      if (qAnswered) { e.preventDefault(); nextQuestion(); }
+      else if (quizMode === "input" && document.getElementById("qa-submit-btn").style.display !== "none") {
+        e.preventDefault(); submitQaInput();
+      }
+    }
+  }
+});
+
+// =========================================================
+// 11. 初期化
+// =========================================================
+window.onload = function() {
+  loadState();
+  updateQuizUnitSelect();
+  updateFcUnits();
+  renderHome();
+  nextPrefQ();
+  nextMapQ();
+  renderMapCatalog();
+  newSortQuestion();
+  nextTimeQ();
+  renderComparisons();
+  renderSummary();
+  renderTimeline();
+};
+</script>
+</body>
+</html>
