@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中学1・2年 社会完全マスター｜全25単元250問＋特設ドリル</title>
+<title>中学1・2年 理科完全マスター｜全25単元250問＋特設ドリル</title>
 <style>
   :root {
     --bg: #f1f5f9;
@@ -15,14 +15,14 @@
     --border: #e2e8f0;
     --primary: #2563eb;
     --primary-bg: #eff6ff;
-    --world: #2563eb;
-    --world-bg: #eff6ff;
-    --japan: #059669;
-    --japan-bg: #ecfdf5;
-    --hist: #d97706;
-    --hist-bg: #fffbeb;
-    --special: #7c3aed;
-    --special-bg: #f5f3ff;
+    --bio: #059669;
+    --bio-bg: #ecfdf5;
+    --chem: #7c3aed;
+    --chem-bg: #f5f3ff;
+    --phys: #2563eb;
+    --phys-bg: #eff6ff;
+    --earth: #d97706;
+    --earth-bg: #fffbeb;
     --danger: #dc2626;
     --danger-bg: #fef2f2;
     --success: #16a34a;
@@ -46,10 +46,10 @@
     --border: #334155;
     --primary: #3b82f6;
     --primary-bg: rgba(59, 130, 246, 0.18);
-    --world-bg: rgba(59, 130, 246, 0.18);
-    --japan-bg: rgba(16, 185, 129, 0.18);
-    --hist-bg: rgba(245, 158, 11, 0.18);
-    --special-bg: rgba(139, 92, 246, 0.18);
+    --bio-bg: rgba(16, 185, 129, 0.18);
+    --chem-bg: rgba(139, 92, 246, 0.18);
+    --phys-bg: rgba(59, 130, 246, 0.18);
+    --earth-bg: rgba(245, 158, 11, 0.18);
     --danger-bg: rgba(239, 68, 68, 0.18);
     --success-bg: rgba(34, 197, 94, 0.18);
     --warn-bg: rgba(245, 158, 11, 0.18);
@@ -98,7 +98,7 @@
   }
   .logo-badge {
     width: 34px; height: 34px; border-radius: 10px;
-    background: linear-gradient(135deg, var(--world), var(--japan), var(--hist));
+    background: linear-gradient(135deg, var(--bio), var(--phys), var(--chem));
     color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0;
   }
   .nav-desktop { display: flex; gap: 4px; flex-wrap: wrap; }
@@ -159,17 +159,16 @@
   .btn-danger { background: var(--danger-bg); color: var(--danger); border: 1px solid rgba(220,38,38,0.3); }
   .btn-success { background: var(--success); color: #fff; }
   .btn-warn { background: var(--warn); color: #fff; }
-  .btn-special { background: var(--special); color: #fff; }
   .btn-sm { padding: 6px 12px; font-size: 0.82rem; border-radius: 8px; }
 
   .badge {
     display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
     font-size: 0.74rem; font-weight: 800; white-space: nowrap;
   }
-  .badge-world { background: var(--world-bg); color: var(--world); }
-  .badge-japan { background: var(--japan-bg); color: var(--japan); }
-  .badge-hist { background: var(--hist-bg); color: var(--hist); }
-  .badge-special { background: var(--special-bg); color: var(--special); }
+  .badge-bio { background: var(--bio-bg); color: var(--bio); }
+  .badge-chem { background: var(--chem-bg); color: var(--chem); }
+  .badge-phys { background: var(--phys-bg); color: var(--phys); }
+  .badge-earth { background: var(--earth-bg); color: var(--earth); }
   .badge-master { background: var(--success-bg); color: var(--success); }
   .badge-doing { background: var(--warn-bg); color: var(--warn); }
   .badge-none { background: var(--surface-2); color: var(--text-muted); }
@@ -196,7 +195,7 @@
 
   /* ホーム */
   .hero {
-    background: linear-gradient(135deg, #1d4ed8 0%, #059669 55%, #d97706 100%);
+    background: linear-gradient(135deg, #059669 0%, #2563eb 52%, #7c3aed 100%);
     color: #fff; border-radius: var(--radius); padding: 22px; margin-bottom: 16px;
     box-shadow: var(--shadow-lg); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
   }
@@ -252,19 +251,19 @@
   }
   .sub-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-  /* 地図記号SVG */
-  .map-sym-box {
-    width: 120px; height: 120px; margin: 12px auto; background: #fff; border-radius: 16px;
+  /* 理科記号SVG */
+  .sci-sym-box {
+    width: 140px; height: 110px; margin: 12px auto; background: #fff; border-radius: 16px;
     border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; padding: 12px;
   }
-  .sym-catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+  .sym-catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
   .sym-card {
     background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
     padding: 10px; text-align: center;
   }
-  .sym-card svg { width: 54px; height: 54px; background: #fff; border-radius: 8px; padding: 4px; }
+  .sym-card svg { width: 68px; height: 54px; background: #fff; border-radius: 8px; padding: 4px; }
 
-  /* 時代順並べ替え */
+  /* 実験手順並べ替え */
   .sort-item {
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
     padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border: 1.5px solid var(--border); margin-bottom: 8px;
@@ -279,13 +278,14 @@
   }
   .flashcard.flipped { transform: rotateY(180deg); }
   .fc-face {
-    position: absolute; inset: 0; backface-visibility: hidden; background: var(--surface);
+    position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--surface);
     border-radius: 18px; border: 2px solid var(--border); box-shadow: var(--shadow-lg);
-    padding: 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+    padding: 44px 22px 22px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+    overflow-y: auto;
   }
   .fc-back { transform: rotateY(180deg); background: var(--surface-2); border-color: var(--primary); }
 
-  /* 赤シート＆比較表＆年表 */
+  /* 赤シート＆比較表＆公式集 */
   .red-bar {
     display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
     background: var(--danger-bg); border: 1.5px solid rgba(220,38,38,0.35); padding: 11px 16px; border-radius: 12px; margin-bottom: 14px;
@@ -301,8 +301,9 @@
   }
   table.comp-table th { background: var(--surface-2); font-weight: 800; }
 
-  .tl-grid { display: grid; grid-template-columns: 110px 1fr 1fr; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
-  .tl-head { font-weight: 800; background: var(--surface-2); padding: 10px; border-radius: 8px; }
+  .formula-grid { display: grid; grid-template-columns: 160px 1fr 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; align-items: center; }
+  .formula-head { font-weight: 800; background: var(--surface-2); padding: 10px; border-radius: 8px; }
+  .formula-eq { font-family: "Menlo", "Consolas", monospace; font-weight: 800; font-size: 0.94rem; }
 
   /* モーダル */
   .modal-overlay {
@@ -323,7 +324,7 @@
     .nav-desktop { display: none; }
     .nav-mobile { display: flex; }
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
-    .tl-grid { grid-template-columns: 1fr; gap: 4px; }
+    .formula-grid { grid-template-columns: 1fr; gap: 4px; }
   }
 </style>
 </head>
@@ -332,15 +333,15 @@
 <header>
   <div class="header-inner">
     <div class="logo" onclick="switchView('home')">
-      <div class="logo-badge">🌏</div>
-      <span>社会完全マスター</span>
+      <div class="logo-badge">🔬</div>
+      <span>理科完全マスター</span>
     </div>
     <nav class="nav-desktop">
       <button class="nav-btn active" data-view="home" onclick="switchView('home')">🏠 ホーム</button>
       <button class="nav-btn" data-view="quiz" onclick="switchView('quiz')">✏️ 演習・模試</button>
       <button class="nav-btn" data-view="special" onclick="switchView('special')">🎯 特設ドリル</button>
       <button class="nav-btn" data-view="cards" onclick="switchView('cards')">🗂️ 暗記カード</button>
-      <button class="nav-btn" data-view="study" onclick="switchView('study')">📖 まとめ・年表</button>
+      <button class="nav-btn" data-view="study" onclick="switchView('study')">📖 まとめ・公式</button>
     </nav>
     <div class="header-tools">
       <button class="icon-btn" id="btn-sound" title="効果音 ON/OFF" onclick="toggleSound()">🔊</button>
@@ -363,8 +364,8 @@
   <section id="view-home" class="view active">
     <div class="hero">
       <div>
-        <h1>中学1・2年 社会 全25単元・250問完全網羅</h1>
-        <p>世界地理・日本地理・歴史＋47都道府県・地図記号・時代並べ替え・時差計算までこれ1つで完結！</p>
+        <h1>中学1・2年 理科 全25単元・250問完全網羅</h1>
+        <p>生物・化学・物理・地学＋化学式・回路/天気記号SVG・実験手順並べ替え・理科計算ドリルまでこれ1つで完結！</p>
       </div>
       <div class="hero-btns">
         <button class="btn" onclick="quickStart('smart', 10)">🧠 スマート復習10問</button>
@@ -397,7 +398,7 @@
     </div>
 
     <div class="card">
-      <div class="section-title">📊 分野別 達成率</div>
+      <div class="section-title">📊 4分野別 達成率</div>
       <div id="home-field-bars" style="display:grid; gap:12px;"></div>
     </div>
 
@@ -405,10 +406,11 @@
       <div class="section-title">
         <span>📚 全25単元 習熟度マップ（タップで即演習）</span>
         <select id="home-unit-filter" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="renderHome()">
-          <option value="all">すべて表示</option>
-          <option value="world">🌏 世界地理（8単元）</option>
-          <option value="japan">🗾 日本地理（11単元）</option>
-          <option value="hist">🏯 歴史（6単元）</option>
+          <option value="all">すべて表示（25単元）</option>
+          <option value="bio">🌿 生物（6単元）</option>
+          <option value="chem">🧪 化学（6単元）</option>
+          <option value="phys">⚡ 物理（7単元）</option>
+          <option value="earth">🌋 地学（6単元）</option>
         </select>
       </div>
       <div class="unit-grid" id="home-unit-grid"></div>
@@ -448,9 +450,10 @@
             <option value="smart">🧠 スマート復習（正答率低・未復習優先）</option>
             <option value="weak">🔥 弱点克服（間違い＋苦手マーク）</option>
             <option value="unlearned">🌱 未学習のみ</option>
-            <option value="world">🌏 世界地理（8単元）</option>
-            <option value="japan">🗾 日本地理（11単元）</option>
-            <option value="hist">🏯 歴史（6単元）</option>
+            <option value="bio">🌿 生物（6単元）</option>
+            <option value="chem">🧪 化学（6単元）</option>
+            <option value="phys">⚡ 物理（7単元）</option>
+            <option value="earth">🌋 地学（6単元）</option>
           </select>
         </div>
         <div class="form-group">
@@ -475,7 +478,7 @@
     <div id="quiz-play" class="card" style="display:none;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
         <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-          <span id="qp-badge" class="badge badge-world">分野</span>
+          <span id="qp-badge" class="badge badge-bio">分野</span>
           <span id="qp-unit" style="font-size:0.82rem; color:var(--text-muted); font-weight:700;"></span>
         </div>
         <div style="display:flex; align-items:center; gap:10px;">
@@ -493,7 +496,7 @@
 
       <div id="qp-input-area" style="display:none; flex-direction:column; gap:10px;">
         <div style="display:flex; gap:8px;">
-          <input type="text" id="qa-input" placeholder="漢字またはひらがなで入力（空欄でも可）" autocomplete="off">
+          <input type="text" id="qa-input" placeholder="漢字・ひらがな・記号で入力（空欄でも可）" autocomplete="off">
           <button class="btn btn-outline btn-sm" onclick="showQaHint()" style="white-space:nowrap;">💡 1文字ヒント</button>
         </div>
         <div id="qa-hint-text" style="font-size:0.85rem; color:var(--warn); font-weight:700; display:none;"></div>
@@ -523,7 +526,7 @@
 
     <div id="quiz-result" class="card" style="display:none;">
       <div style="text-align:center; padding:12px 0;">
-        <div id="res-rank" style="width:78px; height:78px; border-radius:50%; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; font-size:2.2rem; font-weight:900; color:#fff; background:linear-gradient(135deg,var(--primary),var(--special));">S</div>
+        <div id="res-rank" style="width:78px; height:78px; border-radius:50%; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; font-size:2.2rem; font-weight:900; color:#fff; background:linear-gradient(135deg,var(--primary),var(--chem));">S</div>
         <h2 id="res-score" style="font-size:1.4rem; font-weight:900;"></h2>
         <p id="res-msg" style="color:var(--text-muted); margin:4px 0 16px;"></p>
         <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:8px;">
@@ -540,81 +543,96 @@
   <!-- 3. 特設トレーニング（4種） -->
   <section id="view-special" class="view">
     <div class="sub-tabs">
-      <button class="sub-tab active" data-sp="pref" onclick="switchSpecial('pref')">🗾 47都道府県</button>
-      <button class="sub-tab" data-sp="map" onclick="switchSpecial('map')">🗺️ 地図記号SVG</button>
-      <button class="sub-tab" data-sp="sort" onclick="switchSpecial('sort')">⏳ 時代順並べ替え</button>
-      <button class="sub-tab" data-sp="time" onclick="switchSpecial('time')">🕒 時差計算ドリル</button>
+      <button class="sub-tab active" data-sp="chem" onclick="switchSpecial('chem')">🧪 化学式・反応式</button>
+      <button class="sub-tab" data-sp="sym" onclick="switchSpecial('sym')">🔌 電気・天気記号SVG</button>
+      <button class="sub-tab" data-sp="exp" onclick="switchSpecial('exp')">🔬 実験手順並べ替え</button>
+      <button class="sub-tab" data-sp="calc" onclick="switchSpecial('calc')">🧮 理科計算ドリル</button>
     </div>
 
-    <!-- 特設1: 47都道府県 -->
-    <div id="sp-pref" class="card">
-      <div class="section-title">🗾 都道府県・県庁所在地マスター（全47都道府県）</div>
+    <!-- 特設1: 化学式・化学反応式 -->
+    <div id="sp-chem" class="card">
+      <div class="section-title">🧪 化学式・化学反応式マスター</div>
       <div class="form-grid" style="margin-bottom:12px;">
         <div class="form-group">
-          <label>地方で絞り込み</label>
-          <select id="pref-region" onchange="nextPrefQ()">
-            <option value="all">全国ランダム（47都道府県）</option>
-            <option value="北海道・東北">北海道・東北</option>
-            <option value="関東">関東</option>
-            <option value="中部">中部</option>
-            <option value="近畿">近畿</option>
-            <option value="中国・四国">中国・四国</option>
-            <option value="九州・沖縄">九州・沖縄</option>
+          <label>カテゴリ</label>
+          <select id="chem-cat" onchange="nextChemQ()">
+            <option value="all">すべて（元素・化学式・反応式）</option>
+            <option value="elem">元素記号（14種）</option>
+            <option value="form">化学式（20種）</option>
+            <option value="react">化学反応式（12種）</option>
           </select>
         </div>
         <div class="form-group">
           <label>出題方向</label>
-          <select id="pref-dir" onchange="nextPrefQ()">
-            <option value="p2c">都道府県名 → 県庁所在地</option>
-            <option value="c2p">県庁所在地 → 都道府県名</option>
+          <select id="chem-dir" onchange="nextChemQ()">
+            <option value="n2f">物質名・反応 → 記号・式</option>
+            <option value="f2n">記号・式 → 物質名・反応</option>
           </select>
         </div>
       </div>
-      <div id="pref-q" class="quiz-q-text" style="margin-top:8px;"></div>
-      <div id="pref-hint" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:12px;"></div>
-      <div id="pref-choices" class="choices-grid"></div>
-      <div id="pref-fb" class="feedback-box"></div>
+      <div id="chem-q" class="quiz-q-text" style="margin-top:8px;"></div>
+      <div id="chem-hint" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:12px;"></div>
+      <div id="chem-choices" class="choices-grid"></div>
+      <div id="chem-fb" class="feedback-box"></div>
     </div>
 
-    <!-- 特設2: 地図記号 -->
-    <div id="sp-map" class="card" style="display:none;">
+    <!-- 特設2: 電気用図記号・天気記号SVG -->
+    <div id="sp-sym" class="card" style="display:none;">
       <div class="section-title">
-        <span>🗺️ 地図記号ビジュアルクイズ（全22種）</span>
+        <span>🔌 電気用図記号・天気記号SVG（全24種）</span>
         <div class="mode-toggle" style="width:200px;">
-          <button id="map-m-q" class="active" onclick="setMapMode('quiz')">クイズ</button>
-          <button id="map-m-c" onclick="setMapMode('catalog')">図鑑一覧</button>
+          <button id="sym-m-q" class="active" onclick="setSymMode('quiz')">クイズ</button>
+          <button id="sym-m-c" onclick="setSymMode('catalog')">図鑑一覧</button>
         </div>
       </div>
-      <div id="map-quiz-area">
-        <div class="map-sym-box" id="map-svg-target"></div>
-        <div style="text-align:center; font-weight:800; margin-bottom:12px;">この地図記号は何を表しているか？</div>
-        <div id="map-choices" class="choices-grid"></div>
-        <div id="map-fb" class="feedback-box"></div>
+      <div class="form-group" style="max-width:260px; margin-bottom:10px;">
+        <select id="sym-cat" onchange="nextSymQ(); renderSymCatalog();">
+          <option value="all">すべて（24種）</option>
+          <option value="elec">電気用図記号（14種）</option>
+          <option value="weather">天気記号（10種）</option>
+        </select>
       </div>
-      <div id="map-catalog-area" style="display:none;">
-        <div class="sym-catalog" id="map-catalog-grid"></div>
+      <div id="sym-quiz-area">
+        <div class="sci-sym-box" id="sym-svg-target"></div>
+        <div id="sym-prompt" style="text-align:center; font-weight:800; margin-bottom:12px;">この記号は何を表しているか？</div>
+        <div id="sym-choices" class="choices-grid"></div>
+        <div id="sym-fb" class="feedback-box"></div>
+      </div>
+      <div id="sym-catalog-area" style="display:none;">
+        <div class="sym-catalog" id="sym-catalog-grid"></div>
       </div>
     </div>
 
-    <!-- 特設3: 時代順並べ替え -->
-    <div id="sp-sort" class="card" style="display:none;">
-      <div class="section-title">⏳ 歴史・時代順並べ替えクイズ</div>
-      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:12px;">以下の4つの出来事を、<strong>古い順（上から1→4）</strong>に並べ替えて判定しよう！</p>
-      <div id="sort-list"></div>
+    <!-- 特設3: 実験手順並べ替え -->
+    <div id="sp-exp" class="card" style="display:none;">
+      <div class="section-title">🔬 重要実験・手順並べ替えクイズ（全12テーマ）</div>
+      <div id="exp-theme" style="font-weight:900; color:var(--primary); font-size:1.05rem; margin-bottom:4px;"></div>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:12px;">以下の4つの手順を、<strong>正しい順番（上から1→4）</strong>に並べ替えて判定しよう！</p>
+      <div id="exp-list"></div>
       <div style="display:flex; gap:10px; margin-top:12px;">
-        <button class="btn btn-primary" id="sort-check-btn" onclick="checkSortAnswer()">判定する</button>
-        <button class="btn btn-outline" onclick="newSortQuestion()">次の問題へ →</button>
+        <button class="btn btn-primary" id="exp-check-btn" onclick="checkExpAnswer()">判定する</button>
+        <button class="btn btn-outline" onclick="newExpQuestion()">次の実験へ →</button>
       </div>
-      <div id="sort-fb" class="feedback-box"></div>
+      <div id="exp-fb" class="feedback-box"></div>
     </div>
 
-    <!-- 特設4: 時差計算ランダムドリル -->
-    <div id="sp-time" class="card" style="display:none;">
-      <div class="section-title">🕒 時差計算ランダムドリル（途中式解説付き）</div>
-      <div id="time-q" class="quiz-q-text" style="margin-top:6px;"></div>
-      <div id="time-note" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:12px;"></div>
-      <div id="time-choices" class="choices-grid"></div>
-      <div id="time-fb" class="feedback-box"></div>
+    <!-- 特設4: 理科計算ランダムドリル -->
+    <div id="sp-calc" class="card" style="display:none;">
+      <div class="section-title">
+        <span>🧮 理科計算ランダムドリル（途中式解説付き）</span>
+        <select id="calc-type" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="nextCalcQ()">
+          <option value="all">全分野ランダム</option>
+          <option value="density">密度（g/cm³）</option>
+          <option value="conc">質量パーセント濃度（%）</option>
+          <option value="ohm">オームの法則・電力（V・A・Ω・W）</option>
+          <option value="quake">地震（速さ・震源距離）</option>
+          <option value="pressure">圧力（Pa）・音速（m/s）</option>
+        </select>
+      </div>
+      <div id="calc-q" class="quiz-q-text" style="margin-top:6px;"></div>
+      <div id="calc-note" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:12px;"></div>
+      <div id="calc-choices" class="choices-grid"></div>
+      <div id="calc-fb" class="feedback-box"></div>
     </div>
   </section>
 
@@ -629,9 +647,10 @@
             <option value="all">全範囲（250問）</option>
             <option value="weak">🔥 苦手登録のみ</option>
             <option value="unlearned">🌱 未習得のみ</option>
-            <option value="world">🌏 世界地理</option>
-            <option value="japan">🗾 日本地理</option>
-            <option value="hist">🏯 歴史</option>
+            <option value="bio">🌿 生物</option>
+            <option value="chem">🧪 化学</option>
+            <option value="phys">⚡ 物理</option>
+            <option value="earth">🌋 地学</option>
           </select>
         </div>
         <div class="form-group">
@@ -655,7 +674,7 @@
       <div class="flashcard-scene">
         <div class="flashcard" id="flashcard" onclick="flipFc()">
           <div class="fc-face">
-            <span id="fc-badge" class="badge badge-world" style="position:absolute; top:14px; left:16px;">分野</span>
+            <span id="fc-badge" class="badge badge-bio" style="position:absolute; top:14px; left:16px;">分野</span>
             <div id="fc-term" style="font-size:1.5rem; font-weight:900;"></div>
             <div style="font-size:0.82rem; color:var(--text-muted); margin-top:12px;">タップまたはSpaceキーで解説を表示</div>
           </div>
@@ -672,12 +691,12 @@
     </div>
   </section>
 
-  <!-- 5. まとめ・比較表・年表・検索 -->
+  <!-- 5. まとめ・比較表・公式集・検索 -->
   <section id="view-study" class="view">
     <div class="red-bar">
       <div>
         <div style="font-weight:800; color:var(--danger);">🔴 赤シート暗記モード</div>
-        <div style="font-size:0.8rem; color:var(--text-muted);">ONで重要語句を隠します。タップで1つずつ確認できます。</div>
+        <div style="font-size:0.8rem; color:var(--text-muted);">ONで重要語句・公式を隠します。タップで1つずつ確認できます。</div>
       </div>
       <button id="red-btn" class="btn btn-danger btn-sm" onclick="toggleRedSheet()">赤シート：OFF</button>
     </div>
@@ -685,7 +704,7 @@
     <div class="sub-tabs">
       <button class="sub-tab active" data-st="comp" onclick="switchStudy('comp')">📊 重要比較表</button>
       <button class="sub-tab" data-st="summary" onclick="switchStudy('summary')">📘 全25単元まとめ</button>
-      <button class="sub-tab" data-st="timeline" onclick="switchStudy('timeline')">⏳ 日本×世界 対比年表</button>
+      <button class="sub-tab" data-st="formula" onclick="switchStudy('formula')">📐 必須公式・法則集</button>
       <button class="sub-tab" data-st="search" onclick="switchStudy('search')">🔍 用語検索＆マイメモ</button>
     </div>
 
@@ -693,31 +712,31 @@
     <div id="st-summary" style="display:none;">
       <select id="sum-filter" style="margin-bottom:12px;" onchange="renderSummary()">
         <option value="all">すべての分野</option>
-        <option value="world">🌏 世界地理</option>
-        <option value="japan">🗾 日本地理</option>
-        <option value="hist">🏯 歴史</option>
+        <option value="bio">🌿 生物</option>
+        <option value="chem">🧪 化学</option>
+        <option value="phys">⚡ 物理</option>
+        <option value="earth">🌋 地学</option>
       </select>
       <div id="sum-list"></div>
     </div>
-    <div id="st-timeline" style="display:none;">
+    <div id="st-formula" style="display:none;">
       <div class="card">
         <div class="section-title">
-          <span>⏳ 日本史 × 世界史 対比年表</span>
-          <select id="tl-era-filter" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="renderTimeline()">
-            <option value="all">全時代</option>
-            <option value="古代">古代（〜平安）</option>
-            <option value="中世">中世（鎌倉・室町）</option>
-            <option value="近世">近世（安土桃山・江戸）</option>
-            <option value="幕末">開国・幕末</option>
+          <span>📐 中学1・2年 理科 必須公式・法則集</span>
+          <select id="fm-filter" style="width:auto; padding:6px 10px; font-size:0.84rem;" onchange="renderFormulas()">
+            <option value="all">全分野</option>
+            <option value="chem">🧪 化学</option>
+            <option value="phys">⚡ 物理</option>
+            <option value="earth">🌋 地学</option>
           </select>
         </div>
-        <div class="tl-grid tl-head"><div>年代・時代</div><div>🇯🇵 日本の出来事</div><div>🌍 世界の動き</div></div>
-        <div id="tl-body"></div>
+        <div class="formula-grid formula-head"><div>公式・法則名</div><div>公式・関係式</div><div>単位・ポイント</div></div>
+        <div id="fm-body"></div>
       </div>
     </div>
     <div id="st-search" style="display:none;">
       <div class="card">
-        <input type="text" id="search-box" placeholder="キーワード検索（例：時差、シラス、大化の改新、参勤交代、ペリー...）" oninput="runSearch()">
+        <input type="text" id="search-box" placeholder="キーワード検索（例：光合成、密度、オーム、前線、アンモニア...）" oninput="runSearch()">
         <div id="search-meta" style="font-size:0.82rem; color:var(--text-muted); margin-top:6px; font-weight:700;"></div>
       </div>
       <div id="search-list"></div>
@@ -752,348 +771,350 @@
 
 <script>
 // =========================================================
-// 1. 分野・全25単元マスタ
+// 1. 4分野・全25単元マスタ
 // =========================================================
 const FIELDS = {
-  world: { name: "世界地理", color: "var(--world)", badge: "badge-world", icon: "🌏" },
-  japan: { name: "日本地理", color: "var(--japan)", badge: "badge-japan", icon: "🗾" },
-  hist:  { name: "歴史",     color: "var(--hist)",  badge: "badge-hist",  icon: "🏯" }
+  bio:   { name: "生物", color: "var(--bio)",   badge: "badge-bio",   icon: "🌿" },
+  chem:  { name: "化学", color: "var(--chem)",  badge: "badge-chem",  icon: "🧪" },
+  phys:  { name: "物理", color: "var(--phys)",  badge: "badge-phys",  icon: "⚡" },
+  earth: { name: "地学", color: "var(--earth)", badge: "badge-earth", icon: "🌋" }
 };
 
 const UNITS = [
-  // 世界地理 8単元
-  { id:"w1", f:"world", name:"1. 世界の姿と地球儀・地図" },
-  { id:"w2", f:"world", name:"2. 世界の気候と人々の生活" },
-  { id:"w3", f:"world", name:"3. アジア州" },
-  { id:"w4", f:"world", name:"4. ヨーロッパ州" },
-  { id:"w5", f:"world", name:"5. アフリカ州" },
-  { id:"w6", f:"world", name:"6. 北アメリカ州" },
-  { id:"w7", f:"world", name:"7. 南アメリカ州" },
-  { id:"w8", f:"world", name:"8. オセアニア州" },
-  // 日本地理 11単元
-  { id:"j1", f:"japan", name:"9. 日本の姿と領域・都道府県" },
-  { id:"j2", f:"japan", name:"10. 日本の地形と気候" },
-  { id:"j3", f:"japan", name:"11. 日本の人口・資源・産業・交通" },
-  { id:"j4", f:"japan", name:"12. 九州地方" },
-  { id:"j5", f:"japan", name:"13. 中国・四国地方" },
-  { id:"j6", f:"japan", name:"14. 近畿地方" },
-  { id:"j7", f:"japan", name:"15. 中部地方" },
-  { id:"j8", f:"japan", name:"16. 関東地方" },
-  { id:"j9", f:"japan", name:"17. 東北地方" },
-  { id:"j10",f:"japan", name:"18. 北海道地方" },
-  { id:"j11",f:"japan", name:"19. 身近な地域の調査と地形図" },
-  // 歴史 6単元
-  { id:"h1", f:"hist",  name:"20. 古代の日本①（文明〜飛鳥）" },
-  { id:"h2", f:"hist",  name:"21. 古代の日本②（奈良・平安）" },
-  { id:"h3", f:"hist",  name:"22. 中世の日本（鎌倉・室町）" },
-  { id:"h4", f:"hist",  name:"23. 近世の日本①（大航海〜桃山）" },
-  { id:"h5", f:"hist",  name:"24. 近世の日本②（江戸幕府・改革）" },
-  { id:"h6", f:"hist",  name:"25. 欧米の近代化と開国・幕末" }
+  // 生物 6単元
+  { id:"b1", f:"bio",   name:"1. 顕微鏡と身近な生物の観察" },
+  { id:"b2", f:"bio",   name:"2. 植物の分類とつくり" },
+  { id:"b3", f:"bio",   name:"3. 動物の分類と特徴" },
+  { id:"b4", f:"bio",   name:"4. 細胞と光合成・呼吸・蒸散" },
+  { id:"b5", f:"bio",   name:"5. 消化・吸収・血液の循環・排出" },
+  { id:"b6", f:"bio",   name:"6. 刺激と反応・感覚器官・神経系" },
+  // 化学 6単元
+  { id:"c1", f:"chem",  name:"7. 物質の性質・密度と実験器具" },
+  { id:"c2", f:"chem",  name:"8. 気体の発生と性質" },
+  { id:"c3", f:"chem",  name:"9. 水溶液・溶解度と状態変化" },
+  { id:"c4", f:"chem",  name:"10. 物質の分解と原子・分子・化学式" },
+  { id:"c5", f:"chem",  name:"11. 化合・酸化・還元と化学反応式" },
+  { id:"c6", f:"chem",  name:"12. 化学変化と質量保存・熱の出入り" },
+  // 物理 7単元
+  { id:"p1", f:"phys",  name:"13. 光の反射・屈折と凸レンズ" },
+  { id:"p2", f:"phys",  name:"14. 音の性質（振幅・振動数・速さ）" },
+  { id:"p3", f:"phys",  name:"15. 力のはたらき・フックの法則・圧力" },
+  { id:"p4", f:"phys",  name:"16. 静電気・電流・電圧と回路" },
+  { id:"p5", f:"phys",  name:"17. オームの法則と直列・並列の抵抗" },
+  { id:"p6", f:"phys",  name:"18. 電力・電力量・発熱量" },
+  { id:"p7", f:"phys",  name:"19. 電流と磁界・電磁誘導" },
+  // 地学 6単元
+  { id:"e1", f:"earth", name:"20. 火山と火成岩・鉱物" },
+  { id:"e2", f:"earth", name:"21. 地震のしくみとプレート" },
+  { id:"e3", f:"earth", name:"22. 地層と堆積岩・化石" },
+  { id:"e4", f:"earth", name:"23. 気象観測と気圧・風" },
+  { id:"e5", f:"earth", name:"24. 湿度・露点と雲のでき方" },
+  { id:"e6", f:"earth", name:"25. 前線・低気圧と日本の天気" }
 ];
 
 // =========================================================
 // 2. 全25単元・250問データ [id, f, u, q, a, [別解/ひらがな], [4択], 解説]
 // =========================================================
 const RAW_Q = [
-  // --- w1: 世界の姿と地球儀・地図 ---
-  [1,"world","w1","六大陸のうち最も面積が大きい大陸は？","ユーラシア大陸",["ゆーらしあたいりく","ゆーらしあ"],["ユーラシア大陸","アフリカ大陸","北アメリカ大陸","南アメリカ大陸"],"アジア州とヨーロッパ州にまたがる世界最大の大陸です。"],
-  [2,"world","w1","三大洋は太平洋・大西洋とあと1つは？","インド洋",["いんどよう"],["インド洋","北極海","南極海","地中海"],"三大洋は太平洋・大西洋・インド洋で、太平洋が最大です。"],
-  [3,"world","w1","緯度0度で地球を南北に分ける線は？","赤道",["せきどう"],["赤道","本初子午線","日付変更線","北回帰線"],"赤道より北を北半球、南を南半球といいます。"],
-  [4,"world","w1","ロンドンを通る経度0度の経線を何というか？","本初子午線",["ほんしょしごせん"],["本初子午線","赤道","標準時子午線","日付変更線"],"本初子午線から東へ180度が東経、西へ180度が西経です。"],
-  [5,"world","w1","経度が何度ちがうと1時間の時差が生じるか？","15度",["15","じゅうごど"],["15度","10度","30度","45度"],"360度÷24時間＝15度です。"],
-  [6,"world","w1","角度が正しく航海図に使われるが、高緯度ほど面積が大きくゆがむ図法は？","メルカトル図法",["めるかとるずほう","めるかとる"],["メルカトル図法","正距方位図法","モルワイデ図法","グード図法"],"緯線と経線が直角に交わるため、等角航路が直線になります。"],
-  [7,"world","w1","中心からの距離と方位が正しく、航空図に使われる図法は？","正距方位図法",["せいきょほういずほう"],["正距方位図法","メルカトル図法","モルワイデ図法","サンソン図法"],"中心からの最短コース（大圏航路）が直線で表されます。"],
-  [8,"world","w1","スイスやモンゴルのように、海に面していない国を何というか？","内陸国",["ないりくこく"],["内陸国","島国","海洋国","緩衝国"],"周囲を他国に囲まれており、貿易は陸路や河川を利用します。"],
-  [9,"world","w1","経度180度付近に設定され、西から東へ越えると日付を1日戻す線は？","日付変更線",["ひづけへんこうせん"],["日付変更線","本初子午線","赤道","標準時子午線"],"島や国を分断しないように一部曲がって引かれています。"],
-  [10,"world","w1","川や山脈などの地形を利用した国境を何というか？","自然的国境",["しぜんてきこっきょう","しぜんこっきょう"],["自然的国境","人為的国境","領海線","等高線"],"アフリカなどに多い緯線・経線に沿った直線は「人為的国境」です。"],
+  // --- b1: 顕微鏡と身近な生物の観察 ---
+  [1,"bio","b1","ルーペを使うとき、観察するものが動かせない場合はどうやってピントを合わせるか？","顔ごとルーペを前後に動かす",["かおごとるーぺをぜんごにうごかす"],["顔ごとルーペを前後に動かす","ルーペだけを目から離す","片目をつぶって待つ","太陽に向けて観察する"],"目にルーペを近づけて持ち、観察物が動かせるなら観察物を、動かせないなら顔ごと動かします。"],
+  [2,"bio","b1","顕微鏡で最初に取り付けるレンズは、接眼レンズと対物レンズのどちらか？","接眼レンズ",["せつがんれんず"],["接眼レンズ","対物レンズ","凸レンズ","凹レンズ"],"鏡筒の中にほこりが入るのを防ぐため、まず接眼レンズから取り付けます。"],
+  [3,"bio","b1","顕微鏡でピントを合わせるとき、対物レンズとプレパラートを近づけたあと、どう動かしてピントを合わせるか？","遠ざけながら合わせる",["とおざけながらあわせる","離しながら合わせる"],["遠ざけながら合わせる","近づけながら合わせる","左右に動かして合わせる","レボルバーを回して合わせる"],"近づけながら合わせると、プレパラートを割ってしまう危険があるためです。"],
+  [4,"bio","b1","顕微鏡で接眼レンズ10倍、対物レンズ40倍を使ったときの総合倍率は？","400倍",["400","よんひゃくばい"],["400倍","50倍","40倍","100倍"],"顕微鏡の倍率＝接眼レンズの倍率×対物レンズの倍率で求めます。"],
+  [5,"bio","b1","顕微鏡の倍率を低くから高くすると、視野の広さと明るさはどうなるか？","せまく暗くなる",["せまくくらくなる"],["せまく暗くなる","広く明るくなる","せまく明るくなる","広く暗くなる"],"高倍率にすると一部を拡大するため視野がせまくなり、入る光の量も減って暗くなります。"],
+  [6,"bio","b1","顕微鏡で視野の右上にいる微生物を中央に動かすには、プレパラートをどの向きに動かすか？","右上",["みぎうえ"],["右上","左下","右下","左上"],"顕微鏡の像は上下左右が逆に見えるため、見えている方向と同じ向きに動かします。"],
+  [7,"bio","b1","双眼実体顕微鏡の特徴として正しいものは？","立体的に観察でき、像は上下左右そのまま",["りったいてきにかんさつできる"],["立体的に観察でき、像は上下左右そのまま","1000倍以上で細胞内を見る","薄く切らないと観察できない","像が上下左右逆に見える"],"倍率は20〜40倍程度で低く、昆虫や花などをそのまま立体的に観察できます。"],
+  [8,"bio","b1","顕微鏡でカバーガラスをかけるとき、気泡が入らないようにどうするか？","片側を水につけて静かに下ろす",["かたがわをみずにつけてしずかにおろす","ななめから静かにかける"],["片側を水につけて静かに下ろす","真上から勢いよく落とす","水を完全にふき取ってからのせる","2枚重ねてのせる"],"ピンセットや柄つき針を使い、ななめからゆっくり下ろすと気泡が入りにくくなります。"],
+  [9,"bio","b1","池の水などに見られる緑色の微生物で、光合成を行うのはどれか？","ミカヅキモ",["みかづきも","アオミドロ","ケイソウ"],["ミカヅキモ","ゾウリムシ","アメーバ","ミジンコ"],"ミカヅキモやアオミドロは葉緑体をもち光合成を行います。ゾウリムシやアメーバは動物性です。"],
+  [10,"bio","b1","観察記録のスケッチで守るべきルールはどれか？","細い実線ではっきり描き、影をつけない",["ほそいじっせんではっきりかく"],["細い実線ではっきり描き、影をつけない","濃い鉛筆でぬりつぶす","何度も重ね書きして太くする","定規で枠を描いて色鉛筆で塗る"],"対象の特徴を正確に記録するため、1本の細い線でくっきり描きます。"],
 
-  // --- w2: 世界の気候と人々の生活 ---
-  [11,"world","w2","赤道付近に見られ、一年中高温でスコールが降る気候は？","熱帯雨林気候",["ねったいうりんきこう"],["熱帯雨林気候","サバナ気候","ステップ気候","地中海性気候"],"ジャングルが広がり、高床式の住居が見られます。"],
-  [12,"world","w2","熱帯のうち、雨季と乾季がはっきり分かれる気候は？","サバナ気候",["さばなきこう"],["サバナ気候","熱帯雨林気候","砂漠気候","西岸海洋性気候"],"背の高い草や疎林が広がり、野生動物が多く生息します。"],
-  [13,"world","w2","乾燥帯のうち、わずかに雨が降り短い草が生え、遊牧が行われる気候は？","ステップ気候",["すてっぷきこう"],["ステップ気候","砂漠気候","ツンドラ気候","氷雪気候"],"モンゴルなどでは移動式住居のゲルが使われます。"],
-  [14,"world","w2","温帯のうち、夏に乾燥し冬に雨が降り、オリーブやぶどうを栽培する気候は？","地中海性気候",["ちちゅうかいせいきこう"],["地中海性気候","西岸海洋性気候","温暖湿潤気候","亜寒帯"],"地中海沿岸に見られ、夏の乾燥に強い作物が育ちます。"],
-  [15,"world","w2","高緯度でも暖流と偏西風で冬も比較的温暖な気候は？","西岸海洋性気候",["せいがんかいようせいきこう"],["西岸海洋性気候","地中海性気候","温暖湿潤気候","冷帯"],"ヨーロッパ北西部のイギリスやフランスなどに見られます。"],
-  [16,"world","w2","冷帯（亜寒帯）に広がる針葉樹林の密林をロシア語で何というか？","タイガ",["たいが"],["タイガ","ツンドラ","セルバ","パンパ"],"シベリアやカナダ北部に広がり、林業が盛んです。"],
-  [17,"world","w2","寒帯のうち、夏だけ氷がとけてコケ類が生え、地下に永久凍土がある気候は？","ツンドラ気候",["つんどらきこう"],["ツンドラ気候","氷雪気候","冷帯","高山気候"],"トナカイの遊牧や高床式住居などの工夫が見られます。"],
-  [18,"world","w2","アンデス山脈など標高が高く、赤道付近でも一年中涼しい気候は？","高山気候",["こうざんきこう"],["高山気候","温帯","寒帯","サバナ気候"],"標高100mごとに気温は約0.6℃下がり、じゃがいもやリャマが育てられます。"],
-  [19,"world","w2","豚肉や飲酒が禁じられ、メッカに向かって礼拝する宗教は？","イスラム教",["いすらむきょう"],["イスラム教","キリスト教","仏教","ヒンドゥー教"],"聖典は『コーラン』で、断食月（ラマダン）があります。"],
-  [20,"world","w2","世界三大宗教はキリスト教・イスラム教とあと1つは？","仏教",["ぶっきょう"],["仏教","ヒンドゥー教","ユダヤ教","神道"],"仏教はインドで始まり、東南アジアや東アジアへ広まりました。"],
+  // --- b2: 植物の分類とつくり ---
+  [11,"bio","b2","胚珠が子房に包まれている種子植物を何というか？","被子植物",["ひししょくぶつ"],["被子植物","裸子植物","シダ植物","コケ植物"],"受粉後、子房は果実に、胚珠は種子になります。"],
+  [12,"bio","b2","マツやイチョウのように、胚珠がむき出しになっている種子植物を何というか？","裸子植物",["らししょくぶつ"],["裸子植物","被子植物","シダ植物","藻類"],"子房がないため果実をつくらず、主に風によって花粉が運ばれます。"],
+  [13,"bio","b2","被子植物のうち、子葉が1枚で葉脈が平行脈、根がひげ根の仲間は？","単子葉類",["たんしようるい"],["単子葉類","双子葉類","合弁花類","離弁花類"],"イネ・トウモロコシ・ツユクサ・ユリなどが代表例です。"],
+  [14,"bio","b2","双子葉類のうち、花弁が根元でくっついている仲間を何というか？","合弁花類",["ごうべんかるい"],["合弁花類","離弁花類","単子葉類","裸子植物"],"タンポポ・アサガオ・ツツジなどが合弁花類、アブラナ・サクラ・エンドウが離弁花類です。"],
+  [15,"bio","b2","双子葉類の茎の維管束の並び方はどうなっているか？","輪のように規則正しく並んでいる",["わのように並んでいる"],["輪のように規則正しく並んでいる","全体に散らばっている","中央に1本だけある","茎には維管束がない"],"単子葉類は維管束が茎全体に散らばっています。"],
+  [16,"bio","b2","維管束のうち、根から吸収した水や無機養分が通る管を何というか？","道管",["どうかん"],["道管","師管","気孔","根毛"],"茎では道管が内側、師管（光合成でできた養分が通る）が外側にあります。"],
+  [17,"bio","b2","根の先端付近にたくさん生えている細かい毛で、水の吸収効率を高めるつくりは？","根毛",["こんもう"],["根毛","仮根","気孔","葉脈"],"表面積を大きくすることで、水や水に溶けた養分を効率よく吸収します。"],
+  [18,"bio","b2","種子をつくらず胞子でふえ、根・茎・葉の区別と維管束がある植物の仲間は？","シダ植物",["しだしょくぶつ"],["シダ植物","コケ植物","裸子植物","被子植物"],"イヌワラビやスギナなどが代表例で、葉の裏に胞子のうがあります。"],
+  [19,"bio","b2","ゼニゴケやスギゴケなどのコケ植物にある、体を地面に固定するだけのつくりは？","仮根",["かこん"],["仮根","根毛","主根","ひげ根"],"コケ植物には維管束がなく、水は体全体の表面から吸収します。"],
+  [20,"bio","b2","双子葉類の葉に見られる、あみ目状に広がった葉脈を何というか？","網状脈",["もうじょうみゃく"],["網状脈","平行脈","維管束","側根"],"双子葉類は網状脈＋主根・側根、単子葉類は平行脈＋ひげ根がセットです。"],
 
-  // --- w3: アジア州 ---
-  [21,"world","w3","アジアの気候に大きな影響を与え、季節によって風向きが変わる風は？","季節風",["きせつふう","もんすーん","モンスーン"],["季節風","偏西風","貿易風","やませ"],"夏の湿った季節風が雨をもたらし、稲作が盛んです。"],
-  [22,"world","w3","中国沿岸部に設けられ、外国企業を誘致して経済発展の原動力となった地域は？","経済特区",["けいざいとっく"],["経済特区","工業団地","自由貿易港","プランテーション"],"深圳などが代表例で、中国は「世界の工場」へ成長しました。"],
-  [23,"world","w3","東南アジアの10か国が加盟し、経済連携や地域の安定を目指す組織は？","ASEAN",["あせあん","東南アジア諸国連合"],["ASEAN","EU","OPEC","NAFTA"],"域内の関税撤廃を進め、工業化が急速に進んでいます。"],
-  [24,"world","w3","インド南部のバンガロールを中心に急成長している産業は？","ICT産業",["it産業","ＩＴ産業","情報通信技術産業"],["ICT産業","自動車産業","造船業","鉄鋼業"],"英語に堪能な理数系人材とアメリカとの時差を活かしています。"],
-  [25,"world","w3","インドで多くの人々が信仰し、牛を神聖視する民族宗教は？","ヒンドゥー教",["ひんどぅーきょう"],["ヒンドゥー教","イスラム教","仏教","キリスト教"],"牛肉を食べない食習慣があり、ガンジス川を聖なる川とします。"],
-  [26,"world","w3","西アジアのペルシャ湾岸に豊富に埋蔵されている地下資源は？","石油",["せきゆ","げんゆ","原油"],["石油","石炭","鉄鉱石","ウラン"],"サウジアラビアなど世界有数の産油国が集まっています。"],
-  [27,"world","w3","石油の生産量や価格を調整するため産油国が結成した組織の略称は？","OPEC",["おぺっく","石油輸出国機構"],["OPEC","ASEAN","EU","UN"],"西アジア諸国を中心に世界の石油市場に大きな影響力をもちます。"],
-  [28,"world","w3","中国で急速な人口増加を抑えるため1979年から約35年間実施された政策は？","一人っ子政策",["ひとりっこせいさく"],["一人っ子政策","改革開放政策","白豪主義","鎖国政策"],"現在は廃止されましたが、少子高齢化が課題となっています。"],
-  [29,"world","w3","東南アジアなどで、同じ田んぼで1年に2回米をつくる農業を何というか？","二期作",["にきさく"],["二期作","二毛作","輪作","焼畑農業"],"温暖で降水量が多い気候を活かしています。"],
-  [30,"world","w3","中央アジアのカザフスタンとウズベキスタンの間にある、灌漑で縮小した湖は？","アラル海",["あらるかい"],["アラル海","カスピ海","バイカル湖","ビクトリア湖"],"綿花栽培のための過度な取水により湖面が激減しました。"],
+  // --- b3: 動物の分類と特徴 ---
+  [21,"bio","b3","背骨がある動物を何というか？","脊椎動物",["せきついどうぶつ"],["脊椎動物","無脊椎動物","節足動物","軟体動物"],"魚類・両生類・は虫類・鳥類・ほ乳類の5つに分類されます。"],
+  [22,"bio","b3","脊椎動物のうち、まわりの温度変化に関わらず体温をほぼ一定に保つ動物は？","恒温動物",["こうおんどうぶつ"],["恒温動物","変温動物","草食動物","胎生動物"],"鳥類とほ乳類が恒温動物、魚類・両生類・は虫類は変温動物です。"],
+  [23,"bio","b3","カエルやイモリのように、幼生はえら呼吸、成体は肺と皮膚で呼吸する仲間は？","両生類",["りょうせいるい"],["両生類","は虫類","魚類","ほ乳類"],"水中に殻のない卵を産み、皮膚は湿っています。"],
+  [24,"bio","b3","ヘビやカメ、トカゲのように、うろこや甲らにおおわれ乾燥に強い殻のある卵を陸上に産む仲間は？","は虫類",["はちゅうるい","爬虫類"],["は虫類","両生類","鳥類","魚類"],"一生を通じて肺で呼吸する変温動物です。"],
+  [25,"bio","b3","ほ乳類の子の生まれ方のように、母体内で子を育てて産むふえ方を何というか？","胎生",["たいせい"],["胎生","卵生","無性生殖","胞子生殖"],"ただしカモノハシなど一部例外があり、ほ乳類は乳で子を育てます。"],
+  [26,"bio","b3","草食動物の目が顔の横についている主な理由は？","広い範囲を見渡して肉食動物を早く見つけるため",["ひろいはんいをみわたすため"],["広い範囲を見渡して肉食動物を早く見つけるため","獲物までの距離を正確に測るため","夜でもよく見えるようにするため","太陽のまぶしさを防ぐため"],"肉食動物は目が顔の正面にあり、立体的に見えて獲物との距離をつかみやすいです。"],
+  [27,"bio","b3","草食動物で発達しており、草をすりつぶすのに適した歯は？","臼歯",["きゅうし"],["臼歯","犬歯","門歯","乳歯"],"門歯は草をかみ切り、肉食動物では獲物を引きさく犬歯が発達しています。"],
+  [28,"bio","b3","昆虫類・甲殻類・クモ類のように、体に節があり硬い外骨格をもつ無脊椎動物は？","節足動物",["せっそくどうぶつ"],["節足動物","軟体動物","環形動物","刺胞動物"],"成長するときに外骨格を脱ぎ捨てる「脱皮」を行います。"],
+  [29,"bio","b3","イカ・タコ・アサリ・マイマイのように、内臓が外とう膜におおわれた無脊椎動物は？","軟体動物",["なんたいどうぶつ"],["軟体動物","節足動物","脊椎動物","両生類"],"体に節はなく、筋肉でできた「あし」をもちます。"],
+  [30,"bio","b3","クジラやコウモリは脊椎動物の何類に分類されるか？","ほ乳類",["ほにゅうるい","哺乳類"],["ほ乳類","魚類","鳥類","両生類"],"どちらも肺呼吸・恒温動物・胎生で乳で子を育てるためほ乳類です。"],
 
-  // --- w4: ヨーロッパ州 ---
-  [31,"world","w4","ヨーロッパ北西部の気候を温暖にしている暖流は？","北大西洋海流",["きたたいせいようかいりゅう"],["北大西洋海流","黒潮","メキシコ湾流","ペルー海流"],"北大西洋海流の上を吹く偏西風が暖かい空気を運びます。"],
-  [32,"world","w4","ヨーロッパ中部〜北部で広く行われる、穀物栽培と家畜飼育を組み合わせた農業は？","混合農業",["こんごうのうぎょう"],["混合農業","酪農","地中海式農業","企業的農業"],"小麦やライ麦・飼料作物と豚・牛の飼育を組み合わせます。"],
-  [33,"world","w4","ヨーロッパの多くの国が加盟し、人や物の自由な移動を進める統合体は？","EU",["いーゆー","ヨーロッパ連合"],["EU","ASEAN","NATO","OPEC"],"政治・経済の統合を進め、平和と発展を目指しています。"],
-  [34,"world","w4","EU加盟国の多くで導入されている共通通貨は？","ユーロ",["ゆーろ"],["ユーロ","ドル","ポンド","フラン"],"両替の手間や為替リスクが減り、域内貿易が活発になりました。"],
-  [35,"world","w4","ドイツ西部を流れ、ヨーロッパの物流の大動脈となっている国際河川は？","ライン川",["らいんがわ"],["ライン川","ドナウ川","セーヌ川","テムズ川"],"河口のロッテルダム港はヨーロッパ最大の貿易港です。"],
-  [36,"world","w4","デンマークやオランダなど冷涼な地域で盛んな、乳牛を育て乳製品を作る農業は？","酪農",["らくのう"],["酪農","混合農業","地中海式農業","放牧"],"チーズやバターなどが世界各地へ輸出されています。"],
-  [37,"world","w4","ノルウェーの海岸などに見られる、氷河に削られてできた深い入り江は？","フィヨルド",["ふぃよるど"],["フィヨルド","リアス海岸","カルデラ","三角州"],"切り立った崖と深い海が特徴で、観光資源にもなっています。"],
-  [38,"world","w4","フランス・ドイツ・イギリスなどが共同開発した大型旅客機メーカーは？","エアバス",["えあばす"],["エアバス","ボーイング","ルノー","ベンツ"],"国境を越えた国際分業（水平分業）の代表例です。"],
-  [39,"world","w4","ヨーロッパの南部（イタリア・スペインなど）の主な言語系統は？","ラテン系",["らてんけい"],["ラテン系","ゲルマン系","スラブ系","ウラル系"],"北部はゲルマン系（英語・ドイツ語）、東部はスラブ系（ロシア語など）です。"],
-  [40,"world","w4","ドイツ西部にあり、かつて石炭を背景に重工業が栄えた工業地域は？","ルール工業地域",["るーるこうぎょうちいき"],["ルール工業地域","京浜工業地帯","シリコンバレー","中京工業地帯"],"現在は環境産業や先端技術産業への転換が進んでいます。"],
+  // --- b4: 細胞と光合成・呼吸・蒸散 ---
+  [31,"bio","b4","植物の細胞にはあるが、動物の細胞にはないつくりは、細胞壁・葉緑体とあと1つは？","液胞",["えきほう"],["液胞","核","細胞膜","細胞質"],"液胞は動物細胞にもわずかにありますが、植物細胞でとくに大きく発達します。"],
+  [32,"bio","b4","細胞の核を赤紫色に染色して観察しやすくする薬品は？","酢酸オルセイン液",["さくさんおるせいんえき","酢酸カーミン液"],["酢酸オルセイン液","ヨウ素液","BTB溶液","ベネジクト液"],"酢酸カーミン液や酢酸ダーリア液も核の染色に使われます。"],
+  [33,"bio","b4","アメーバやゾウリムシのように、1個の細胞だけで体ができている生物を何というか？","単細胞生物",["たんさいぼうせいぶつ"],["単細胞生物","多細胞生物","無脊椎動物","原生動物"],"ヒトや植物などは多数の細胞が集まって組織・器官をつくる「多細胞生物」です。"],
+  [34,"bio","b4","植物が光のエネルギーを使って水と二酸化炭素からデンプンと酸素をつくるはたらきは？","光合成",["こうごうせい"],["光合成","呼吸","蒸散","消化"],"細胞内の「葉緑体」で行われます。"],
+  [35,"bio","b4","光合成でデンプンができたことを確かめるために使う薬品と、反応後の色の変化は？","ヨウ素液・青紫色",["ようそえき","あおむらさき"],["ヨウ素液・青紫色","BTB溶液・黄色","ベネジクト液・赤褐色","石灰水・白くにごる"],"葉を熱湯につけてエタノールで脱色してからヨウ素液をつけます。"],
+  [36,"bio","b4","二酸化炭素の量を調べるときに使うBTB溶液は、酸性・中性・アルカリ性でそれぞれ何色か？","黄・緑・青",["きみどりあお","きいろみどりあお"],["黄・緑・青","赤・緑・青","青・緑・黄","無色・緑・赤"],"二酸化炭素が溶けると酸性（黄色）、減るとアルカリ性（青色）になります。"],
+  [37,"bio","b4","植物の呼吸は、昼と夜のいつ行われているか？","昼も夜も一日中",["いちにちじゅう","ひるもよるも"],["昼も夜も一日中","夜だけ","昼だけ","花が咲いているときだけ"],"昼間は光合成の量が呼吸より多いため、見かけ上は二酸化炭素を吸って酸素を出します。"],
+  [38,"bio","b4","植物の葉などから水蒸気が空気中に出ていく現象を何というか？","蒸散",["じょうさん"],["蒸散","光合成","呼吸","凝結"],"蒸散によって根から水を吸い上げる原動力が生まれます。"],
+  [39,"bio","b4","蒸散や気体の出入りが行われる、2つの孔辺細胞に囲まれたすき間を何というか？","気孔",["きこう"],["気孔","道管","師管","葉緑体"],"多くの植物では、葉の表側より裏側に気孔が多く分布しています。"],
+  [40,"bio","b4","光合成でつくられたデンプンは、水に溶けやすい何に変えられて師管を通って運ばれるか？","糖",["とう","ブドウ糖","ショ糖"],["糖","アミノ酸","脂肪酸","グリセリン"],"水に溶ける糖になって全身へ運ばれ、種子やいもなどで再びデンプンとして蓄えられます。"],
 
-  // --- w5: アフリカ州 ---
-  [41,"world","w5","アフリカ北部に広がる世界最大の砂漠は？","サハラ砂漠",["さはらさばく"],["サハラ砂漠","ゴビ砂漠","ナミブ砂漠","カラハリ砂漠"],"サハラ砂漠を境に北はアラブ・イスラム文化圏、南は多様な民族文化が広がります。"],
-  [42,"world","w5","特定の農産物や鉱産資源の輸出に頼る、アフリカ諸国に多い経済構造は？","モノカルチャー経済",["ものかるちゃーけいざい"],["モノカルチャー経済","計画経済","多角化経済","市場経済"],"国際価格の変動や天候不良の影響を受けやすい課題があります。"],
-  [43,"world","w5","植民地時代に欧米資本が作った、カカオやコーヒーなどを栽培する大農園は？","プランテーション",["ぷらんてーしょん"],["プランテーション","コルホーズ","キブツ","エステート"],"安価な現地労働力を使い、輸出向けの商品作物を単一栽培します。"],
-  [44,"world","w5","スマートフォンやEVに不可欠で、アフリカ南部に豊富に産出する希少金属は？","レアメタル",["れあめたる","希少金属"],["レアメタル","鉄鉱石","石炭","ボーキサイト"],"南アフリカ共和国やコンゴ民主共和国などが主要な産地です。"],
-  [45,"world","w5","サハラ砂漠の南縁（サヘル地域）で、過放牧や森林伐採により深刻化している問題は？","砂漠化",["さばくか"],["砂漠化","酸性雨","海洋汚染","ヒートアイランド"],"干ばつと人口増加が重なり、農地や牧草地が失われています。"],
-  [46,"world","w5","アフリカに直線的な国境線が多い主な理由は？","欧米の植民地支配",["植民地支配","しょくみんちしはい"],["欧米の植民地支配","砂漠が多いから","地震が多いから","川が直線だから"],"民族の分布を無視して列強が分割したため、独立後に民族紛争の原因となりました。"],
-  [47,"world","w5","開発途上国の生産者から適正な価格で商品を買い取り、自立を支援する貿易は？","フェアトレード",["ふぇあとれーど","公正貿易"],["フェアトレード","自由貿易","保護貿易","中継貿易"],"コーヒーやカカオ、綿花などで広がっています。"],
-  [48,"world","w5","南アフリカ共和国で1990年代まで行われていた人種隔離政策を何というか？","アパルトヘイト",["あぱるとへいと"],["アパルトヘイト","白豪主義","カースト制度","鎖国"],"ネルソン・マンデラらの運動により撤廃されました。"],
-  [49,"world","w5","アフリカ東部を南北に走り、世界最長級の長さをもつ大河は？","ナイル川",["ないるがわ"],["ナイル川","アマゾン川","コンゴ川","ニジェール川"],"エジプト文明をはぐくみ、地中海へ注ぎます。"],
-  [50,"world","w5","アフリカ大陸の経済成長に伴い、近年とくにインフラ投資を強めているアジアの国は？","中国",["ちゅうごく"],["中国","日本","インド","韓国"],"資源確保と市場開拓のため、鉄道や港湾の建設を進めています。"],
+  // --- b5: 消化・吸収・血液の循環・排出 ---
+  [41,"bio","b5","だ液に含まれ、デンプンを麦芽糖などに分解する消化酵素は？","アミラーゼ",["あみらーぜ"],["アミラーゼ","ペプシン","リパーゼ","トリプシン"],"胃液のペプシンはタンパク質、すい液のリパーゼは脂肪を分解します。"],
+  [42,"bio","b5","麦芽糖やブドウ糖などの糖を検出するとき、加熱して赤褐色の沈殿をつくる薬品は？","ベネジクト液",["べねじくとえき"],["ベネジクト液","ヨウ素液","BTB溶液","石灰水"],"必ず沸騰石を入れて加熱する必要があります。"],
+  [43,"bio","b5","肝臓でつくられ、胆のうに蓄えられる消化液で、消化酵素を含まないが脂肪の分解を助けるものは？","胆汁",["たんじゅう"],["胆汁","胃液","すい液","だ液"],"脂肪を細かい粒（乳化）にしてリパーゼがはたらきやすくします。"],
+  [44,"bio","b5","タンパク質が最終的に消化されてできる、小腸から吸収される物質は？","アミノ酸",["あみのさん"],["アミノ酸","ブドウ糖","脂肪酸","モノグリセリド"],"デンプン→ブドウ糖、タンパク質→アミノ酸、脂肪→脂肪酸とモノグリセリドです。"],
+  [45,"bio","b5","小腸の内壁にある多数の小さな突起で、表面積を大きくして養分を吸収するつくりは？","柔毛",["じゅうもう"],["柔毛","気孔","肺胞","根毛"],"ブドウ糖・アミノ酸は毛細血管へ、脂肪の分解産物は再び脂肪になってリンパ管へ吸収されます。"],
+  [46,"bio","b5","血液の成分のうち、ヘモグロビンを含み酸素を全身に運ぶものは？","赤血球",["せっけっきゅう"],["赤血球","白血球","血小板","血しょう"],"白血球は細菌の撃退、血小板は血液凝固、血しょうは養分や二酸化炭素の運搬を担います。"],
+  [47,"bio","b5","心臓から送り出される血液が流れる血管を何というか？","動脈",["どうみゃく"],["動脈","静脈","毛細血管","リンパ管"],"動脈は血圧が高いため壁が厚く弾力があり、静脈には逆流を防ぐ弁があります。"],
+  [48,"bio","b5","酸素を多く含む「動脈血」が流れている静脈はどれか？","肺静脈",["はいじょうみゃく"],["肺静脈","肺動脈","大静脈","門脈"],"肺で酸素を受け取って心臓へ戻る肺静脈には動脈血が、逆に肺動脈には静脈血が流れます。"],
+  [49,"bio","b5","細胞で生じた有害なアンモニアを、無害に近い尿素に変える器官は？","肝臓",["かんぞう"],["肝臓","腎臓","すい臓","胃"],"肝臓でつくられた尿素は血液で運ばれ、腎臓でこし出されて尿として排出されます。"],
+  [50,"bio","b5","肺の中にある無数の小さな袋で、空気と血液のガス交換を行うつくりは？","肺胞",["はいほう"],["肺胞","柔毛","気管支","横隔膜"],"表面積を非常に大きくすることで、酸素と二酸化炭素を効率よく交換します。"],
 
-  // --- w6: 北アメリカ州 ---
-  [51,"world","w6","北アメリカ大陸の西部を南北に連なる険しい山脈は？","ロッキー山脈",["ろっきーさんみゃく"],["ロッキー山脈","アパラチア山脈","アンデス山脈","アルプス山脈"],"東部のなだらかな山脈はアパラチア山脈です。"],
-  [52,"world","w6","アメリカの農業に見られる、気候や土壌に最も合った作物を大規模に作る方式は？","適地適作",["てきちてきさく"],["適地適作","二毛作","近郊農業","焼畑農業"],"西経100度線を境に東はトウモロコシ・綿花、西は小麦・放牧が盛んです。"],
-  [53,"world","w6","アメリカ南部〜西部の北緯37度以南で、先端産業が発達した地域は？","サンベルト",["さんべると"],["サンベルト","ラストベルト","太平洋ベルト","コーンベルト"],"温暖な気候と安い地価を背景に、航空宇宙やICT産業が集まりました。"],
-  [54,"world","w6","カリフォルニア州サンフランシスコ郊外にあり、世界的なIT企業が集積する地域は？","シリコンバレー",["しりこんばれー"],["シリコンバレー","デトロイト","シアトル","ヒューストン"],"スタンフォード大学を中心に研究開発と起業が盛んです。"],
-  [55,"world","w6","世界中に子会社や工場をもち、国境を越えて活動する大企業を何というか？","多国籍企業",["たこくせききぎょう"],["多国籍企業","中小企業","公営企業","ベンチャー企業"],"自動車・IT・食品などアメリカ発の多国籍企業が世界市場をリードします。"],
-  [56,"world","w6","アメリカで近年人口が急増している、メキシコなど中南米出身のスペイン語系住民は？","ヒスパニック",["ひすぱにっく"],["ヒスパニック","アングロサクソン","イヌイット","マオリ"],"アメリカ国内で最大の少数派グループとなっています。"],
-  [57,"world","w6","アメリカ合衆国の中央部を南へ流れ、メキシコ湾に注ぐ大河は？","ミシシッピ川",["みししっぴがわ"],["ミシシッピ川","アマゾン川","コロラド川","セントローレンス川"],"肥沃な平野をつくり、穀物の輸送ルートにもなっています。"],
-  [58,"world","w6","五大湖周辺にあり、かつて「世界の自動車の都」と呼ばれた都市は？","デトロイト",["でとろいと"],["デトロイト","ニューヨーク","ロサンゼルス","シアトル"],"自動車産業の衰退で人口が減少し、産業再生が課題となっています。"],
-  [59,"world","w6","アメリカの大規模農業で、種まきから加工・流通まで一貫して行う巨大企業を何というか？","アグリビジネス",["あぐりびじねす"],["アグリビジネス","プランテーション","フェアトレード","エコタウン"],"穀物メジャーと呼ばれる企業が世界の食料市場に強い影響力をもちます。"],
-  [60,"world","w6","アメリカ・カナダ・メキシコの3か国が結んでいる自由貿易協定（旧NAFTA）は？","USMCA",["ゆーえすえむしーえー","NAFTA"],["USMCA","EU","ASEAN","TPP"],"北米域内での関税撤廃と自動車部品の現地調達率などを定めています。"],
+  // --- b6: 刺激と反応・感覚器官・神経系 ---
+  [51,"bio","b6","目のつくりで、光の量を調節するために大きさを変える部分は？","虹彩",["こうさい"],["虹彩","水晶体","網膜","角膜"],"暗いところではひとみを大きくし、明るいところでは小さくします。"],
+  [52,"bio","b6","目のつくりで、レンズのはたらきをして網膜に像を結ぶ部分は？","水晶体",["すいしょうたい"],["水晶体","虹彩","網膜","視神経"],"近くを見るときは厚く、遠くを見るときは薄くなってピントを合わせます。"],
+  [53,"bio","b6","耳のつくりで、空気の振動を最初に受け取ってふるえる膜は？","鼓膜",["こまく"],["鼓膜","うずまき管","耳小骨","三半規管"],"鼓膜の振動は耳小骨で増幅され、うずまき管の感覚細胞で信号に変わります。"],
+  [54,"bio","b6","脳とせきずいからなる、判断や命令の中枢となる神経系は？","中枢神経",["ちゅうすうしんけい"],["中枢神経","末しょう神経","感覚神経","運動神経"],"中枢神経から全身に枝分かれして伸びるのが末しょう神経（感覚神経・運動神経）です。"],
+  [55,"bio","b6","熱いものに触れたとき思わず手を引っ込めるように、大脳を経由せず無意識に起こる反応は？","反射",["はんしゃ"],["反射","条件反射","意識的な反応","屈性"],"せきずいなどが直接命令を出すため、危険から身を守るのに極めて速く反応できます。"],
+  [56,"bio","b6","反射において、刺激から反応までの信号が通る正しい経路は？","感覚器官→感覚神経→せきずい→運動神経→筋肉",["せきずい"],["感覚器官→感覚神経→せきずい→運動神経→筋肉","感覚器官→運動神経→大脳→感覚神経→筋肉","感覚器官→感覚神経→大脳→運動神経→筋肉","筋肉→運動神経→せきずい→感覚神経→感覚器官"],"大脳に「熱い」と感じる前に手が動きます。"],
+  [57,"bio","b6","筋肉と骨をつないでいる丈夫なつくりを何というか？","けん",["けん","腱"],["けん","関節","じん帯","軟骨"],"2つの骨が組み合わさって曲がる部分は「関節」といいます。"],
+  [58,"bio","b6","うでを曲げるとき、うでの内側の筋肉と外側の筋肉はどうなっているか？","内側が縮み、外側がゆるむ",["うちがわがちぢみそとがわがゆるむ"],["内側が縮み、外側がゆるむ","両方とも縮む","内側がゆるみ、外側が縮む","両方ともゆるむ"],"筋肉は縮むことしかできないため、対になる2つの筋肉が協力して関節を動かします。"],
+  [59,"bio","b6","目に入った光の刺激を受け取り、像が結ばれるスクリーンにあたる部分は？","網膜",["もうまく"],["網膜","水晶体","虹彩","角膜"],"網膜の細胞が光を感じ、視神経を通して大脳に伝えます。"],
+  [60,"bio","b6","脳やせきずいからの命令を筋肉などに伝える神経は？","運動神経",["うんどうしんけい"],["運動神経","感覚神経","視神経","聴神経"],"感覚器官から中枢へ伝えるのが感覚神経、中枢から筋肉へ伝えるのが運動神経です。"],
 
-  // --- w7: 南アメリカ州 ---
-  [61,"world","w7","南アメリカ大陸の西岸を南北に走る、標高の高い大山脈は？","アンデス山脈",["あんですさんみゃく"],["アンデス山脈","ロッキー山脈","ヒマラヤ山脈","アルプス山脈"],"環太平洋造山帯に属し、火山や地震が多い地域です。"],
-  [62,"world","w7","ブラジル北部を流れ、流域面積が世界最大の河川は？","アマゾン川",["あまぞんがわ"],["アマゾン川","ナイル川","ミシシッピ川","ラプラタ川"],"流域には広大な熱帯雨林（セルバ）が広がっています。"],
-  [63,"world","w7","アマゾン川流域の熱帯雨林を現地で何と呼ぶか？","セルバ",["せるば"],["セルバ","パンパ","タイガ","サバナ"],"農地や牧場開発、道路建設による森林破壊が地球温暖化の原因と懸念されています。"],
-  [64,"world","w7","ブラジルでサトウキビから製造され、自動車の燃料として広く使われる植物由来燃料は？","バイオエタノール",["ばいおえたのーる","バイオ燃料"],["バイオエタノール","シェールガス","液化天然ガス","水素燃料"],"石油への依存を減らし、CO2排出削減にも役立っています。"],
-  [65,"world","w7","アルゼンチンに広がり、小麦栽培や牛の放牧が盛んな温帯草原を何というか？","パンパ",["ぱんぱ"],["パンパ","セルバ","ステップ","ツンドラ"],"肥沃な土壌を活かし、世界有数の穀物・牛肉の輸出地帯となっています。"],
-  [66,"world","w7","ブラジルが世界トップクラスの産出量・輸出量を誇る鉱産資源は？","鉄鉱石",["てっこうせき"],["鉄鉱石","石炭","ウラン","原油"],"カラジャス鉱山などで露天掘りされ、日本や中国へ輸出されます。"],
-  [67,"world","w7","15〜16世紀にアンデス山脈の高地で栄え、マチュピチュなどの遺跡を残した帝国は？","インカ帝国",["いんかていこく"],["インカ帝国","アステカ帝国","マヤ文明","ローマ帝国"],"スペインの征服により滅ぼされ、その後南米はスペイン・ポルトガルの植民地となりました。"],
-  [68,"world","w7","ブラジルで公用語となっているヨーロッパの言語は？","ポルトガル語",["ぽるとがるご"],["ポルトガル語","スペイン語","英語","フランス語"],"南米の多くの国はスペイン語ですが、ブラジルはポルトガル領だったためポルトガル語です。"],
-  [69,"world","w7","20世紀初頭から多くの日本人がコーヒー農園などで働くため移住し、現在世界最大の日系人社会がある国は？","ブラジル",["ぶらじる"],["ブラジル","ペルー","アルゼンチン","チリ"],"サンパウロなどには日本人街があり、日本と深い結びつきがあります。"],
-  [70,"world","w7","チリが世界第1位の産出量を誇る鉱産資源は？","銅",["どう","どうこうせき"],["銅","鉄鉱石","原油","ダイヤモンド"],"アンデス山脈の鉱山で採掘され、日本にも多く輸入されています。"],
+  // --- c1: 物質の性質・密度と実験器具 ---
+  [61,"chem","c1","砂糖やロウ、プラスチックのように、炭素を含み燃やすと二酸化炭素が発生する物質は？","有機物",["ゆうきぶつ"],["有機物","無機物","金属","単体"],"食塩や水、金属などは炭素を含まない（または燃えても二酸化炭素を出さない）無機物です。"],
+  [62,"chem","c1","金属に共通する性質として誤っているものはどれか？","磁石に必ずくっつく",["じしゃくにかならずくっつく"],["磁石に必ずくっつく","磨くと金属光沢がある","電気や熱をよく通す","たたくと薄く広がる（展性）"],"磁石につくのは鉄・ニッケル・コバルトなど一部だけで、銅やアルミニウムはつきません。"],
+  [63,"chem","c1","物質1cm³あたりの質量を何というか？","密度",["みつど"],["密度","質量","体積","濃度"],"密度(g/cm³)＝質量(g)÷体積(cm³)で求め、物質の種類を見分ける手がかりになります。"],
+  [64,"chem","c1","質量54g、体積20cm³の金属の密度は何g/cm³か？","2.7g/cm³",["2.7","2.7g/cm3"],["2.7g/cm³","7.9g/cm³","8.9g/cm³","1.9g/cm³"],"54÷20＝2.7g/cm³となり、アルミニウムの密度に一致します。"],
+  [65,"chem","c1","メスシリンダーで液体の体積を読み取るとき、どこを水平にして読むか？","液面のいちばん低いところ",["えきめんのいちばんひくいところ"],["液面のいちばん低いところ","液面のいちばん高いところ","目盛りの上端","真上から見下ろして読む"],"最小目盛りの10分の1まで目分量で読み取ります。"],
+  [66,"chem","c1","ガスバーナーの炎が黄色いとき、どのねじをどう回して青い炎にするか？","空気調節ねじを反時計回り（左）に開く",["くうきちょうせつねじをひらく"],["空気調節ねじを反時計回り（左）に開く","ガス調節ねじを閉じる","空気調節ねじを閉じる","元栓を少し閉める"],"上のねじが空気調節ねじ、下のねじがガス調節ねじです。"],
+  [67,"chem","c1","ガスバーナーの火を消すときの正しい順番は？","空気調節ねじ→ガス調節ねじ→コック→元栓",["くうき→がす→こっく→もとせん"],["空気調節ねじ→ガス調節ねじ→コック→元栓","元栓→コック→ガス→空気","ガス→空気→元栓→コック","コック→空気→ガス→元栓"],"点火のときと逆の順番で、必ず空気調節ねじから閉じます。"],
+  [68,"chem","c1","水（密度1.0g/cm³）に浮くプラスチックはどれか？","ポリエチレン（密度0.92g/cm³）",["ぽりえちれん","ポリプロピレン"],["ポリエチレン（密度0.92g/cm³）","PET（密度1.38g/cm³）","ポリ塩化ビニル（密度1.40g/cm³）","ポリスチレン（密度1.05g/cm³）"],"水より密度が小さい物質は水に浮きます。ポリエチレン(PE)とポリプロピレン(PP)が代表です。"],
+  [69,"chem","c1","上皿てんびんで質量をはかるとき、分銅はどれから順にのせるか？","重い分銅から順に",["おもいふんどうからじゅんに"],["重い分銅から順に","軽い分銅から順に","適当な順番で","手で直接つまんでのせる"],"必ずピンセットを使い、重い分銅から順に試します。"],
+  [70,"chem","c1","金属を引っぱると細く長くのびる性質を何というか？","延性",["えんせい"],["延性","展性","磁性","溶解性"],"たたくと薄く広がる性質は「展性」、引っ張ると細くのびる性質は「延性」です。"],
 
-  // --- w8: オセアニア州 ---
-  [71,"world","w8","オーストラリア北東岸に広がる世界最大のサンゴ礁地帯は？","グレートバリアリーフ",["ぐれーとばりありーふ"],["グレートバリアリーフ","フィヨルド","シラス台地","リアス海岸"],"世界自然遺産に登録されていますが、海水温上昇による白化現象が懸念されています。"],
-  [72,"world","w8","オーストラリア内陸部の乾燥地帯で、羊の放牧に利用される地下水源は？","掘り抜き井戸",["ほりぬきいど","だいさんせいぼんち"],["掘り抜き井戸","オアシス","カナート","ため池"],"大鑽井盆地（グレートアーテジアン盆地）の地下水をくみ上げています。"],
-  [73,"world","w8","オーストラリアで鉄鉱石や石炭を地表から大規模に採掘する方法は？","露天掘り",["ろてんぼり"],["露天掘り","坑内掘り","海底掘削","水圧破砕"],"大型重機で効率よく採掘でき、コストを抑えられます。"],
-  [74,"world","w8","オーストラリアがかつて白人以外の移民を制限していた政策を何というか？","白豪主義",["はくごうしゅぎ"],["白豪主義","アパルトヘイト","多文化主義","鎖国政策"],"1970年代に廃止され、現在はアジア系移民も多く受け入れる多文化主義へ転換しました。"],
-  [75,"world","w8","現在のオーストラリアが、さまざまな民族の文化を尊重し共存を目指す政策は？","多文化主義",["たぶんかしゅぎ"],["多文化主義","白豪主義","同化政策","保護主義"],"先住民アボリジニの権利回復も進められています。"],
-  [76,"world","w8","オーストラリアの最大の貿易相手地域はどこか？","アジア",["あじあ","中国・日本"],["アジア","ヨーロッパ","北アメリカ","アフリカ"],"かつてのイギリス中心から、現在は中国・日本などアジア諸国との結びつきが圧倒的です。"],
-  [77,"world","w8","オーストラリア大陸の先住民を何というか？","アボリジニ",["あぼりじに"],["アボリジニ","マオリ","イヌイット","アイヌ"],"聖地ウルル（エアーズロック）は現在登山が禁止され、文化が尊重されています。"],
-  [78,"world","w8","ニュージーランドの先住民を何というか？","マオリ",["まおり"],["マオリ","アボリジニ","イヌイット","インディオ"],"マオリ語は英語とともにニュージーランドの公用語です。"],
-  [79,"world","w8","オーストラリアの首都はどこか？","キャンベラ",["きゃんべら"],["キャンベラ","シドニー","メルボルン","パース"],"シドニーとメルボルンの対立を避けるため、中間に計画都市として造られました。"],
-  [80,"world","w8","太平洋の島国（ツバルやキリバスなど）で深刻化している地球規模の環境問題は？","海面上昇",["かいめんじょうしょう","地球温暖化"],["海面上昇","砂漠化","酸性雨","森林伐採"],"地球温暖化によりサンゴ礁の低い島々が水没する危機に直面しています。"],
+  // --- c2: 気体の発生と性質 ---
+  [71,"chem","c2","二酸化マンガンにうすい過酸化水素水（オキシドール）を加えると発生する気体は？","酸素",["さんそ","O2"],["酸素","二酸化炭素","水素","アンモニア"],"酸素は物を燃やすはたらき（助燃性）があり、火のついた線香を激しく燃やします。"],
+  [72,"chem","c2","石灰石（炭酸カルシウム）にうすい塩酸を加えると発生する気体は？","二酸化炭素",["にさんかたんそ","CO2"],["二酸化炭素","酸素","水素","窒素"],"石灰水を白くにごらせ、水に少し溶けて弱酸性の炭酸水になります。"],
+  [73,"chem","c2","亜鉛やマグネシウムなどの金属にうすい塩酸を加えると発生する気体は？","水素",["すいそ","H2"],["水素","酸素","二酸化炭素","塩素"],"最も密度が小さい気体で、火を近づけるとポンと音を立てて燃え水ができます。"],
+  [74,"chem","c2","塩化アンモニウムと水酸化カルシウムの混合物を加熱すると発生する刺激臭の気体は？","アンモニア",["あんもにあ","NH3"],["アンモニア","塩素","二酸化炭素","硫化水素"],"空気より軽く水に非常に溶けやすいため、上方置換法で集めます。水溶液はアルカリ性です。"],
+  [75,"chem","c2","水に溶けにくい気体を集めるのに最も適した集め方は？","水上置換法",["すいじょうちかんほう"],["水上置換法","上方置換法","下方置換法","蒸留法"],"酸素・水素・窒素などは純粋に集めやすく、集まった量も分かりやすい水上置換法を使います。"],
+  [76,"chem","c2","二酸化炭素や塩素のように、水に溶けやすく空気より密度が大きい気体の集め方は？","下方置換法",["かほうちかんほう"],["下方置換法","上方置換法","水上置換法","ろ過法"],"なお二酸化炭素は水上置換法でも集めることができます。"],
+  [77,"chem","c2","アンモニアの噴水実験で、水にフェノールフタレイン溶液を加えておくと何色に変わるか？","赤色",["あかいろ","赤"],["赤色","青色","黄色","無色のまま"],"アンモニアが水に溶けてアルカリ性になるため、フェノールフタレイン溶液が赤色になります。"],
+  [78,"chem","c2","空気の体積の約78%を占める気体は何か？","窒素",["ちっそ","N2"],["窒素","酸素","二酸化炭素","アルゴン"],"酸素が約21%、アルゴン約0.9%、二酸化炭素約0.04%です。"],
+  [79,"chem","c2","黄緑色で強い刺激臭があり、漂白作用や殺菌作用をもつ有毒な気体は？","塩素",["えんそ","Cl2"],["塩素","アンモニア","水素","二酸化硫黄"],"空気より重く水に溶けやすいため、下方置換法で集めます。"],
+  [80,"chem","c2","気体のにおいをかぐときの正しい方法は？","手で仰いで少しずつかぐ",["てであおいでかぐ"],["手で仰いで少しずつかぐ","試験管に鼻を近づけて大きく吸う","息を止めて口を開ける","水で薄めて飲む"],"有毒な気体や刺激臭のある気体を直接吸い込むと危険なため、必ず手であおぎます。"],
 
-  // --- j1: 日本の姿と領域・都道府県 ---
-  [81,"japan","j1","国の主権が及ぶ領域は、領土・領空と沿岸から12海里の何か？","領海",["りょうかい"],["領海","排他的経済水域","公海","大陸棚"],"領海の上空が領空です。"],
-  [82,"japan","j1","沿岸から200海里以内で、水産資源や鉱産資源の権利が沿岸国に認められる水域は？","排他的経済水域",["はいたてきけいざいすいいき","EEZ","ｅｅｚ"],["排他的経済水域","領海","公海","接続水域"],"日本のEEZ面積は世界第6位と非常に広大です。"],
-  [83,"japan","j1","日本の最東端にある東京都の島は？","南鳥島",["みなみとりしま"],["南鳥島","沖ノ鳥島","択捉島","与那国島"],"北＝択捉島、南＝沖ノ鳥島、東＝南鳥島、西＝与那国島です。"],
-  [84,"japan","j1","日本の最南端にある東京都の島は？","沖ノ鳥島",["おきのとりしま"],["沖ノ鳥島","南鳥島","与那国島","石垣島"],"広大なEEZを守るため、波による浸食を防ぐ護岸工事が行われています。"],
-  [85,"japan","j1","日本の最西端にある沖縄県の島は？","与那国島",["よなぐにじま"],["与那国島","石垣島","宮古島","択捉島"],"台湾まで約110kmの距離にあります。"],
-  [86,"japan","j1","日本の標準時子午線（東経135度）が通る兵庫県内の都市は？","明石市",["あかしし","あかし"],["明石市","神戸市","姫路市","西宮市"],"東経135度なのでロンドン（0度）より9時間進んでいます。"],
-  [87,"japan","j1","太平洋側を南から北へ流れる暖流を何というか？","黒潮",["くろしお","日本海流"],["黒潮","親潮","対馬海流","リマン海流"],"別名は日本海流で、温暖な気候と豊かな魚をもたらします。"],
-  [88,"japan","j1","太平洋側を北から南へ流れる寒流を何というか？","親潮",["おやしお","千島海流"],["親潮","黒潮","対馬海流","リマン海流"],"黒潮とぶつかる三陸沖は「潮目」と呼ばれ世界有数の漁場です。"],
-  [89,"japan","j1","日本海側を南から北へ流れる暖流は？","対馬海流",["つしまかいりゅう"],["対馬海流","リマン海流","黒潮","親潮"],"冬の北西季節風に対馬海流が水蒸気を供給するため、日本海側は大雪になります。"],
-  [90,"japan","j1","日本の都道府県の中で最も面積が大きいのは？","北海道",["ほっかいどう"],["北海道","岩手県","福島県","長野県"],"最も面積が小さいのは香川県です。"],
+  // --- c3: 水溶液・溶解度と状態変化 ---
+  [81,"chem","c3","水溶液の中で、溶けている物質を何というか？","溶質",["ようしつ"],["溶質","溶媒","溶液","結晶"],"溶かしている液体は「溶媒」、できた液体全体が「溶液」です。"],
+  [82,"chem","c3","水80gに食塩20gを溶かした食塩水の質量パーセント濃度は何%か？","20%",["20","20%"],["20%","25%","16%","80%"],"溶質20g ÷ 溶液(80+20)g × 100 ＝ 20%です。分母は「水の質量＋溶質の質量」です。"],
+  [83,"chem","c3","一定量の水（ふつう100g）に溶かすことができる溶質の限度の質量を何というか？","溶解度",["ようかいど"],["溶解度","濃度","密度","飽和"],"限度いっぱいまで溶けた水溶液を「飽和水溶液」といいます。"],
+  [84,"chem","c3","一度溶かした固体を、温度を下げたり水を蒸発させたりして再び結晶として取り出す操作は？","再結晶",["さいけっしょう"],["再結晶","蒸留","ろ過","昇華"],"温度による溶解度の差が大きい硝酸カリウムやミョウバンは冷却で多く結晶が出ます。"],
+  [85,"chem","c3","ろ過をするとき、ろうとの足（先端）はどこにつけるか？","ビーカーの内側の壁",["びーかーのうちがわのかべ"],["ビーカーの内側の壁","ビーカーの底の中央","空中に浮かせる","ガラス棒の先"],"ろ液がはねないようにし、さらにろ過を速く進めるためです。"],
+  [86,"chem","c3","固体が液体に変わるときの温度を何というか？","融点",["ゆうてん"],["融点","沸点","露点","凝固点"],"液体が沸騰して気体になるときの温度は「沸点」です。純粋な物質では一定になります。"],
+  [87,"chem","c3","物質が状態変化するとき、変わらないものと変わるものの正しい組み合わせは？","質量は変わらず、体積は変わる",["しつりょうはかわらずたいせきはかわる"],["質量は変わらず、体積は変わる","体積は変わらず、質量は変わる","質量も体積も変わらない","質量も体積も変わる"],"粒子の数は変わらないため質量は一定ですが、粒子のすき間が変わるため体積は変化します。"],
+  [88,"chem","c3","水とエタノールの混合物のように、沸点のちがいを利用して液体を分離する方法は？","蒸留",["じょうりゅう"],["蒸留","ろ過","再結晶","電気分解"],"沸点の低いエタノール（約78℃）が先に気体になって出てきます。"],
+  [89,"chem","c3","蒸留の実験で、急な沸騰（突沸）を防ぐためにフラスコに入れるものは？","沸騰石",["ふっとうせき"],["沸騰石","二酸化マンガン","石灰石","脱脂綿"],"突沸による液体の吹き出しを防ぐ重要な安全対策です。"],
+  [90,"chem","c3","水は液体から固体（氷）に状態変化すると、体積はどうなるか？","大きくなる（増える）",["おおきくなる","ふえる"],["大きくなる（増える）","小さくなる（減る）","変わらない","半分になる"],"多くの物質は固体になると体積が小さくなりますが、水は例外的に体積が大きくなり氷は水に浮きます。"],
 
-  // --- j2: 日本の地形と気候 ---
-  [91,"japan","j2","日本列島が属し、地震や火山活動が非常に活発な造山帯は？","環太平洋造山帯",["かんたいへいようぞうざんたい"],["環太平洋造山帯","アルプス・ヒマラヤ造山帯","安定陸塊","古期造山帯"],"複数のプレートがぶつかり合う境界に位置するため地震が多いです。"],
-  [92,"japan","j2","本州の中央部を南北に縦断する大きな地溝帯（大地溝帯）は？","フォッサマグナ",["ふぉっさまぐな"],["フォッサマグナ","中央構造線","日本海溝","奥羽山脈"],"西端は糸魚川静岡構造線で、火山や温泉が多く分布します。"],
-  [93,"japan","j2","飛騨・木曽・赤石の3つの山脈をまとめて何と呼ぶか？","日本アルプス",["にほんあるぷす"],["日本アルプス","奥羽山脈","中国山地","紀伊山地"],"標高3000m級の険しい山々が連なり、「日本の屋根」と呼ばれます。"],
-  [94,"japan","j2","川が山地から平野に出るところに土砂が扇状に積もってできる地形は？","扇状地",["せんじょうち"],["扇状地","三角州","リアス海岸","カルデラ"],"水はけがよく、甲府盆地などでは果樹園として利用されます。"],
-  [95,"japan","j2","川の河口に細かい土砂が積もってできる平坦な地形は？","三角州",["さんかくす","でるた","デルタ"],["三角州","扇状地","台地","盆地"],"広島市や大阪市など、多くの大都市が三角州の上に発達しました。"],
-  [96,"japan","j2","三陸海岸や志摩半島に見られる、入り江と岬が複雑に入り組んだ海岸は？","リアス海岸",["りあすかいがん"],["リアス海岸","フィヨルド","干潟","砂浜海岸"],"波が静かで水深が深く養殖業に適しますが、津波が高くなりやすい特徴もあります。"],
-  [97,"japan","j2","冬に北西の季節風の影響で降水量（雪）が多くなる日本の気候区分は？","日本海の気候",["にほんかいのきこう","日本海側の気候"],["日本海の気候","太平洋の気候","瀬戸内の気候","中央高地の気候"],"太平洋側は逆に夏に雨が多く、冬は乾燥して晴天が続きます。"],
-  [98,"japan","j2","中国山地と四国山地に挟まれ、一年中降水量が少なく温暖な気候区分は？","瀬戸内の気候",["せとうちのきこう"],["瀬戸内の気候","中央高地の気候","南西諸島の気候","太平洋の気候"],"雨が少ないため古くからため池が多く作られました。"],
-  [99,"japan","j2","長野県や山梨県など内陸部にあり、夏と冬、昼と夜の気温差が大きい気候区分は？","中央高地の気候",["ちゅうおうこうちのきこう","内陸の気候"],["中央高地の気候","北海道の気候","瀬戸内の気候","日本海の気候"],"標高が高いため夏も涼しく、高冷地農業が盛んです。"],
-  [100,"japan","j2","災害時の浸水予想区域や避難場所を示した地図を何というか？","ハザードマップ",["はざーどまっぷ","防災マップ"],["ハザードマップ","地形図","土地利用図","天気図"],"日頃から自宅周辺の危険箇所と避難経路を確認しておくことが大切です。"],
+  // --- c4: 物質の分解と原子・分子・化学式 ---
+  [91,"chem","c4","1種類の物質が2種類以上の別の物質に分かれる化学変化を何というか？","分解",["ぶんかい"],["分解","化合","酸化","還元"],"加熱による分解を「熱分解」、電流による分解を「電気分解」といいます。"],
+  [92,"chem","c4","炭酸水素ナトリウムを加熱すると、炭酸ナトリウム・水とあと1つ何ができるか？","二酸化炭素",["にさんかたんそ","CO2"],["二酸化炭素","酸素","水素","アンモニア"],"2NaHCO₃ → Na₂CO₃ + H₂O + CO₂。発生した水は塩化コバルト紙を青→桃色に変えます。"],
+  [93,"chem","c4","酸化銀を加熱して熱分解すると、酸素と何が残るか？","銀",["ぎん","Ag"],["銀","銅","水銀","炭素"],"2Ag₂O → 4Ag + O₂。黒い酸化銀が白く光る銀に変わり、金属光沢と電気伝導性を示します。"],
+  [94,"chem","c4","水の電気分解で、陰極と陽極に発生する気体とその体積比（陰極：陽極）は？","水素：酸素 ＝ 2：1",["すいそとさんそ2たい1"],["水素：酸素 ＝ 2：1","酸素：水素 ＝ 2：1","水素：酸素 ＝ 1：2","水素：酸素 ＝ 1：1"],"水に電流を通しやすくするため、少量の水酸化ナトリウムを溶かして実験します。"],
+  [95,"chem","c4","物質をつくる最小の粒で、化学変化によってそれ以上分けられないものを何というか？","原子",["げんし"],["原子","分子","イオン","細胞"],"ドルトンが原子説を提唱しました。種類ごとに質量や大きさが決まっています。"],
+  [96,"chem","c4","原子がいくつか結びついてでき、物質の性質を示す最小の粒を何というか？","分子",["ぶんし"],["分子","原子","単体","化合物"],"水分子(H₂O)や酸素分子(O₂)などがあります。金属や塩化ナトリウムは分子をつくりません。"],
+  [97,"chem","c4","酸素(O₂)や鉄(Fe)のように、1種類の原子だけでできている物質を何というか？","単体",["たんたい"],["単体","化合物","混合物","分子"],"水(H₂O)や二酸化炭素(CO₂)のように2種類以上の原子でできている物質は「化合物」です。"],
+  [98,"chem","c4","炭酸水素ナトリウムの熱分解で、試験管の口を底より少し下げて固定する理由は？","発生した水が加熱部に流れて試験管が割れるのを防ぐため",["しけんかんがわれるのをふせぐため"],["発生した水が加熱部に流れて試験管が割れるのを防ぐため","二酸化炭素を逃げやすくするため","炎が直接当たらないようにするため","薬品がこぼれやすくするため"],"加熱終了時も、水が逆流しないようガラス管を水から抜いてから火を消します。"],
+  [99,"chem","c4","水の存在を確かめる塩化コバルト紙は、水がつくと何色から何色に変わるか？","青色から桃色（赤色）",["あおからももいろ","あおからあか"],["青色から桃色（赤色）","桃色から青色","赤色から青色","青色から黄色"],"あらかじめ乾燥させて青色にしてから使います。"],
+  [100,"chem","c4","化学式「NaHCO₃」で表される物質は何か？","炭酸水素ナトリウム",["たんさんすいそなとりうむ","重曹"],["炭酸水素ナトリウム","炭酸ナトリウム","塩化ナトリウム","水酸化ナトリウム"],"ベーキングパウダー（ふくらし粉）の主成分です。"],
 
-  // --- j3: 日本の人口・資源・産業・交通 ---
-  [101,"japan","j3","65歳以上の割合が高まり、子どもの数が減り続ける日本の人口問題は？","少子高齢化",["しょうしこうれいか"],["少子高齢化","人口爆発","過密化","都市化"],"労働力不足や社会保障費の増大が大きな課題となっています。"],
-  [102,"japan","j3","農山村から若者が都市へ流出し、地域の生活維持が困難になる現象は？","過疎化",["かそか"],["過疎化","過密化","ヒートアイランド","空洞化"],"逆に大都市に人口が集中しすぎる問題は「過密」といいます。"],
-  [103,"japan","j3","日本の三大都市圏は、東京大都市圏・名古屋大都市圏とあと1つは？","大阪大都市圏",["おおさかだいとしけん","京阪神大都市圏"],["大阪大都市圏","札幌都市圏","福岡都市圏","仙台都市圏"],"日本の総人口の約半分が三大都市圏に集中しています。"],
-  [104,"japan","j3","日本のカロリーベースの食料自給率は近年およそ何％前後か？","約38%",["38","38%","約38"],["約38%","約65%","約80%","約15%"],"食生活の欧米化（肉・油脂・小麦の増加）により先進国で低水準です。"],
-  [105,"japan","j3","東京・名古屋・大阪・北九州を結ぶ、日本の工業地域が帯状に連なるエリアは？","太平洋ベルト",["たいへいようべると"],["太平洋ベルト","サンベルト","フォッサマグナ","中央構造線"],"原料の輸入や製品の輸出に便利な太平洋沿岸に集中しています。"],
-  [106,"japan","j3","現在の日本の発電量で最も大きな割合（約7割）を占める発電方法は？","火力発電",["かりょくはつでん"],["火力発電","水力発電","原子力発電","太陽光発電"],"LNG（液化天然ガス）や石炭を使い、CO2排出削減が課題です。"],
-  [107,"japan","j3","太陽光・風力・地熱・バイオマスなど、枯渇せず環境にやさしいエネルギーは？","再生可能エネルギー",["さいせいかのうえねるぎー"],["再生可能エネルギー","化石燃料","原子力エネルギー","シェールガス"],"エネルギー自給率向上と脱炭素社会に向けて導入が進んでいます。"],
-  [108,"japan","j3","日本企業が安い労働力を求めて海外に工場を移し、国内産業が衰える現象は？","産業の空洞化",["さんぎょうのくうどうか"],["産業の空洞化","過疎化","ストロー現象","ドーナツ化現象"],"国内の雇用減少や技術継承の課題が生じました。"],
-  [109,"japan","j3","大都市の近くで新鮮な野菜や花を栽培し、すぐ出荷する農業は？","近郊農業",["きんこうのうぎょう"],["近郊農業","促成栽培","抑制栽培","輪作"],"輸送費を抑え、鮮度の高い農産物を消費地へ届けます。"],
-  [110,"japan","j3","成田国際空港や関西国際空港など、24時間運用や国際線の拠点となる空港の役割は？","ハブ空港",["はぶくうこう","国際拠点空港"],["ハブ空港","地方空港","貨物港","特定重要港湾"],"ICなど軽くて高価な製品の航空輸送にも重要な役割を果たします。"],
+  // --- c5: 化合・酸化・還元と化学反応式 ---
+  [101,"chem","c5","2種類以上の物質が結びついて別の1種類の物質ができる化学変化は？","化合",["かごう"],["化合","分解","還元","中和"],"鉄と硫黄の加熱で硫化鉄ができる反応などが代表例です。"],
+  [102,"chem","c5","鉄と硫黄の混合物を加熱してできた硫化鉄にうすい塩酸を加えると発生する、腐卵臭の気体は？","硫化水素",["りゅうかすいそ","H2S"],["硫化水素","水素","二酸化硫黄","アンモニア"],"反応前の鉄に塩酸を加えると無臭の水素が発生するので、別の物質になったことが分かります。"],
+  [103,"chem","c5","物質が酸素と結びつく化学変化を何というか？","酸化",["さんか"],["酸化","還元","分解","蒸発"],"熱や光を出しながら激しく酸化する現象を「燃焼」といいます。"],
+  [104,"chem","c5","酸化物から酸素が奪われる化学変化を何というか？","還元",["かんげん"],["還元","酸化","化合","電気分解"],"酸化銅と炭素の混合物を加熱すると、酸化銅が還元されて銅になり、炭素が酸化されて二酸化炭素になります。"],
+  [105,"chem","c5","銅を加熱して酸化銅にするときの正しい化学反応式は？","2Cu + O₂ → 2CuO",["2cu+o2→2cuo"],["2Cu + O₂ → 2CuO","Cu + O₂ → CuO","Cu + O → CuO","2Cu + 2O₂ → 2CuO"],"反応の前後で左右の原子の種類と数をそろえます。"],
+  [106,"chem","c5","マグネシウムを空気中で燃焼させるとできる白い物質は？","酸化マグネシウム",["さんかまぐねしうむ","MgO"],["酸化マグネシウム","酸化銅","塩化マグネシウム","炭酸マグネシウム"],"2Mg + O₂ → 2MgO。激しい光と熱を出して燃えます。"],
+  [107,"chem","c5","酸化銅と炭素の混合物を加熱するときの正しい化学反応式は？","2CuO + C → 2Cu + CO₂",["2cuo+c→2cu+co2"],["2CuO + C → 2Cu + CO₂","CuO + C → Cu + CO₂","2CuO + 2C → 2Cu + CO₂","CuO + 2C → Cu + 2CO₂"],"酸化と還元は必ず同時に起こります。"],
+  [108,"chem","c5","スチールウール（鉄）を燃やすと質量が増える理由は？","空気中の酸素と結びついたから",["さんそとむすびついたから"],["空気中の酸素と結びついたから","鉄の原子が増えたから","水分を吸収したから","二酸化炭素がくっついたから"],"増えた質量は、鉄と結びついた酸素の質量に等しくなります。"],
+  [109,"chem","c5","有機物を燃やしたときにできる2つの主な物質は、二酸化炭素と何か？","水",["みず","H2O"],["水","酸素","水素","窒素"],"有機物は炭素(C)と水素(H)を含むため、燃焼するとCO₂とH₂Oができます。"],
+  [110,"chem","c5","水素と酸素が化合して水ができるときの化学反応式は？","2H₂ + O₂ → 2H₂O",["2h2+o2→2h2o"],["2H₂ + O₂ → 2H₂O","H₂ + O₂ → H₂O","H₂ + 2O₂ → 2H₂O","2H₂ + 2O₂ → 2H₂O"],"反応前のHが4個・Oが2個、反応後もHが4個・Oが2個で一致します。"],
 
-  // --- j4: 九州地方 ---
-  [111,"japan","j4","熊本県の阿蘇山などに見られる、火山の噴火でできた大きなくぼ地を何というか？","カルデラ",["かるでら"],["カルデラ","扇状地","リアス海岸","シラス台地"],"阿蘇山のカルデラ内には鉄道や住宅地、牧草地が広がっています。"],
-  [112,"japan","j4","鹿児島県・宮崎県に広がる、火山灰が積もった水はけのよい台地は？","シラス台地",["しらすだいち"],["シラス台地","関東ローム層","根釧台地","牧之原台地"],"稲作に向かないため、さつまいも・茶の栽培や豚・肉用牛の畜産が盛んです。"],
-  [113,"japan","j4","温暖な宮崎平野などでビニールハウスを使い、出荷時期を早める農業は？","促成栽培",["そくせいさいばい"],["促成栽培","抑制栽培","近郊農業","輪作"],"きゅうりやピーマンなどを冬〜春に出荷し高値で取引されます。"],
-  [114,"japan","j4","九州地方に半導体（IC）工場が多く集積していることから呼ばれる別名は？","シリコンアイランド",["しりこんあいらんど"],["シリコンアイランド","シリコンバレー","エコアイランド","バイオアイランド"],"豊富な水と空港整備を背景に、ICや自動車工場が進出しています。"],
-  [115,"japan","j4","北九州市がかつての公害を克服した経験を活かし、リサイクル産業を集めた事業は？","エコタウン事業",["えこたうんじぎょう","エコタウン"],["エコタウン事業","テクノポリス","ニュータウン","スマートシティ"],"環境モデル都市として国内外から注目されています。"],
-  [116,"japan","j4","熊本県水俣市で工場排水中のメチル水銀が原因で発生した四大公害病の1つは？","水俣病",["みなまたびょう"],["水俣病","イタイイタイ病","四日市ぜんそく","新潟水俣病"],"公害の教訓を活かし、環境保全と持続可能なまちづくりが進められています。"],
-  [117,"japan","j4","福岡県北九州市を中心に、1901年操業の官営八幡製鉄所から発展した工業地帯は？","北九州工業地帯",["きたきゅうしゅうこうぎょうちたい"],["北九州工業地帯","中京工業地帯","阪神工業地帯","京浜工業地帯"],"かつては筑豊炭田の石炭を背景に鉄鋼業で栄えました。"],
-  [118,"japan","j4","福岡県と佐賀県に広がり、筑後川の水を利用した九州最大の米どころは？","筑紫平野",["つくしへいや"],["筑紫平野","宮崎平野","熊本平野","石狩平野"],"クリーク（水路網）が張り巡らされ、米と麦の二毛作も行われます。"],
-  [119,"japan","j4","沖縄県で温暖な気候を活かして栽培される代表的な農作物は？","さとうきび",["さとうきび","パイナップル"],["さとうきび","りんご","てんさい","小麦"],"美しいサンゴ礁や独自の琉球文化を活かした観光業も主要産業です。"],
-  [120,"japan","j4","大分県の別府や熊本県の阿蘇など、九州で豊かな火山エネルギーを利用した発電は？","地熱発電",["ちねつはつでん"],["地熱発電","風力発電","潮力発電","原子力発電"],"天候に左右されず安定して発電できる再生可能エネルギーです。"],
+  // --- c6: 化学変化と質量保存・熱の出入り ---
+  [111,"chem","c6","化学変化の前後で、反応に関係する物質全体の質量は変わらないという法則は？","質量保存の法則",["しつりょうほぞんのほうそく"],["質量保存の法則","定比例の法則","オームの法則","フックの法則"],"化学変化では原子の組み合わせが変わるだけで、原子の数も種類も変わらないためです。"],
+  [112,"chem","c6","炭酸水素ナトリウムと塩酸をふたのないビーカーで反応させると、質量が減ったように見える理由は？","発生した二酸化炭素が空気中へ逃げたから",["にさんかたんそがにげたから"],["発生した二酸化炭素が空気中へ逃げたから","原子が消滅したから","水がすべて蒸発したから","ビーカーが軽くなったから"],"密閉容器で行えば質量はまったく変化しません。"],
+  [113,"chem","c6","銅と酸素が結びつくときの質量比（銅：酸素）は常にいくらか？","4：1",["4たい1","4:1"],["4：1","3：2","2：1","1：1"],"銅4gは酸素1gと結びついて酸化銅5gになります（銅：酸素：酸化銅＝4：1：5）。"],
+  [114,"chem","c6","マグネシウムと酸素が結びつくときの質量比（マグネシウム：酸素）は常にいくらか？","3：2",["3たい2","3:2"],["3：2","4：1","2：1","5：2"],"マグネシウム3gは酸素2gと結びついて酸化マグネシウム5gになります（3：2：5）。"],
+  [115,"chem","c6","銅2.0gを十分に酸化させると、できる酸化銅の質量は何gか？","2.5g",["2.5","2.5g"],["2.5g","3.0g","4.0g","2.4g"],"銅：酸化銅＝4：5なので、2.0 × (5/4) ＝ 2.5gです。"],
+  [116,"chem","c6","マグネシウム1.5gを十分に酸化させると、結びつく酸素の質量は何gか？","1.0g",["1.0","1","1g"],["1.0g","0.5g","2.5g","1.5g"],"マグネシウム：酸素＝3：2なので、1.5 × (2/3) ＝ 1.0gです。"],
+  [117,"chem","c6","化学変化にともなって熱を発生し、まわりの温度を上げる反応を何というか？","発熱反応",["はつねつはんのう"],["発熱反応","吸熱反応","中和反応","分解反応"],"使い捨てカイロ（鉄の酸化）や燃焼、生石灰と水の反応などが代表例です。"],
+  [118,"chem","c6","化学変化にともなってまわりから熱を奪い、温度を下げる反応を何というか？","吸熱反応",["きゅうねつはんのう"],["吸熱反応","発熱反応","酸化反応","燃焼反応"],"水酸化バリウムと塩化アンモニウムの反応、重曹とクエン酸の反応（冷却パック）などがあります。"],
+  [119,"chem","c6","使い捨てカイロが温かくなるしくみは、鉄粉のどのような化学変化を利用しているか？","鉄の酸化",["てつのさんか","酸化"],["鉄の酸化","鉄の還元","鉄の分解","水の電気分解"],"鉄が空気中の酸素とゆるやかに結びつく発熱反応を利用しています。"],
+  [120,"chem","c6","炭酸ナトリウム水溶液と塩化カルシウム水溶液を混ぜるとできる白い沈殿は？","炭酸カルシウム",["たんさんかるしうむ","CaCO3"],["炭酸カルシウム","塩化ナトリウム","酸化カルシウム","水酸化カルシウム"],"気体が発生しない反応なので、ふたをしなくても質量は変化しません。"],
 
-  // --- j5: 中国・四国地方 ---
-  [121,"japan","j5","瀬戸内海沿岸に多く見られる、石油精製工場と石油化学工場がパイプで結ばれた施設群は？","石油化学コンビナート",["せきゆかがくこんびなーと"],["石油化学コンビナート","鉄鋼コンビナート","工業団地","エコタウン"],"倉敷市（水島）や周南市などに立地しています。"],
-  [122,"japan","j5","本州と四国を結ぶ3ルートのうち、岡山県と香川県を結ぶ道路・鉄道併用橋は？","瀬戸大橋",["せとおおはし"],["瀬戸大橋","明石海峡大橋","しまなみ海道","関門橋"],"他に神戸・鳴門ルート（明石海峡大橋）と尾道・今治ルート（しまなみ海道）があります。"],
-  [123,"japan","j5","交通網の整備で、地方の人口や経済力が大都市に吸い取られてしまう現象は？","ストロー現象",["すとろーげんしょう"],["ストロー現象","ドーナツ化現象","ヒートアイランド","空洞化"],"本州四国連絡橋の開通により便利になった一方、関西圏への流出も課題となりました。"],
-  [124,"japan","j5","高知平野で黒潮の温暖な気候を活かして盛んな、なすやピーマンの栽培方法は？","促成栽培",["そくせいさいばい"],["促成栽培","抑制栽培","近郊農業","輪作"],"全国トップクラスの出荷量を誇ります。"],
-  [125,"japan","j5","鳥取県に見られ、らっきょうやながいもの栽培、観光地として有名な地形は？","鳥取砂丘",["とっとりさきゅう"],["鳥取砂丘","カルスト台地","シラス台地","リアス海岸"],"千代川が運んだ砂が日本海の風で吹き寄せられてできました。"],
-  [126,"japan","j5","広島湾や瀬戸内海で盛んな、いかだを使った代表的な養殖業は？","かき",["かき","牡蠣"],["かき","ほたて","うなぎ","こんぶ"],"広島県はかきの養殖生産量が全国1位です。"],
-  [127,"japan","j5","中国山地の山間部や四国山地で深刻化している人口問題は？","過疎化",["かそか"],["過疎化","過密化","ヒートアイランド","人口爆発"],"特産品開発や移住促進などの地域おこしが進められています。"],
-  [128,"japan","j5","愛媛県の宇和海沿岸やみかん栽培で有名な、斜面に階段状につくられた畑は？","段々畑",["だんだんばたけ"],["段々畑","輪中","棚田","干拓地"],"日当たりと水はけがよく、温州みかんの栽培に適しています。"],
-  [129,"japan","j5","山口県にある、石灰岩が雨水に溶けてできた日本最大級のカルスト台地は？","秋吉台",["あきよしだい"],["秋吉台","シラス台地","根釧台地","関東ローム層"],"地下には秋芳洞などの鍾乳洞が広がっています。"],
-  [130,"japan","j5","徳島県上勝町のように、地域の特産品（つまもの・葉っぱ等）を活かす取り組みを何というか？","地域おこし",["ちいきおこし","町おこし","村おこし"],["地域おこし","産業の空洞化","過疎化","ストロー現象"],"高齢者が活躍し、過疎地域の活性化モデルとして知られます。"],
+  // --- p1: 光の反射・屈折と凸レンズ ---
+  [121,"phys","p1","光が鏡などで反射するとき、常に成り立つ関係は？","入射角＝反射角",["にゅうしゃかく＝はんしゃかく"],["入射角＝反射角","入射角＞反射角","入射角＜反射角","入射角＋反射角＝90°"],"これを「光の反射の法則」といいます。角度は鏡の面に垂直な線（法線）から測ります。"],
+  [122,"phys","p1","光が空気中から水やガラスへ斜めに入るとき、入射角と屈折角の大きさの関係は？","入射角 ＞ 屈折角",["にゅうしゃかくのほうがおおきい"],["入射角 ＞ 屈折角","入射角 ＜ 屈折角","入射角 ＝ 屈折角","常に90°"],"逆に水中から空気中へ出るときは、入射角 ＜ 屈折角になります。"],
+  [123,"phys","p1","光が水中やガラスから空気中へ出るとき、入射角が大きくなると境界ですべて反射する現象は？","全反射",["ぜんはんしゃ"],["全反射","乱反射","屈折","分散"],"光ファイバーはこの全反射を利用して光を遠くまで伝えます。"],
+  [124,"phys","p1","凸レンズの軸に平行な光を集めると1点に集まる。この点を何というか？","焦点",["しょうてん"],["焦点","中心","実像","虚像"],"レンズの中心から焦点までの距離を「焦点距離」といいます。"],
+  [125,"phys","p1","凸レンズで、物体を焦点距離のちょうど2倍の位置に置くと、スクリーンにできる実像はどうなるか？","物体と同じ大きさの上下左右逆の像",["おなじおおきさ"],["物体と同じ大きさの上下左右逆の像","物体より大きい像","物体より小さい像","像はできない"],"像ができる位置も、レンズの反対側の焦点距離の2倍の位置になります。"],
+  [126,"phys","p1","凸レンズで、物体を焦点距離の2倍より遠くに置くと、スクリーンにできる実像の大きさは？","物体より小さい",["ぶったいよりちいさい"],["物体より小さい","物体より大きい","物体と同じ大きさ","実像はできない"],"物体を遠くにするほど、実像は小さく、レンズ（焦点）に近づきます。"],
+  [127,"phys","p1","凸レンズで、物体を焦点より内側に置いたとき、レンズを通して見える正立の拡大像を何というか？","虚像",["きょぞう"],["虚像","実像","鏡像","焦点像"],"虫めがね（ルーペ）はこの虚像を見ています。スクリーンには映りません。"],
+  [128,"phys","p1","凸レンズの上半分を黒い紙でおおうと、スクリーンに映っていた実像はどうなるか？","像全体が暗くなる（形は欠けない）",["ぞうぜんたいがくらくなる"],["像全体が暗くなる（形は欠けない）","像の上半分が消える","像の下半分が消える","像が小さくなる"],"レンズの下半分を通る光が像のすべての部分に届くため、欠けずに全体が暗くなります。"],
+  [129,"phys","p1","鏡に全身を映すために最低限必要な鏡の縦の長さは、身長のどれだけか？","半分（2分の1）",["はんぶん","2ぶんの1"],["半分（2分の1）","同じ長さ","4分の1","3分の2"],"鏡までの距離に関係なく、常に身長の半分の長さがあれば全身が映ります。"],
+  [130,"phys","p1","物体に当たった光がいろいろな方向に反射する現象で、どの方向からも物体が見える理由は？","乱反射",["らんはんしゃ"],["乱反射","全反射","正反射","屈折"],"表面の細かい凹凸によって光が四方八方に反射します。"],
 
-  // --- j6: 近畿地方 ---
-  [131,"japan","j6","滋賀県にあり、「近畿の水がめ」と呼ばれる日本最大の湖は？","琵琶湖",["びわこ"],["琵琶湖","霞ヶ浦","サロマ湖","猪苗代湖"],"京阪神の約1450万人の飲料水や工業用水を支えています。"],
-  [132,"japan","j6","大阪・京都・神戸を中心に形成された西日本最大の大都市圏は？","京阪神大都市圏",["けいはんしんだいとしけん","大阪大都市圏"],["京阪神大都市圏","中京大都市圏","東京大都市圏","北九州都市圏"],"商業の大阪、歴史文化の京都・奈良、国際貿易港の神戸からなります。"],
-  [133,"japan","j6","大阪湾岸に広がり、中小企業の高い技術力や鉄鋼・金属・化学が盛んな工業地帯は？","阪神工業地帯",["はんしんこうぎょうちたい"],["阪神工業地帯","中京工業地帯","京浜工業地帯","瀬戸内工業地域"],"東大阪市などには世界的な技術をもつ町工場が多く集まります。"],
-  [134,"japan","j6","京都市や奈良市で、建物の高さや看板の色を制限して守っているものは？","歴史的景観",["れきしてきけいかん","景観"],["歴史的景観","工業用地","干拓地","高層ビル群"],"古都保存法や景観条例により伝統的な町並みが保全されています。"],
-  [135,"japan","j6","高度経済成長期に大阪郊外（千里など）に建設された大規模な計画住宅地は？","ニュータウン",["にゅーたうん"],["ニュータウン","エコタウン","城下町","門前町"],"近年は住民の高齢化と施設の老朽化が課題となっています。"],
-  [136,"japan","j6","紀伊山地（奈良県吉野・三重県尾鷲など）の多雨な気候を活かして盛んな産業は？","林業",["りんぎょう"],["林業","酪農","稲作","石油化学工業"],"吉野すぎ・尾鷲ひのきなどのブランド木材が生産されます。"],
-  [137,"japan","j6","三重県の志摩半島（英虞湾など）のリアス海岸で盛んな養殖業は？","真珠",["しんじゅ","真珠の養殖"],["真珠","ほたて","さけ","こんぶ"],"御木本幸吉が世界で初めて真珠の養殖に成功しました。"],
-  [138,"japan","j6","和歌山県が全国1位の生産量を誇る果物は？","みかん",["みかん","うめ","梅"],["みかん","りんご","ぶどう","さくらんぼ"],"温暖な気候と斜面の畑を活かし、みかん・梅・柿の生産が盛んです。"],
-  [139,"japan","j6","琵琶湖の水質悪化（赤潮発生）を防ぐため、1970年代に滋賀県民が起こした運動は？","せっけん運動",["せっけんうんどう","粉せっけん運動"],["せっけん運動","エコタウン運動","地産地消運動","緑化運動"],"リンを含む合成洗剤の使用をやめ、琵琶湖条例の制定につながりました。"],
-  [140,"japan","j6","兵庫県淡路島と神戸市を結ぶ世界最大級のつり橋は？","明石海峡大橋",["あかしかいきょうおおはし"],["明石海峡大橋","瀬戸大橋","関門橋","レインボーブリッジ"],"近畿と四国を結ぶ重要な交通路です。"],
+  // --- p2: 音の性質（振幅・振動数・速さ） ---
+  [131,"phys","p2","音の「大きさ」を決める、音源の振動のふれ幅を何というか？","振幅",["しんぷく"],["振幅","振動数","波長","音速"],"振幅が大きいほど大きな音、小さいほど小さな音になります。"],
+  [132,"phys","p2","音の「高さ」を決める、1秒間に音源が振動する回数を何というか？","振動数",["しんどうすう"],["振動数","振幅","周期","音圧"],"振動数が多いほど高い音、少ないほど低い音になります。"],
+  [133,"phys","p2","振動数の単位として使われるものは？","Hz（ヘルツ）",["へるつ","Hz"],["Hz（ヘルツ）","dB（デシベル）","Pa（パスカル）","N（ニュートン）"],"1秒間に440回振動する音は440Hzです。"],
+  [134,"phys","p2","モノコードの弦で、より「高い音」を出すための条件として正しいものは？","弦を短くし、強く張り、細い弦を使う",["みじかくつよくほそく"],["弦を短くし、強く張り、細い弦を使う","弦を長くし、弱く張り、太い弦を使う","弦を強くはじく","弦を弱くはじく"],"強くはじくと振幅が大きくなり「大きい音」になりますが、高さは変わりません。"],
+  [135,"phys","p2","空気中（約15℃）を伝わる音の速さはおよそ秒速何mか？","約340m/s",["340","340m/s"],["約340m/s","約30万km/s","約100m/s","約1500m/s"],"光は秒速約30万kmなので、雷や花火は光が見えてから遅れて音が聞こえます。"],
+  [136,"phys","p2","稲光が見えてから3秒後に雷鳴が聞こえた。雷までの距離はおよそ何mか？（音速340m/s）","1020m",["1020","1020m"],["1020m","340m","680m","1700m"],"距離＝速さ×時間＝340m/s × 3秒 ＝ 1020mです。"],
+  [137,"phys","p2","真空中では音は伝わるか、伝わらないか？","伝わらない",["つたわらない"],["伝わらない","空気中より速く伝わる","空気中と同じ速さで伝わる","高い音だけ伝わる"],"音は空気・水・固体などの物質の振動によって伝わるため、物質のない真空では伝わりません。"],
+  [138,"phys","p2","オシロスコープの波形で、波の「山の高さ」は何を表しているか？","音の大きさ（振幅）",["おとのおおきさ","しんぷく"],["音の大きさ（振幅）","音の高さ（振動数）","音の速さ","音の伝わる距離"],"波の「数（密さ）」が音の高さを、波の「高さ」が音の大きさを表します。"],
+  [139,"phys","p2","空気・水・鉄のうち、音が最も速く伝わるのはどれか？","鉄（固体）",["てつ","こたい"],["鉄（固体）","水（液体）","空気（気体）","どれも同じ"],"一般に固体＞液体＞気体の順に音が速く伝わります（鉄は約5000m/s、水は約1500m/s）。"],
+  [140,"phys","p2","同じ高さで同じ大きさの音でも、ピアノとリコーダーで違って聞こえるのは何の違いか？","波形（音色）",["はけい","ねいろ"],["波形（音色）","振幅","振動数","音速"],"オシロスコープで見ると、波の形（波形）が楽器ごとに異なります。"],
 
-  // --- j7: 中部地方 ---
-  [141,"japan","j7","中部地方は気候や地形の特徴から、北陸・中央高地とあと1つ何に分けられるか？","東海",["とうかい"],["東海","関東","近畿","瀬戸内"],"それぞれ日本海側・内陸・太平洋側の特色をもちます。"],
-  [142,"japan","j7","愛知県豊田市を中心に自動車工業が極めて盛んで、工業製品出荷額日本一の地域は？","中京工業地帯",["ちゅうきょうこうぎょうちたい"],["中京工業地帯","京浜工業地帯","阪神工業地帯","北九州工業地帯"],"輸送機械（自動車）の割合が非常に高いのが特徴です。"],
-  [143,"japan","j7","長野県野辺山原など中央高地の涼しい夏を活かし、レタスやキャベツを栽培する農業は？","抑制栽培",["よくせいさいばい","高冷地農業"],["抑制栽培","促成栽培","近郊農業","二期作"],"平地で夏野菜が出回りにくい時期に出荷できます。"],
-  [144,"japan","j7","山梨県の甲府盆地などの扇状地で盛んな農業は？","果樹栽培",["かじゅさいばい","ぶどう・もも"],["果樹栽培","稲作","酪農","茶の栽培"],"水はけのよさと昼夜の寒暖差を活かし、ぶどう・ももが全国1位です。"],
-  [145,"japan","j7","新潟県の越後平野で、信濃川の水と肥沃な土壌を活かして盛んな農業は？","稲作",["いなさく","米作り"],["稲作","畑作","酪農","果樹栽培"],"コシヒカリなどの銘柄米が生産される日本有数の穀倉地帯です。"],
-  [146,"japan","j7","静岡県（牧之原台地など）で生産が盛んな代表的な農作物は？","茶",["ちゃ","お茶","緑茶"],["茶","りんご","てんさい","じゃがいも"],"温暖な気候と水はけのよい台地が茶の栽培に適しています。"],
-  [147,"japan","j7","石川県の輪島塗や新潟県燕市の金属洋食器のように、地域の歴史と技術を受け継ぐ製品は？","伝統的工芸品",["でんとうてきこうげいひん"],["伝統的工芸品","先端技術製品","工業製品","特産農産物"],"北陸地方では冬場の副業から発展した伝統工業が多くあります。"],
-  [148,"japan","j7","岐阜県白川郷や富山県五箇山に見られる、豪雪に耐える急傾斜の屋根をもつ伝統家屋は？","合掌造り",["がっしょうづくり"],["合掌造り","寝殿造","書院造","高床住居"],"世界文化遺産に登録されています。"],
-  [149,"japan","j7","静岡県浜松市を中心に楽器やオートバイなどの工業が発達した地域は？","東海工業地域",["とうかいこうぎょうちいき"],["東海工業地域","北陸工業地域","瀬戸内工業地域","関東内陸工業地域"],"富士市周辺では豊富な湧水を活かした製紙・パルプ工業も盛んです。"],
-  [150,"japan","j7","岐阜県・愛知県・三重県にまたがり、かつて洪水から集落を守るために築かれた堤防の囲いは？","輪中",["わじゅう"],["輪中","段々畑","干拓地","クリーク"],"木曽三川（木曽川・長良川・揖斐川）の下流部に見られました。"],
+  // --- p3: 力のはたらき・フックの法則・圧力 ---
+  [141,"phys","p3","力の大きさを表す単位は？","N（ニュートン）",["にゅーとん","N"],["N（ニュートン）","Pa（パスカル）","J（ジュール）","W（ワット）"],"質量100gの物体にはたらく重力の大きさが約1Nです。"],
+  [142,"phys","p3","ばねののびは、ばねを引く力の大きさに比例するという法則は？","フックの法則",["ふっくのほうそく"],["フックの法則","オームの法則","質量保存の法則","反射の法則"],"ばねの「全体の長さ」ではなく「のび（自然長からの増加分）」が力に比例します。"],
+  [143,"phys","p3","2Nの力で4cmのびるばねに、5Nの力を加えるとのびは何cmになるか？","10cm",["10","10cm"],["10cm","8cm","12cm","2.5cm"],"1Nあたり2cmのびるので、5Nでは 2cm × 5 ＝ 10cmです。"],
+  [144,"phys","p3","力の大きさを矢印で表すとき、必要な「力の3要素」は、大きさ・向きとあと1つは？","作用点",["さようてん"],["作用点","支点","力点","重心"],"力がはたらく点を「作用点」といいます。"],
+  [145,"phys","p3","月面上での物体の「質量」と「重さ（重力）」は、地球上と比べてどうなるか？","質量は同じ、重さは約6分の1",["しつりょうはおなじおもさは6ぶんの1"],["質量は同じ、重さは約6分の1","質量も重さも約6分の1","質量も重さも同じ","質量は約6分の1、重さは同じ"],"質量は物体そのものの量なのでどこでも一定ですが、重さは重力なので月では1/6になります。"],
+  [146,"phys","p3","1m²の面積を垂直に押す力の大きさを何というか？","圧力",["あつりょく"],["圧力","重力","弾性力","浮力"],"圧力(Pa)＝力(N)÷面積(m²)で計算します。1Pa＝1N/m²です。"],
+  [147,"phys","p3","面積0.02m²の面に10Nの力が垂直にはたらくときの圧力は何Paか？","500Pa",["500","500Pa"],["500Pa","200Pa","50Pa","5000Pa"],"10N ÷ 0.02m² ＝ 500Paです。"],
+  [148,"phys","p3","大気の重さによって生じる圧力を大気圧といい、海面付近の標準的な1気圧は何hPaか？","1013hPa",["1013","1013hPa"],["1013hPa","100hPa","760hPa","10000hPa"],"1hPa＝100Paなので、1013hPa＝101300Paです。標高が高くなるほど大気圧は下がります。"],
+  [149,"phys","p3","水中の物体にはたらく上向きの力を何というか？","浮力",["ふりょく"],["浮力","水圧","重力","摩擦力"],"物体の上面と下面にはたらく水圧の差によって生じ、物体が押しのけた水の重さに等しくなります。"],
+  [150,"phys","p3","1つの物体に2つの力がはたらいてつり合う3条件は、大きさが等しい・向きが反対とあと1つは？","一直線上にある",["いっちょくせんじょうにある"],["一直線上にある","作用点が同じである","垂直に交わる","平行である"],"2力が同一直線上になければ物体は回転してしまいます。"],
 
-  // --- j8: 関東地方 ---
-  [151,"japan","j8","関東平野の台地をおおう、富士山などの火山灰が積もった赤土の層は？","関東ローム層",["かんとうろーむそう"],["関東ローム層","シラス台地","カルスト台地","沖積平野"],"水はけがよく畑作や宅地開発に利用されます。"],
-  [152,"japan","j8","関東平野を流れ、流域面積が日本最大の川は？","利根川",["とねがわ"],["利根川","信濃川","石狩川","筑後川"],"長さ日本一は信濃川、流域面積日本一は利根川です。"],
-  [153,"japan","j8","政治・経済・文化の中枢機能が東京に集中しすぎる現象を何というか？","東京一極集中",["とうきょういっきょくしゅうちゅう","一極集中"],["東京一極集中","過疎化","ストロー現象","空洞化"],"通勤ラッシュや住宅難、大地震時の機能マヒなどが課題です。"],
-  [154,"japan","j8","東京・横浜・川崎の臨海部に広がり、印刷・出版や機械工業が盛んな工業地帯は？","京浜工業地帯",["けいひんこうぎょうちたい"],["京浜工業地帯","京葉工業地域","中京工業地帯","阪神工業地帯"],"近年は工場の移転や跡地の再開発が進んでいます。"],
-  [155,"japan","j8","千葉県の東京湾岸の埋め立て地に広がり、石油化学・鉄鋼業が盛んな地域は？","京葉工業地域",["けいようこうぎょうちいき"],["京葉工業地域","京浜工業地帯","関東内陸工業地域","東海工業地域"],"千葉港を中心に石油化学コンビナートが並んでいます。"],
-  [156,"japan","j8","東京都心部でアスファルト舗装や排熱により周囲より気温が高くなる現象は？","ヒートアイランド現象",["ひーとあいらんどげんしょう"],["ヒートアイランド現象","フェーン現象","ドーナツ化現象","エルニーニョ現象"],"屋上緑化や風の道づくりなどの対策が進められています。"],
-  [157,"japan","j8","千葉県や茨城県などで、東京大都市圏向けに新鮮な野菜を出荷する農業は？","近郊農業",["きんこうのうぎょう"],["近郊農業","促成栽培","抑制栽培","輪作"],"キャベツ・ねぎ・ほうれんそうなどの生産が盛んです。"],
-  [158,"japan","j8","群馬県の嬬恋村などで、夏の涼しさを活かして盛んに栽培される高原野菜は？","キャベツ",["きゃべつ"],["キャベツ","みかん","さとうきび","茶"],"抑制栽培により夏〜秋にかけて全国へ出荷されます。"],
-  [159,"japan","j8","都心から離れた郊外に人口が増え、都心の夜間人口が減少する現象は？","ドーナツ化現象",["どーなつかげんしょう"],["ドーナツ化現象","ヒートアイランド","ストロー現象","過疎化"],"近年は都心部の高層マンション増加により「都心回帰」も見られます。"],
-  [160,"japan","j8","茨城県に建設され、国の研究機関や大学が集まる計画都市は？","筑波研究学園都市",["つくばけんきゅうがくえんとし","つくば市"],["筑波研究学園都市","関西文化学術研究都市","多摩ニュータウン","幕張新都心"],"東京一極集中の緩和と科学技術の発展を目指して造られました。"],
+  // --- p4: 静電気・電流・電圧と回路 ---
+  [151,"phys","p4","異なる2つの物体をこすり合わせたときに生じる電気を何というか？","静電気",["せいでんき"],["静電気","誘導電流","交流","直流"],"一方の物体からもう一方へマイナスの電気をもつ「電子」が移動することで生じます。"],
+  [152,"phys","p4","＋の電気同士、または−の電気同士を近づけるとどのようにはたらくか？","しりぞけ合う（反発する）",["しりぞけあう","はんぱつする"],["しりぞけ合う（反発する）","引き合う","何も起こらない","光を出す"],"同じ種類の電気はしりぞけ合い、異なる種類の電気（＋と−）は引き合います。"],
+  [153,"phys","p4","金属の中を流れて電流の正体となっている、マイナスの電気をもつ粒は？","電子",["でんし","自由電子"],["電子","原子核","陽子","中性子"],"電子は−極から＋極へ流れますが、電流の向きは＋極から−極と決められています。"],
+  [154,"phys","p4","電気の流れる道すじが1本道で枝分かれがない回路を何というか？","直列回路",["ちょくれつかいろ"],["直列回路","並列回路","短絡回路","閉回路"],"枝分かれがある回路は「並列回路」といいます。"],
+  [155,"phys","p4","電流計を回路につなぐときの正しいつなぎ方は？","はかりたい部分に直列につなぐ",["ちょくれつにつなぐ"],["はかりたい部分に直列につなぐ","並列につなぐ","電源に直接つなぐ","＋と−を逆につなぐ"],"電源に直接つなぐと大電流が流れて壊れるため厳禁です。"],
+  [156,"phys","p4","電圧計を回路につなぐときの正しいつなぎ方は？","はかりたい部分に並列につなぐ",["へいれつにつなぐ"],["はかりたい部分に並列につなぐ","直列につなぐ","スイッチと直列につなぐ","マイナス端子を電源の＋側につなぐ"],"電流計も電圧計も、予想がつかないときは一番大きいマイナス端子からつなぎます。"],
+  [157,"phys","p4","直列回路の各点を流れる電流の大きさの関係は？","どこでも同じ",["どこでもおなじ"],["どこでも同じ","各点の和になる","電源に近いほど大きい","抵抗が大きいほど大きくなる"],"直列回路：電流はどこでも同じ、電圧は各部分の和になります。"],
+  [158,"phys","p4","並列回路で、枝分かれした各部分に加わる電圧の大きさの関係は？","どこでも同じ（電源電圧に等しい）",["どこでもおなじ"],["どこでも同じ（電源電圧に等しい）","各部分の和になる","抵抗が小さい方が大きい","半分になる"],"並列回路：電圧はどこでも同じ、全体の電流は各枝の電流の和になります。"],
+  [159,"phys","p4","1A（アンペア）は何mA（ミリアンペア）か？","1000mA",["1000","1000mA"],["1000mA","100mA","10mA","10000mA"],"m（ミリ）は1000分の1を表す接頭語です。例：250mA＝0.25A。"],
+  [160,"phys","p4","真空放電管（クルックス管）で陰極から出る電子の流れを何というか？","陰極線",["いんきょくせん","電子線"],["陰極線","陽極線","紫外線","赤外線"],"電界や磁界で曲がることから、マイナスの電気を帯びた粒（電子）の流れであることが分かりました。"],
 
-  // --- j9: 東北地方 ---
-  [161,"japan","j9","東北地方の中央を南北に縦断する脊梁（せきりょう）山脈は？","奥羽山脈",["おううさんみゃく"],["奥羽山脈","飛騨山脈","中国山地","日高山脈"],"日本海側と太平洋側の気候を分ける役割をしています。"],
-  [162,"japan","j9","東北地方の太平洋側に夏に吹き、冷害をもたらすことがある冷たく湿った北東風は？","やませ",["やませ","山背"],["やませ","からっ風","フェーン","季節風"],"やませによる冷害を克服するため、寒さに強い稲の品種改良が進められました。"],
-  [163,"japan","j9","東北地方の三陸沖が世界三大漁場の1つとなっている主な理由は？","黒潮と親潮がぶつかる",["潮目","しおめ"],["黒潮と親潮がぶつかる","水温が一年中高い","浅瀬が多い","川がない"],"プランクトンが豊富に発生し、さんま・かつお・さばなどが多く集まります。"],
-  [164,"japan","j9","青森県の津軽平野で全国1位の生産量を誇る果物は？","りんご",["りんご"],["りんご","さくらんぼ","ぶどう","みかん"],"山形県はさくらんぼと西洋なしが全国1位です。"],
-  [165,"japan","j9","秋田県の八郎潟を干拓してつくられた大規模な稲作の村は？","大潟村",["おおがたむら"],["大潟村","白川郷","飛鳥村","上勝町"],"大型農業機械を使った効率的な米作りが行われています。"],
-  [166,"japan","j9","2011年3月11日に発生し、東北太平洋岸に甚大な津波被害をもたらした地震は？","東日本大震災",["ひがしにほんだいしんさい","東北地方太平洋沖地震"],["東日本大震災","阪神・淡路大震災","熊本地震","関東大震災"],"高台移転や防潮堤整備、震災遺構による防災教育が進められています。"],
-  [167,"japan","j9","東北地方の代表的な夏祭りの1つで、青森市で行われる巨大な灯籠の山車が練り歩く祭りは？","青森ねぶた祭",["ねぶた祭","ねぶた"],["青森ねぶた祭","仙台七夕まつり","秋田竿燈まつり","祇園祭"],"東北の短い夏を彩る伝統行事として多くの観光客が訪れます。"],
-  [168,"japan","j9","東北地方で高速道路や新幹線沿線に多く進出した、小さく付加価値の高い工業は？","電子部品・IC工業",["ic工業","電子工業"],["電子部品・IC工業","石油化学工業","造船業","鉄鋼業"],"豊富な労働力と高速交通網を活かして誘致されました。"],
-  [169,"japan","j9","岩手県盛岡市などの伝統的工芸品で、南部藩の時代から受け継がれる鉄器は？","南部鉄器",["なんぶてっき"],["南部鉄器","輪島塗","西陣織","有田焼"],"海外でも人気が高く、伝統産業の新たな展開として注目されています。"],
-  [170,"japan","j9","東北地方の日本海側（庄内平野・秋田平野・津軽平野など）で最も盛んな農業は？","稲作",["いなさく","米作り"],["稲作","酪農","促成栽培","茶の栽培"],"雪解け水と肥沃な平野を活かし、日本を代表する米どころとなっています。"],
+  // --- p5: オームの法則と直列・並列の抵抗 ---
+  [161,"phys","p5","抵抗を流れる電流の大きさは、抵抗に加わる電圧に比例するという法則は？","オームの法則",["おーむのほうそく"],["オームの法則","フックの法則","質量保存の法則","フレミングの法則"],"電圧(V) ＝ 抵抗(Ω) × 電流(A) が成り立ちます。"],
+  [162,"phys","p5","電気抵抗の単位は何か？","Ω（オーム）",["おーむ","Ω"],["Ω（オーム）","V（ボルト）","A（アンペア）","W（ワット）"],"1Vの電圧を加えて1Aの電流が流れるときの抵抗が1Ωです。"],
+  [163,"phys","p5","20Ωの抵抗に6Vの電圧を加えたとき、流れる電流は何Aか？","0.3A",["0.3","0.3A","300mA"],["0.3A","3A","120A","0.03A"],"I ＝ V ÷ R ＝ 6V ÷ 20Ω ＝ 0.3A（300mA）です。"],
+  [164,"phys","p5","15Ωの抵抗に0.4Aの電流が流れているとき、この抵抗に加わる電圧は何Vか？","6V",["6","6V"],["6V","37.5V","0.6V","15.4V"],"V ＝ R × I ＝ 15Ω × 0.4A ＝ 6Vです。"],
+  [165,"phys","p5","10Ωと20Ωの抵抗を直列につないだとき、回路全体の合成抵抗は何Ωか？","30Ω",["30","30Ω"],["30Ω","15Ω","6.7Ω","200Ω"],"直列回路の合成抵抗は各抵抗の和（R ＝ R₁ ＋ R₂）になります。"],
+  [166,"phys","p5","10Ωと10Ωの抵抗を並列につないだとき、回路全体の合成抵抗は何Ωか？","5Ω",["5","5Ω"],["5Ω","20Ω","10Ω","2.5Ω"],"1/R ＝ 1/10 ＋ 1/10 ＝ 2/10 ＝ 1/5 より R ＝ 5Ω。並列では元の抵抗より小さくなります。"],
+  [167,"phys","p5","20Ωと30Ωの抵抗を並列につないだとき、回路全体の合成抵抗は何Ωか？","12Ω",["12","12Ω"],["12Ω","50Ω","25Ω","6Ω"],"和分の積（20×30）÷（20+30）＝ 600 ÷ 50 ＝ 12Ωです。"],
+  [168,"phys","p5","金属のように電気を通しやすい物質を導体というが、ガラスやゴムのように通しにくい物質は？","不導体（絶縁体）",["ふどうたい","ぜつえんたい"],["不導体（絶縁体）","半導体","超伝導体","電解質"],"ケイ素（シリコン）のように中間の性質をもつ物質を「半導体」といいます。"],
+  [169,"phys","p5","電圧と電流の関係を表すグラフ（横軸：電圧、縦軸：電流）において、傾きが大きいほど抵抗はどうなるか？","抵抗は小さい",["ていこうはちいさい"],["抵抗は小さい","抵抗は大きい","抵抗は0になる","抵抗は変化しない"],"同じ電圧でより大きな電流が流れる＝電流を通しやすい＝抵抗が小さい、ということです。"],
+  [170,"phys","p5","家庭のコンセントに接続される家電製品は、直列と並列のどちらでつながれているか？","並列",["へいれつ"],["並列","直列","交互","状況による"],"すべての家電に同じ100Vの電圧がかかり、1つを消しても他が使えるためです。"],
 
-  // --- j10: 北海道地方 ---
-  [171,"japan","j10","北海道の十勝平野で行われる、同じ畑で作物を毎年変えて連作障害を防ぐ方法は？","輪作",["りんさく"],["輪作","二毛作","二期作","焼畑農業"],"じゃがいも・てんさい・小麦・豆類を順番に栽培します。"],
-  [172,"japan","j10","北海道東部の根釧台地で、冷涼で濃霧の多い気候を活かして盛んな農業は？","酪農",["らくのう"],["酪農","稲作","果樹栽培","促成栽培"],"北海道の生乳生産量は全国の半分以上を占めます。"],
-  [173,"japan","j10","北海道中央部の石狩平野などで泥炭地を改良して盛んになった農業は？","稲作",["いなさく","米作り"],["稲作","茶の栽培","みかん栽培","さとうきび栽培"],"客土（良い土を入れる）や品種改良（ゆめぴりか等）で全国有数の米産地になりました。"],
-  [174,"japan","j10","北海道の先住民族で、独自の言語・文化・自然観をもつ人々は？","アイヌ民族",["あいぬみんぞく","アイヌ"],["アイヌ民族","マオリ","アボリジニ","イヌイット"],"白老町に民族共生象徴空間「ウポポイ」が開設され、文化の復興が進められています。"],
-  [175,"japan","j10","ロシアが不法に占拠し続け、日本が返還を求めている択捉・国後・色丹・歯舞の4島を何というか？","北方領土",["ほっぽうりょうど"],["北方領土","竹島","尖閣諸島","小笠原諸島"],"戦後まもなくソ連に占領されて以来、日本の重要な外交課題となっています。"],
-  [176,"japan","j10","北海道の寒冷地で見られる、冬の寒さや雪を防ぐための住宅の工夫は？","二重窓・断熱構造",["二重窓","無落雪屋根"],["二重窓・断熱構造","高床住居","石垣と赤瓦","白壁と小窓"],"屋根の雪を下ろさずにすむ無落雪屋根やロードヒーティングも普及しています。"],
-  [177,"japan","j10","明治時代に北海道の開拓と警備を兼ねて移住した人々を何というか？","屯田兵",["とんでんへい"],["屯田兵","御家人","防人","遣唐使"],"格子状の道路や広大な区画（札幌や旭川など）は開拓時代の名残です。"],
-  [178,"japan","j10","北海道のオホーツク海沿岸や太平洋沿岸で盛んな漁業（獲る漁業）と、近年重視される育てる漁業は？","栽培漁業・養殖業",["栽培漁業","養殖業"],["栽培漁業・養殖業","遠洋漁業","捕鯨業","内水面漁業"],"ホタテガイの養殖やさけのふ化放流などが盛んです。"],
-  [179,"japan","j10","北海道の東部にあり、世界自然遺産に登録されている半島は？","知床半島",["しれとこはんとう","知床"],["知床半島","積丹半島","渡島半島","根室半島"],"流氷が運ぶプランクトンが海と陸の豊かな生態系を支えています。"],
-  [180,"japan","j10","北海道で生産量が全国1位の砂糖の原料となる畑作物は？","てんさい",["てんさい","ビート","甜菜"],["てんさい","さとうきび","大豆","とうもろこし"],"冷涼な気候に適しており、十勝平野などで輪作に組み込まれています。"],
+  // --- p6: 電力・電力量・発熱量 ---
+  [171,"phys","p6","1秒あたりに消費される電気エネルギーの大きさを表す量を何というか？","電力",["でんりょく"],["電力","電力量","電圧","電流"],"電力(W) ＝ 電圧(V) × 電流(A) で求めます。"],
+  [172,"phys","p6","100Vの電源につないで5Aの電流が流れる電気ポットの電力は何Wか？","500W",["500","500W"],["500W","20W","105W","50W"],"電力 ＝ 100V × 5A ＝ 500Wです。"],
+  [173,"phys","p6","電熱線から発生する熱量（発熱量）や電力量を表す単位は？","J（ジュール）",["じゅーる","J"],["J（ジュール）","W（ワット）","Ω（オーム）","V（ボルト）"],"熱量(J) ＝ 電力(W) × 時間(秒) で求めます。"],
+  [174,"phys","p6","10Wの電熱線に2分間電流を流したとき、発生する熱量は何Jか？","1200J",["1200","1200J"],["1200J","20J","600J","120J"],"時間は必ず「秒」に直します。2分＝120秒なので、10W × 120秒 ＝ 1200Jです。"],
+  [175,"phys","p6","水1gの温度を1℃上げるのに必要な熱量はおよそ何Jか？","約4.2J",["4.2","4.2J"],["約4.2J","約1.0J","約10J","約100J"],"1cal ≒ 4.2J です。水100gの温度を1℃上げるには約420J必要です。"],
+  [176,"phys","p6","1kWh（キロワット時）は何Whか？","1000Wh",["1000","1000Wh"],["1000Wh","100Wh","3600Wh","60Wh"],"k（キロ）は1000倍。なお1Wh＝3600Jなので、1kWh＝3600000Jです。"],
+  [177,"phys","p6","100V-1000Wのドライヤーを100Vの電源で使うとき、流れる電流は何Aか？","10A",["10","10A"],["10A","0.1A","100A","1A"],"I ＝ P ÷ V ＝ 1000W ÷ 100V ＝ 10Aです。"],
+  [178,"phys","p6","同じ電圧をかけたとき、抵抗が2倍の電熱線から発生する熱量は元の何倍になるか？","2分の1倍",["2ぶんの1","0.5倍"],["2分の1倍","2倍","4倍","変わらない"],"電圧一定なら電流が1/2になるため、電力P＝VIも1/2になり発熱量も1/2になります。"],
+  [179,"phys","p6","同じ電流を流したとき、抵抗が2倍の電熱線から発生する熱量は元の何倍になるか？","2倍",["2","2ばい"],["2倍","2分の1倍","4倍","変わらない"],"直列つなぎなど電流一定なら電圧V＝RIが2倍になるため、電力P＝VIも2倍になります。"],
+  [180,"phys","p6","電気エネルギーが熱エネルギーに変わる性質を利用した家電はどれか？","トースター・ドライヤー",["とーすたー","どらいやー"],["トースター・ドライヤー","扇風機","LED電球","スピーカー"],"扇風機は運動エネルギー、LEDは光エネルギー、スピーカーは音エネルギーへの変換が主です。"],
 
-  // --- j11: 身近な地域の調査と地形図 ---
-  [181,"japan","j11","2万5000分の1の地形図で、地図上の4cmは実際の距離で何kmか？","1km",["1","1キロ","1000m"],["1km","2km","0.5km","4km"],"4cm × 25,000 ＝ 100,000cm ＝ 1,000m ＝ 1kmです。"],
-  [182,"japan","j11","5万分の1の地形図で、地図上の2cmは実際の距離で何kmか？","1km",["1","1キロ","1000m"],["1km","2km","5km","0.5km"],"2cm × 50,000 ＝ 100,000cm ＝ 1kmです。"],
-  [183,"japan","j11","地形図で、同じ標高の地点を結んだ線を何というか？","等高線",["とうこうせん"],["等高線","等圧線","等温線","経線"],"等高線の間隔がせまいほど傾斜が急、広いほどなだらかです。"],
-  [184,"japan","j11","2万5000分の1の地形図で、10mごとに引かれる細い等高線を何というか？","主曲線",["しゅきょくせん"],["主曲線","計曲線","補助曲線","基準線"],"50mごとに引かれる太い線は「計曲線」です。"],
-  [185,"japan","j11","5万分の1の地形図で、太い等高線（計曲線）は何mごとに引かれるか？","100m",["100","100メートル"],["100m","50m","20m","10m"],"主曲線は20mごと、計曲線はその5本分の100mごとです。"],
-  [186,"japan","j11","地形図の記号で、丸の中に点（◎）で表される施設は？","市役所",["しやくしょ"],["市役所","町村役場","警察署","郵便局"],"町村役場は「○」で表されます。"],
-  [187,"japan","j11","地形図の記号で、「〒」で表される施設は？","郵便局",["ゆうびんきょく"],["郵便局","病院","図書館","税務署"],"通信の「テ」に由来する日本の郵便マークです。"],
-  [188,"japan","j11","地形図の記号で、「文」を丸で囲んでいない記号が表す学校は？","小・中学校",["小中学校","しょうちゅうがっこう"],["小・中学校","高等学校","大学","専門学校"],"「文」を丸で囲んだ記号が高等学校です。"],
-  [189,"japan","j11","地形図の記号で、たて棒2本（||）で表される土地利用は？","田",["た","水田"],["田","畑","果樹園","茶畑"],"畑は「V」、果樹園は「りんご型」、茶畑は「∴」です。"],
-  [190,"japan","j11","実際に現地へ足を運んで観察・聞き取りを行う地理の調査方法を何というか？","野外調査",["やがいちょうさ","フィールドワーク"],["野外調査","文献調査","統計調査","アンケート調査"],"地形図や空中写真とあわせて地域の特徴や変化を捉えます。"],
+  // --- p7: 電流と磁界・電磁誘導 ---
+  [181,"phys","p7","磁力がはたらいている空間を何というか？","磁界",["じかい","磁場"],["磁界","電界","磁力線","電磁誘導"],"磁界の向きは、その点に置いた方位磁針のN極が指す向きと定義されます。"],
+  [182,"phys","p7","棒磁石のまわりで、磁力線はどの極から出てどの極に入るか？","N極から出てS極に入る",["NきょくからでてSきょくにはいる"],["N極から出てS極に入る","S極から出てN極に入る","中央から両端へ出る","極には入らない"],"磁力線が密なところほど磁界が強いことを表します。"],
+  [183,"phys","p7","まっすぐな導線に電流を流したとき、まわりにできる磁界の向きを調べる法則は？","右ねじの法則",["みぎねじのほうそく"],["右ねじの法則","オームの法則","フックの法則","レンツの法則"],"右ねじが進む向きを電流の向きとすると、ねじを回す向きが磁界の向きになります。"],
+  [184,"phys","p7","コイルに電流を流してつくる電磁石の磁界を強くする方法として誤っているものは？","コイルの巻き数を減らす",["まきすうをへらす"],["コイルの巻き数を減らす","電流を大きくする","コイルの巻き数を増やす","中に鉄しんを入れる"],"巻き数を増やし、電流を大きくし、鉄しんを入れると磁界が強くなります。"],
+  [185,"phys","p7","磁界の中で導線に電流を流すと導線が力を受ける。この原理を利用しているものは？","モーター（電動機）",["もーたー","電動機"],["モーター（電動機）","発電機","変圧器","電熱器"],"力の向きは電流の向きまたは磁界の向きを逆にすると逆向きになります。"],
+  [186,"phys","p7","コイルの中の磁界を変化させるとコイルに電流が流れる現象を何というか？","電磁誘導",["でんじゆうどう"],["電磁誘導","静電誘導","熱伝導","光電効果"],"このとき流れる電流を「誘導電流」といいます。発電機やIH調理器の原理です。"],
+  [187,"phys","p7","電磁誘導で、より大きな誘導電流を流す方法として正しいものは？","磁石を速く動かす・強い磁石を使う・巻き数を増やす",["じしゃくをはやくうごかす"],["磁石を速く動かす・強い磁石を使う・巻き数を増やす","磁石をコイルの中で止める","コイルの巻き数を減らす","弱い磁石をゆっくり動かす"],"磁界の変化が急激であるほど大きな誘導電流が流れます。"],
+  [188,"phys","p7","乾電池のように、向きと大きさが一定の電流を何というか？","直流",["ちょくりゅう"],["直流","交流","誘導電流","静電気"],"コンセントの電気のように向きと大きさが周期的に変わる電流は「交流」です。"],
+  [189,"phys","p7","日本の家庭用交流電源の周波数は、東日本と西日本でそれぞれ何Hzか？","東日本50Hz・西日本60Hz",["ひがしにほん50にしにほん60"],["東日本50Hz・西日本60Hz","東日本60Hz・西日本50Hz","全国一律50Hz","全国一律60Hz"],"静岡県の富士川と新潟県の糸魚川付近を境に周波数が分かれています。"],
+  [190,"phys","p7","電流の向きが1秒間に切り替わる回数を調べるのに、発光ダイオード（LED）が使える理由は？","決まった向きにしか電流を流さないから",["きまったむきにしかでんりゅうをながさないから"],["決まった向きにしか電流を流さないから","とても熱いから","抵抗が0だから","磁界をつくるから"],"交流をつないで振ると、LEDは点滅して見えます。"],
 
-  // --- h1: 古代の日本①（文明〜飛鳥） ---
-  [191,"hist","h1","ナイル川流域で栄え、ピラミッドや象形文字を残した古代文明は？","エジプト文明",["えじぷとぶんめい"],["エジプト文明","メソポタミア文明","インダス文明","中国文明"],"太陽暦も発達しました。"],
-  [192,"hist","h1","チグリス・ユーフラテス川流域で栄え、くさび形文字やハンムラビ法典を残した文明は？","メソポタミア文明",["めそぽたみあぶんめい"],["メソポタミア文明","エジプト文明","インダス文明","中国文明"],"太陰暦や60進法が生まれました。"],
-  [193,"hist","h1","中国の殷の時代に亀の甲や獣の骨に刻まれ、漢字のもとになった文字は？","甲骨文字",["こうこつもじ"],["甲骨文字","くさび形文字","象形文字","アルファベット"],"占いの結果を記録するために使われました。"],
-  [194,"hist","h1","打製石器を使い、ナウマンゾウなどを追って移動生活をしていた時代は？","旧石器時代",["きゅうせっきじだい"],["旧石器時代","縄文時代","弥生時代","古墳時代"],"群馬県の岩宿遺跡で相沢忠洋が打製石器を発見しました。"],
-  [195,"hist","h1","磨製石器・縄文土器を使い、竪穴住居に住んで狩猟採集をした時代は？","縄文時代",["じょうもんじだい"],["縄文時代","旧石器時代","弥生時代","古墳時代"],"青森県の三内丸山遺跡や貝塚、土偶が残っています。"],
-  [196,"hist","h1","大陸から稲作と金属器が伝わり、貧富の差やムラ同士の争いが生まれた時代は？","弥生時代",["やよいじだい"],["弥生時代","縄文時代","古墳時代","飛鳥時代"],"高床倉庫や環濠集落（吉野ヶ里遺跡）がつくられました。"],
-  [197,"hist","h1","3世紀ごろ『魏志倭人伝』に記された、中国の魏に使いを送った邪馬台国の女王は？","卑弥呼",["ひみこ"],["卑弥呼","推古天皇","持統天皇","額田王"],"「親魏倭王」の称号と金印・銅鏡を授かりました。"],
-  [198,"hist","h1","推古天皇の摂政となり、冠位十二階・十七条の憲法・遣隋使を行った人物は？","聖徳太子",["しょうとくたいし","厩戸王"],["聖徳太子","中大兄皇子","聖武天皇","藤原道長"],"法隆寺を建て、仏教を保護して飛鳥文化が栄えました。"],
-  [199,"hist","h1","645年、中大兄皇子と中臣鎌足が蘇我氏を倒して始めた政治改革は？","大化の改新",["たいかのかいしん"],["大化の改新","壬申の乱","承久の乱","建武の新政"],"公地公民制を打ち出し、天皇中心の国家づくりを進めました。"],
-  [200,"hist","h1","663年、百済復興を助けるため出兵した日本が唐・新羅連合軍に大敗した戦いは？","白村江の戦い",["はくすきのえのたたかい","はくそんこうのたたかい"],["白村江の戦い","壬申の乱","壇ノ浦の戦い","長篠の戦い"],"敗戦後、九州北部に水城や防人を置いて防衛を固めました。"],
+  // --- e1: 火山と火成岩・鉱物 ---
+  [191,"earth","e1","地下の岩石が高温でどろどろに溶けたものを何というか？","マグマ",["まぐま"],["マグマ","溶岩","火山灰","火砕流"],"地表に流れ出たものや冷え固まった岩石は「溶岩」といいます。"],
+  [192,"earth","e1","マグマのねばりけが強く、爆発的な噴火を起こしてできる火山の形は？","ドーム状（溶岩ドーム）",["どーむじょう","ようがんどーむ"],["ドーム状（溶岩ドーム）","傾斜がゆるやかな形","平らな台地","円すい形"],"雲仙普賢岳や昭和新山が代表例。ねばりけが弱いマウナロアなどは傾斜がゆるやかです。"],
+  [193,"earth","e1","マグマが冷え固まってできた岩石をまとめて何というか？","火成岩",["かせいがん"],["火成岩","堆積岩","変成岩","石灰岩"],"地表付近で急に冷えた「火山岩」と、地下深くでゆっくり冷えた「深成岩」に分かれます。"],
+  [194,"earth","e1","火山岩に見られる、大きな鉱物（斑晶）と細かい粒（石基）からなるつくりは？","斑状組織",["はんじょうそしき"],["斑状組織","等粒状組織","層状組織","結晶構造"],"地下で少し育った斑晶と、地表付近で急冷されてできた石基からなります。"],
+  [195,"earth","e1","深成岩に見られる、ほぼ同じ大きさの鉱物がすき間なく組み合わさったつくりは？","等粒状組織",["とうりゅうじょうそしき"],["等粒状組織","斑状組織","柱状節理","火山砕屑組織"],"地下深くで長い時間をかけてゆっくり冷え固まったため、結晶が大きく育ちます。"],
+  [196,"earth","e1","火山岩の3種類を白っぽい（ねばりけ強）順に並べたものは？","流紋岩・安山岩・玄武岩",["りゅうもんがんあんざんがんげんぶがん"],["流紋岩・安山岩・玄武岩","花こう岩・閃緑岩・はんれい岩","れき岩・砂岩・泥岩","石灰岩・チャート・凝灰岩"],"「り・あ・げ（流紋・安山・玄武）」で覚えられます。"],
+  [197,"earth","e1","深成岩の3種類を白っぽい順に並べたものは？","花こう岩・閃緑岩・はんれい岩",["かこうがんせんりょくがんはんれいがん"],["花こう岩・閃緑岩・はんれい岩","流紋岩・安山岩・玄武岩","安山岩・花こう岩・玄武岩","泥岩・砂岩・れき岩"],"「か・せ・は（花こう・閃緑・はんれい）」で覚えられます。"],
+  [198,"earth","e1","無色鉱物（白っぽい鉱物）の代表である2つは？","石英と長石",["せきえいとちょうせき"],["石英と長石","黒雲母と角閃石","輝石とかんらん石","方解石と黄鉄鉱"],"石英は無色透明で不規則に割れ、長石は白色〜うす桃色で決まった方向に割れます。"],
+  [199,"earth","e1","有色鉱物のうち、黒くうすくはがれる性質をもつ鉱物は？","黒雲母",["くろうんも"],["黒雲母","石英","長石","かんらん石"],"他に長い柱状の角閃石、短い柱状の輝石、黄緑色のかんらん石があります。"],
+  [200,"earth","e1","高温の火山ガスと火山灰・軽石などが一団となって山の斜面を高速で流れ下る現象は？","火砕流",["かさいりゅう"],["火砕流","土石流","溶岩流","地すべり"],"時速100km以上になることもあり、極めて危険な火山災害です。"],
 
-  // --- h2: 古代の日本②（奈良・平安） ---
-  [201,"hist","h2","701年に完成し、律令国家のしくみを整えた法律は？","大宝律令",["たいほうりつりょう"],["大宝律令","御成敗式目","武家諸法度","十七条の憲法"],"全国を国・郡・里に分け、班田収授法や租・庸・調の税制を定めました。"],
-  [202,"hist","h2","710年に唐の長安にならって造られた奈良時代の都は？","平城京",["へいじょうきょう"],["平城京","平安京","藤原京","長岡京"],"「なんと（710）立派な平城京」で覚えられます。"],
-  [203,"hist","h2","743年、新しく開墾した土地の永久私有を認め、荘園の始まりとなった法律は？","墾田永年私財法",["こんでんえいねんしざいほう"],["墾田永年私財法","班田収授法","三世一身の法","徳政令"],"公地公民の原則がくずれ、貴族や寺社が私有地（荘園）を広げました。"],
-  [204,"hist","h2","奈良時代に栄えた、唐やシルクロードの影響を受けた国際色豊かな仏教文化は？","天平文化",["てんぴょうぶんか"],["天平文化","飛鳥文化","国風文化","東山文化"],"東大寺の大仏、正倉院、唐招提寺（鑑真）、『万葉集』が代表作です。"],
-  [205,"hist","h2","794年に桓武天皇が都を移し、約400年続く平安時代が始まった都は？","平安京",["へいあんきょう"],["平安京","平城京","長岡京","福原京"],"「鳴くよ（794）うぐいす平安京」で覚えられます。"],
-  [206,"hist","h2","11世紀前半、娘を天皇のきさきにして摂政・関白を独占し、藤原氏の全盛期を築いた人物は？","藤原道長",["ふじわらのみちなが"],["藤原道長","藤原頼通","菅原道真","平清盛"],"子の頼通は宇治に平等院鳳凰堂を建てました。"],
-  [207,"hist","h2","894年に菅原道真の提案で停止された、唐への使節派遣は？","遣唐使",["けんとうし"],["遣唐使","遣隋使","勘合貿易","日宋貿易"],"唐の衰退により停止され、日本独自の文化が育つきっかけになりました。"],
-  [208,"hist","h2","平安時代中期にかな文字の発明とともに栄えた日本独自の貴族文化は？","国風文化",["こくふうぶんか"],["国風文化","天平文化","北山文化","元禄文化"],"『源氏物語』（紫式部）、『枕草子』（清少納言）、寝殿造、大和絵が代表作です。"],
-  [209,"hist","h2","1086年、白河上皇が天皇の位を譲ったあとも政治の実権を握ったしくみは？","院政",["いんせい"],["院政","摂関政治","執権政治","幕藩体制"],"藤原氏の勢力を抑えましたが、武士が朝廷の警備などで力を伸ばしました。"],
-  [210,"hist","h2","10世紀に東国で平将門が、西国で藤原純友が起こした武士の反乱をまとめて何というか？","承平・天慶の乱",["しょうへいてんぎょうのらん"],["承平・天慶の乱","保元の乱","平治の乱","応仁の乱"],"地方の治安悪化の中で、源氏や平氏などの武士団が成長しました。"],
+  // --- e2: 地震のしくみとプレート ---
+  [201,"earth","e2","地下で地震が発生した場所を震源といい、その真上の地表の地点を何というか？","震央",["しんおう"],["震央","震源","断層","プレート"],"震源からの距離が「震源距離」、震央からの距離が「震央距離」です。"],
+  [202,"earth","e2","地震のとき、最初に伝わる速い波（P波）によって起こる小さなゆれを何というか？","初期微動",["しょきびどう"],["初期微動","主要動","余震","表面波"],"遅れて伝わるS波によって起こる大きなゆれが「主要動」です。"],
+  [203,"earth","e2","P波が届いてからS波が届くまでの時間を何というか？","初期微動継続時間",["しょきびどうけいぞくじかん"],["初期微動継続時間","地震継続時間","到達時間","発生時刻"],"初期微動継続時間は、震源からの距離に比例して長くなります。"],
+  [204,"earth","e2","ある地点での地震のゆれの大きさを0〜7の10段階で表したものを何というか？","震度",["しんど"],["震度","マグニチュード","振幅","エネルギー"],"震度5と6にはそれぞれ弱・強があるため、0,1,2,3,4,5弱,5強,6弱,6強,7の10段階です。"],
+  [205,"earth","e2","地震そのものの規模（エネルギーの大きさ）を表す数値を何というか？","マグニチュード",["まぐにちゅーど","M"],["マグニチュード","震度","震源の深さ","加速度"],"マグニチュードが1増えるとエネルギーは約32倍、2増えると約1000倍になります。"],
+  [206,"earth","e2","地球の表面をおおう厚さ約100kmの巨大な岩盤を何というか？","プレート",["ぷれーと"],["プレート","マントル","地殻","断層"],"日本付近では太平洋プレートなど4つのプレートがぶつかり合っているため地震が多いです。"],
+  [207,"earth","e2","海のプレートが陸のプレートの下に沈み込む境界にできる、細長く非常に深い海の谷は？","海溝",["かいこう"],["海溝","海嶺","大陸棚","カルデラ"],"日本海溝や南海トラフなどで巨大な海溝型地震が発生します。"],
+  [208,"earth","e2","緊急地震速報は、どの2つの波の速さのちがいを利用しているか？","P波とS波",["PはとSは"],["P波とS波","光と音","音波と電波","縦波と津波"],"震源近くで速いP波を検知し、大きなゆれのS波が到達する前に警報を出します。"],
+  [209,"earth","e2","大地震のあと、地面が水を含んだ泥のようになって建物が傾いたり沈んだりする現象は？","液状化現象",["えきじょうかげんしょう","液状化"],["液状化現象","火砕流","地すべり","フェーン現象"],"埋立地や砂の多い地盤で発生しやすいです。"],
+  [210,"earth","e2","地震によって海底が大きく上下にずれたときに発生する巨大な波は？","津波",["つなみ"],["津波","高潮","うねり","潮汐"],"沖合ではジェット機並みの速さで進み、沿岸の浅い海にくると急激に高くなります。"],
 
-  // --- h3: 中世の日本（鎌倉・室町） ---
-  [211,"hist","h3","1167年に武士として初めて太政大臣となり、日宋貿易で栄えた人物は？","平清盛",["たいらのきよもり"],["平清盛","源頼朝","源義経","足利尊氏"],"大輪田泊（神戸港）を整備し、厳島神社を信仰しました。"],
-  [212,"hist","h3","1192年に征夷大将軍となり、鎌倉幕府を開いた人物は？","源頼朝",["みなもとのよりとも"],["源頼朝","源義経","北条時宗","足利尊氏"],"全国に守護・地頭を置き、御家人と「御恩と奉公」の封建制度を結びました。"],
-  [213,"hist","h3","1221年、後鳥羽上皇が幕府打倒を企てて敗れ、幕府が六波羅探題を置くきっかけとなった乱は？","承久の乱",["じょうきゅうのらん"],["承久の乱","保元の乱","応仁の乱","壬申の乱"],"この乱の勝利で幕府の支配は西国にも完全に及びました。"],
-  [214,"hist","h3","1232年に執権・北条泰時が定めた、武士のための最初の法律は？","御成敗式目",["ごせいばいしきもく","貞永式目"],["御成敗式目","大宝律令","武家諸法度","禁中並公家諸法度"],"51か条からなり、公平な裁判の基準となりました。"],
-  [215,"hist","h3","13世紀後半にフビライ・ハン率いる元が2度日本へ攻めてきた出来事は？","元寇",["げんこう","蒙古襲来"],["元寇","倭寇","承久の乱","応仁の乱"],"文永の役・弘安の役で撃退しましたが、恩賞不足で幕府が衰退しました。"],
-  [216,"hist","h3","鎌倉時代に栄え、運慶・快慶の金剛力士像や『平家物語』、新仏教が生まれた文化は？","鎌倉文化",["かまくらぶんか"],["鎌倉文化","国風文化","北山文化","東山文化"],"法然（浄土宗）、親鸞（浄土真宗）、日蓮（日蓮宗）、栄西・道元（禅宗）が広まりました。"],
-  [217,"hist","h3","1338年に征夷大将軍となり、京都に室町幕府を開いた人物は？","足利尊氏",["あしかがたかうじ"],["足利尊氏","足利義満","足利義政","後醍醐天皇"],"後醍醐天皇の建武の新政が武士の不満で失敗したあとに幕府を開きました。"],
-  [218,"hist","h3","3代将軍・足利義満が明と行った、倭寇と区別する証明書を使った貿易は？","勘合貿易",["かんごうぼうえき","日明貿易"],["勘合貿易","日宋貿易","南蛮貿易","朱印船貿易"],"義満は南北朝を統一し、金閣（北山文化）を建てました。"],
-  [219,"hist","h3","1467年に始まり京都が焼け野原になり、戦国時代へと突入するきっかけとなった大乱は？","応仁の乱",["おうにんのらん"],["応仁の乱","承久の乱","島原・天草一揆","大塩平八郎の乱"],"このあと下の者が上の者を倒す「下剋上」の風潮が広がりました。"],
-  [220,"hist","h3","室町時代に農民が自治組織「惣」を中心に団結し、借金帳消しを求めて起こした蜂起は？","土一揆",["つちいっき","徳政一揆"],["土一揆","一向一揆","百姓一揆","打ちこわし"],"1428年の正長の土一揆が最初で、8代義政のころには銀閣・書院造の東山文化が栄えました。"],
+  // --- e3: 地層と堆積岩・化石 ---
+  [211,"earth","e3","流水によって岩石が削られるはたらきを何というか？","侵食",["しんしょく"],["侵食","運搬","堆積","風化"],"風化（もろくなる）→侵食（削る）→運搬（運ぶ）→堆積（積もる）の順に進みます。"],
+  [212,"earth","e3","川から海へ運ばれた土砂が積もるとき、河口から沖へ向かって並ぶ粒の順番は？","れき → 砂 → 泥",["れきすなどろ"],["れき → 砂 → 泥","泥 → 砂 → れき","砂 → れき → 泥","すべて均一に混ざる"],"重くて大きい粒ほど河口近くに沈み、細かい泥ほど沖まで運ばれます。"],
+  [213,"earth","e3","火山灰などが積もってできた堆積岩で、遠く離れた地層の対比（かぎ層）に役立つ岩石は？","凝灰岩",["ぎょうかいがん"],["凝灰岩","石灰岩","チャート","れき岩"],"一度の噴火で広い範囲に同時に積もるため、地層の時代を合わせる目印になります。"],
+  [214,"earth","e3","生物の遺がい（サンゴや貝など）からでき、うすい塩酸をかけると二酸化炭素を発生して溶ける岩石は？","石灰岩",["せっかいがん"],["石灰岩","チャート","泥岩","安山岩"],"主成分は炭酸カルシウムです。一方、チャートは非常に硬く塩酸には溶けません。"],
+  [215,"earth","e3","放散虫などの死がいからでき、くぎでひっかいても傷がつかないほど非常に硬い堆積岩は？","チャート",["ちゃーと"],["チャート","石灰岩","凝灰岩","砂岩"],"主成分は二酸化ケイ素（ガラスと同じ成分）です。"],
+  [216,"earth","e3","地層が堆積した「当時の環境」を知る手がかりとなる化石を何というか？","示相化石",["しそうかせき"],["示相化石","示準化石","生痕化石","微化石"],"サンゴ（暖かく浅いきれいな海）、アサリ（浅い海・干潟）、ブナ（温帯の陸）などがあります。"],
+  [217,"earth","e3","地層が堆積した「時代（年代）」を知る手がかりとなる化石を何というか？","示準化石",["しじゅんかせき"],["示準化石","示相化石","生痕化石","標準化石"],"限られた時代に広い範囲で栄えた生物（三葉虫・アンモナイト・ビカリアなど）が適しています。"],
+  [218,"earth","e3","古生代・中生代・新生代の示準化石の正しい組み合わせは？","古生代：三葉虫、中生代：アンモナイト、新生代：ナウマンゾウ",["さんようちゅうあんもないとなうまんぞう"],["古生代：三葉虫、中生代：アンモナイト、新生代：ナウマンゾウ","古生代：アンモナイト、中生代：恐竜、新生代：三葉虫","古生代：ビカリア、中生代：フズリナ、新生代：恐竜","古生代：恐竜、中生代：ナウマンゾウ、新生代：アンモナイト"],"フズリナも古生代、恐竜は中生代、ビカリア・マンモスは新生代です。"],
+  [219,"earth","e3","地層に大きな力が加わって波のように曲がったつくりを何というか？","しゅう曲",["しゅうきょく","褶曲"],["しゅう曲","断層","不整合","柱状図"],"地層がずれて食い違ったつくりは「断層」といいます。"],
+  [220,"earth","e3","地層が海底で積もったあと、隆起して陸上で侵食され、再び沈降して上に新しい地層が重なった境目を何というか？","不整合",["ふせいごう"],["不整合","整合","断層","しゅう曲"],"不整合面は長い時間の隔たりがあったことを示しています。"],
 
-  // --- h4: 近世の日本①（大航海〜桃山） ---
-  [221,"hist","h4","14〜16世紀にイタリアで始まり、人間らしさや古代ギリシャ・ローマ文化を復興しようとした動きは？","ルネサンス",["るねさんす","文芸復興"],["ルネサンス","宗教改革","産業革命","市民革命"],"レオナルド・ダ・ヴィンチやミケランジェロらが活躍しました。"],
-  [222,"hist","h4","16世紀初め、ドイツで免罪符の販売を批判して宗教改革を始めた人物は？","ルター",["るたー"],["ルター","カルバン","コロンブス","ザビエル"],"プロテスタントが生まれ、カトリック側は海外布教のためイエズス会をつくりました。"],
-  [223,"hist","h4","1492年に大西洋を横断し、アメリカ大陸（西インド諸島）に到達した人物は？","コロンブス",["ころんぶす"],["コロンブス","バスコ・ダ・ガマ","マゼラン","ペリー"],"バスコ・ダ・ガマはインド航路を発見、マゼラン一行は世界周航を達成しました。"],
-  [224,"hist","h4","1543年、ポルトガル人によって鹿児島県の種子島に伝えられた武器は？","鉄砲",["てっぽう"],["鉄砲","大砲","火薬","羅針盤"],"堺や国友で大量生産され、戦国時代の戦術を大きく変えました。"],
-  [225,"hist","h4","1549年に鹿児島へ来日し、日本にキリスト教を伝えたイエズス会の宣教師は？","フランシスコ・ザビエル",["ざびえる","ふらんしすこざびえる"],["フランシスコ・ザビエル","ルイス・フロイス","ハリス","ペリー"],"その後ポルトガル・スペインとの南蛮貿易が盛んになりました。"],
-  [226,"hist","h4","織田信長が城下町の商業を活発にするため、市場の税を免除し座の特権を廃止した政策は？","楽市・楽座",["らくいちらくざ","楽市楽座"],["楽市・楽座","太閤検地","刀狩","株仲間"],"長篠の戦いで鉄砲を活用して武田軍を破りましたが、1582年本能寺の変で倒れました。"],
-  [227,"hist","h4","豊臣秀吉が全国の田畑の面積や収穫量（石高）を統一基準で測量した政策は？","太閤検地",["たいこうけんち"],["太閤検地","刀狩","楽市・楽座","地租改正"],"全国の土地と農民を把握し、年貢の基準を統一しました。"],
-  [228,"hist","h4","豊臣秀吉が農民から武器を取り上げ、武士と農民の身分を分けた政策は？","刀狩",["かたながり"],["刀狩","太閤検地","人掃令","バテレン追放令"],"太閤検地と刀狩により「兵農分離」が進みました。"],
-  [229,"hist","h4","全国統一を果たした豊臣秀吉が明の征服を目指して2度行った海外出兵は？","朝鮮出兵",["ちょうせんしゅっぺい","文禄・慶長の役"],["朝鮮出兵","元寇","アヘン戦争","日清戦争"],"朝鮮の激しい抵抗と秀吉の死により撤退し、豊臣氏の力が衰えました。"],
-  [230,"hist","h4","織田信長・豊臣秀吉の時代に栄えた、姫路城や狩野永徳の障壁画など豪華な文化は？","桃山文化",["ももやまぶんか"],["桃山文化","東山文化","元禄文化","化政文化"],"千利休のわび茶や出雲の阿国のかぶき踊りも生まれました。"],
+  // --- e4: 気象観測と気圧・風 ---
+  [221,"earth","e4","気温を正しく測るため、温度計を設置する条件として正しいものは？","風通しがよく直射日光の当たらない地上約1.5m",["ちじょう1.5m"],["風通しがよく直射日光の当たらない地上約1.5m","日当たりのよいアスファルトの地上10cm","風のない室内の地上2m","日なたの芝生の上"],"百葉箱が白く塗られ、よろい戸になっているのも日光を防ぎ風を通すためです。"],
+  [222,"earth","e4","天気記号で、全天の雲量が「2〜8」のときの天気は？","晴れ",["はれ"],["晴れ","快晴","くもり","雨"],"雲量0〜1が「快晴」、2〜8が「晴れ」、9〜10が「くもり」です。"],
+  [223,"earth","e4","風向が「北西の風」というとき、風はどちらからどちらへ吹いているか？","北西から南東へ",["ほくせいからなんとうへ"],["北西から南東へ","南東から北西へ","北から西へ","南西から北東へ"],"風向は「風が吹いてくる方角」を16方位で表します。"],
+  [224,"earth","e4","天気図で、気圧の等しい地点をなめらかな曲線で結んだ線を何というか？","等圧線",["とうあつせん"],["等圧線","等高線","等温線","前線"],"4hPaごとに細い線、20hPaごとに太い線が引かれます。"],
+  [225,"earth","e4","等圧線の間隔がせまい場所ほど、風はどうなるか？","風が強い",["かぜがつよい"],["風が強い","風が弱い","風が止む","気温が高くなる"],"気圧の傾きが急なため、高気圧から低気圧へ勢いよく空気が流れ込みます。"],
+  [226,"earth","e4","北半球の「高気圧」の中心付近の気流と風の吹き出し方は？","下降気流・時計回りに吹き出す",["かこうきりゅうとけいまわり"],["下降気流・時計回りに吹き出す","上昇気流・反時計回りに吹き込む","下降気流・反時計回りに吹き出す","上昇気流・時計回りに吹き込む"],"下降気流があるため雲ができにくく、高気圧付近は天気がよくなります。"],
+  [227,"earth","e4","北半球の「低気圧」の中心付近の気流と風の吹き込み方は？","上昇気流・反時計回りに吹き込む",["じょうしょうきりゅうはんとけいまわり"],["上昇気流・反時計回りに吹き込む","下降気流・時計回りに吹き出す","上昇気流・時計回りに吹き込む","下降気流・反時計回りに吹き出す"],"上昇気流で空気が冷やされ雲ができやすいため、天気は悪くなります。"],
+  [228,"earth","e4","海岸付近で、昼間に海から陸に向かって吹く風を何というか？","海風",["うみかぜ"],["海風","陸風","季節風","偏西風"],"昼は陸の方が海より温まりやすく上昇気流ができるため、海から陸へ風が吹きます。夜は逆の陸風です。"],
+  [229,"earth","e4","乾湿計で、乾球と湿球の示度の差が小さいほど湿度はどうなるか？","湿度は高い",["しつどはたかい"],["湿度は高い","湿度は低い","湿度は0%","気温が低い"],"湿度が高いと湿球から水が蒸発しにくくなり、気化熱が奪われないため温度差が小さくなります。"],
+  [230,"earth","e4","晴れた日の気温と湿度の1日の変化で、気温が最も高いとき湿度はどうなるか？","最も低くなる",["もっともひくくなる"],["最も低くなる","最も高くなる","変わらない","気温と同じに変化する"],"気温が上がると飽和水蒸気量が大きくなるため、水蒸気量が同じなら湿度は下がります。"],
 
-  // --- h5: 近世の日本②（江戸幕府・改革） ---
-  [231,"hist","h5","1600年に徳川家康が石田三成らを破り、江戸幕府樹立（1603年）を決定づけた戦いは？","関ヶ原の戦い",["せきがはらのたたかい"],["関ヶ原の戦い","大坂の陣","長篠の戦い","姉川の戦い"],"幕府と藩が全国を支配する「幕藩体制」が確立しました。"],
-  [232,"hist","h5","江戸幕府が大名を統制するために定めた法律は？","武家諸法度",["ぶけしょはっと"],["武家諸法度","禁中並公家諸法度","御成敗式目","大宝律令"],"3代家光は1年おきに江戸と領地を往復させる「参勤交代」を制度化しました。"],
-  [233,"hist","h5","1637年の島原・天草一揆ののち、1639年にポルトガル船の来航を禁じて完成した政策は？","鎖国",["さこく"],["鎖国","開国","白豪主義","兵農分離"],"長崎（出島）・対馬藩・薩摩藩・松前藩の「四つの口」で外交・貿易を行いました。"],
-  [234,"hist","h5","江戸時代に農村で年貢納入や犯罪防止を連帯責任で行わせた組織は？","五人組",["ごにんぐみ"],["五人組","惣村","株仲間","座"],"絵踏や寺請制度とともに幕府の民衆支配を支えました。"],
-  [235,"hist","h5","5代綱吉のころ上方（京都・大坂）中心に栄え、井原西鶴・近松門左衛門・松尾芭蕉が活躍した文化は？","元禄文化",["げんろくぶんか"],["元禄文化","化政文化","桃山文化","国風文化"],"町人の経済力向上を背景に、現実的で活気ある文化が花開きました。"],
-  [236,"hist","h5","8代将軍・徳川吉宗が行った、倹約令・新田開発・目安箱の設置・公事方御定書などの改革は？","享保の改革",["きょうほうのかいかく"],["享保の改革","寛政の改革","天保の改革","大化の改新"],"江戸の三大改革の最初で、幕府財政の再建を目指しました。"],
-  [237,"hist","h5","18世紀後半、商人の株仲間を奨励して営業税を集め、商業を重視した老中は？","田沼意次",["たぬまおきつぐ"],["田沼意次","松平定信","水野忠邦","井伊直弼"],"わいろ政治への批判や天明の飢饉により失脚しました。"],
-  [238,"hist","h5","1787年から松平定信が行った、棄捐令や寛政異学の禁、囲い米などの改革は？","寛政の改革",["かんせいのかいかく"],["寛政の改革","享保の改革","天保の改革","安政の改革"],"厳格な倹約令で庶民の不満を招きました。"],
-  [239,"hist","h5","1841年から水野忠邦が行った、株仲間の解散や人返しの法などの改革は？","天保の改革",["てんぽうのかいかく"],["天保の改革","寛政の改革","享保の改革","大化の改新"],"1837年の大塩平八郎の乱の直後に行われましたが、約2年で失敗しました。"],
-  [240,"hist","h5","19世紀前半に江戸中心に栄え、葛飾北斎・歌川広重・十返舎一九らが活躍した文化は？","化政文化",["かせいぶんか"],["化政文化","元禄文化","桃山文化","東山文化"],"本居宣長の国学、杉田玄白らの蘭学（『解体新書』）、伊能忠敬の測量も進みました。"],
+  // --- e5: 湿度・露点と雲のでき方 ---
+  [231,"earth","e5","空気1m³中に含むことができる水蒸気の最大量を何というか？","飽和水蒸気量",["ほうわすいじょうきりょう"],["飽和水蒸気量","露点","湿度","凝結量"],"気温が高いほど飽和水蒸気量は大きくなります。"],
+  [232,"earth","e5","空気を冷やしていったとき、水蒸気が水滴になり始める温度を何というか？","露点",["ろてん"],["露点","融点","沸点","氷点"],"露点に達すると湿度100%となり、さらに冷やすと余分な水蒸気が水滴として出てきます。"],
+  [233,"earth","e5","気温20℃（飽和水蒸気量17.3g/m³）の空気1m³に水蒸気が10.4g含まれている。湿度を求めよ（小数第1位四捨五入）。","60%",["60","60%"],["60%","50%","70%","40%"],"湿度(%)＝(実際の水蒸気量 ÷ その気温の飽和水蒸気量) × 100 ＝ (10.4 ÷ 17.3) × 100 ≒ 60.1% → 60%。"],
+  [234,"earth","e5","空気が上昇すると、まわりの気圧が下がるため空気はどうなり、温度はどう変化するか？","膨張して温度が下がる",["ぼうちょうしておんどがさがる"],["膨張して温度が下がる","圧縮されて温度が上がる","膨張して温度が上がる","体積も温度も変わらない"],"温度が露点以下になると水蒸気が凝結して小さな水滴や氷の粒（雲）ができます。"],
+  [235,"earth","e5","フラスコに少量の水と線香のけむりを入れ、ピストンを引いて中を白くくもらせる実験で、線香のけむりを入れる理由は？","水蒸気が水滴になるときの核にするため",["すいてきになるかくにするため"],["水蒸気が水滴になるときの核にするため","中を温めるため","気圧を上げるため","二酸化炭素を増やすため"],"空気中のちりや煙の粒が核となることで、水滴（雲）ができやすくなります。"],
+  [236,"earth","e5","冷たい飲み物を入れたコップの表面に水滴がつくのは、コップのまわりの空気が何以下になったからか？","露点",["ろてん"],["露点","0℃","沸点","気温"],"まわりの空気が冷やされて露点以下になり、含みきれなくなった水蒸気が凝結します。"],
+  [237,"earth","e5","飽和水蒸気量20g/m³の空気の湿度が50%のとき、1m³中に含まれる水蒸気量は何gか？","10g",["10","10g"],["10g","20g","5g","40g"],"20g/m³ × 0.50 ＝ 10g/m³です。"],
+  [238,"earth","e5","空気中の水蒸気量が変化しないまま気温だけが下がると、露点はどうなるか？","変わらない",["かわらない"],["変わらない","下がる","上がる","0℃になる"],"露点は空気中に含まれる水蒸気量だけで決まるため、水蒸気量が変わらなければ一定です。"],
+  [239,"earth","e5","雲を構成しているものの正体は何か？","非常に小さな水滴や氷の粒",["すいてきやこおりのつぶ"],["非常に小さな水滴や氷の粒","目に見えない水蒸気","白い煙","酸素の泡"],"水蒸気は目に見えない気体です。目に見える雲や湯気は液体の水滴（または氷の粒）です。"],
+  [240,"earth","e5","地球上で水が海→雲→雨→川→海とめぐる現象を何というか？","水の循環",["みずのじゅんかん"],["水の循環","大気の循環","海流","蒸散"],"太陽のエネルギーと重力によって地球全体の水が循環しています。"],
 
-  // --- h6: 欧米の近代化と開国・幕末 ---
-  [241,"hist","h6","17世紀イギリスで議会が王権を制限し、権利の章典を認めさせた無血の革命は？","名誉革命",["めいよかくめい"],["名誉革命","清教徒革命","フランス革命","産業革命"],"1642年のピューリタン（清教徒）革命とともに議会政治の基礎を築きました。"],
-  [242,"hist","h6","1776年に独立宣言を発表し、イギリスから独立した国は？","アメリカ合衆国",["あめりか","あめりかがっしゅうこく"],["アメリカ合衆国","フランス","ドイツ","ブラジル"],"初代大統領はワシントンです。"],
-  [243,"hist","h6","1789年のフランス革命で発表され、自由・平等・国民主権をうたった宣言は？","人権宣言",["じんけんせんげん"],["人権宣言","独立宣言","権利の章典","五箇条の御誓文"],"その後ナポレオンがヨーロッパに革命の理念を広げました。"],
-  [244,"hist","h6","18世紀後半にイギリスで蒸気機関の改良などから始まり、工場制機械工業へ変化した出来事は？","産業革命",["さんぎょうかくめい"],["産業革命","市民革命","宗教改革","ルネサンス"],"綿織物工業から始まり、イギリスは「世界の工場」となりました。"],
-  [245,"hist","h6","1840年、イギリスが清との貿易赤字解消のため起こし、南京条約で香港を得た戦争は？","アヘン戦争",["あへんせんそう"],["アヘン戦争","日清戦争","南北戦争","クリミア戦争"],"東アジアへの欧米列強の進出が本格化しました。"],
-  [246,"hist","h6","1853年に黒船4隻を率いて浦賀に来航し、日本に開国を求めたアメリカの使節は？","ペリー",["ぺりー"],["ペリー","ハリス","ザビエル","マッカーサー"],"翌1854年に下田・箱館の2港を開く「日米和親条約」を結び鎖国が終わりました。"],
-  [247,"hist","h6","1858年に大老・井伊直弼が調印した、領事裁判権の承認と関税自主権の欠如を含む不平等条約は？","日米修好通商条約",["にちべいしゅうこうつうしょうじょうやく"],["日米修好通商条約","日米和親条約","南京条約","日露和親条約"],"アメリカ総領事ハリスと結び、5港での貿易が始まりました。"],
-  [248,"hist","h6","井伊直弼が条約反対派の吉田松陰らを弾圧した事件を何というか？","安政の大獄",["あんせいのたいごく"],["安政の大獄","桜田門外の変","生麦事件","禁門の変"],"反発した水戸藩士らにより1860年「桜田門外の変」で井伊直弼は暗殺されました。"],
-  [249,"hist","h6","1866年、坂本龍馬らの仲介で薩摩藩（西郷隆盛ら）と長州藩（木戸孝允ら）が結んだ同盟は？","薩長同盟",["さっちょうどうめい"],["薩長同盟","日英同盟","公武合体","三国同盟"],"対立していた両藩が手を組み、倒幕運動が一気に加速しました。"],
-  [250,"hist","h6","1867年、15代将軍・徳川慶喜が政権を朝廷に返上した出来事は？","大政奉還",["たいせいほうかん"],["大政奉還","王政復古の大号令","版籍奉還","廃藩置県"],"同年12月の「王政復古の大号令」で新政府が樹立され、260年以上続いた江戸幕府が滅亡しました。"]
+  // --- e6: 前線・低気圧と日本の天気 ---
+  [241,"earth","e6","暖気団と寒気団が接する境界面を前線面といい、前線面と地表が交わる線を何というか？","前線",["ぜんせん"],["前線","等圧線","気団","高気圧"],"性質の異なる大きな空気のかたまりを「気団」といいます。"],
+  [242,"earth","e6","寒気が暖気の下にもぐり込み、暖気を激しく押し上げて進む前線は？","寒冷前線",["かんれいぜんせん"],["寒冷前線","温暖前線","停滞前線","閉そく前線"],"積乱雲が発達し、せまい範囲に短時間の強い雨を降らせます。通過後は気温が急降下し北よりの風に変わります。"],
+  [243,"earth","e6","暖気が寒気の上をゆるやかにはい上がって進む前線は？","温暖前線",["おんだんぜんせん"],["温暖前線","寒冷前線","停滞前線","閉そく前線"],"乱層雲などが広がり、広い範囲に長時間おだやかな雨を降らせます。通過後は気温が上がり南よりの風に変わります。"],
+  [244,"earth","e6","温帯低気圧で、進む速さが速い寒冷前線が温暖前線に追いついてできる前線は？","閉そく前線",["へいそくぜんせん"],["閉そく前線","停滞前線","梅雨前線","秋雨前線"],"閉そく前線ができると温帯低気圧はしだいに衰えて消滅します。"],
+  [245,"earth","e6","梅雨や秋雨の時期に見られる、暖気と寒気の勢力が同じくらいでほとんど動かない前線は？","停滞前線",["ていたいぜんせん"],["停滞前線","寒冷前線","温暖前線","閉そく前線"],"オホーツク海気団と小笠原気団がぶつかって梅雨前線をつくります。"],
+  [246,"earth","e6","日本付近の天気がおおむね「西から東へ」変わっていく主な原因となっている上空の風は？","偏西風",["へんせいふう"],["偏西風","季節風","貿易風","海陸風"],"中緯度の上空を一年中西から東へ吹いています。"],
+  [247,"earth","e6","日本の冬に典型的な気圧配置で、西にシベリア高気圧、東に低気圧が並ぶ形を何というか？","西高東低",["せいこうとうてい"],["西高東低","南高北低","北高南低","東高西低"],"北西の季節風が吹き、日本海側は大雪、太平洋側は乾燥した晴天になります。"],
+  [248,"earth","e6","日本の夏に発達し、高温多湿な空気をもたらして蒸し暑い晴れをもたらす気団は？","小笠原気団",["おがさわらきだん"],["小笠原気団","シベリア気団","オホーツク海気団","揚子江気団"],"夏は南高北低の気圧配置となり、南東の季節風が吹きます。"],
+  [249,"earth","e6","春や秋に日本付近を移動性高気圧と温帯低気圧が交互に通過するため、天気はどう変化しやすいか？","数日周期で晴れと雨がくり返される",["すうじつしゅうきでかわる"],["数日周期で晴れと雨がくり返される","毎日ずっと大雪が降る","1か月間ずっと晴天が続く","毎日台風が上陸する"],"春・秋は揚子江気団からちぎれた移動性高気圧が偏西風にのって東へ進みます。"],
+  [250,"earth","e6","熱帯の海上で発生し、最大風速が約17.2m/s以上に発達した熱帯低気圧で前線をともなわないものは？","台風",["たいふう"],["台風","温帯低気圧","竜巻","移動性高気圧"],"中心には雲のない「台風の目」があり、海からの水蒸気をエネルギー源として発達します。"]
 ];
 
 const QUESTIONS = RAW_Q.map(r => ({
@@ -1101,110 +1122,135 @@ const QUESTIONS = RAW_Q.map(r => ({
 }));
 
 // =========================================================
-// 3. 特設トレーニング用データ（47都道府県・22地図記号・年表・時差都市）
+// 3. 特設トレーニング用データ
 // =========================================================
-const PREFS = [
-  ["北海道","札幌市","北海道・東北","面積日本一、酪農・大規模畑作"],["青森県","青森市","北海道・東北","りんご生産量日本一、ねぶた祭"],
-  ["岩手県","盛岡市","北海道・東北","本州最大の面積、南部鉄器"],["宮城県","仙台市","北海道・東北","東北最大の都市、七夕まつり"],
-  ["秋田県","秋田市","北海道・東北","あきたこまち、大潟村、竿燈まつり"],["山形県","山形市","北海道・東北","さくらんぼ生産量日本一、蔵王"],
-  ["福島県","福島市","北海道・東北","猪苗代湖、もも栽培が盛ん"],["茨城県","水戸市","関東","筑波研究学園都市、霞ヶ浦"],
-  ["栃木県","宇都宮市","関東","いちご生産量日本一、日光東照宮"],["群馬県","前橋市","関東","嬬恋村のキャベツ、富岡製糸場"],
-  ["埼玉県","さいたま市","関東","東京のベッドタウン、秩父山地"],["千葉県","千葉市","関東","成田国際空港、京葉工業地域"],
-  ["東京都","新宿区","関東","日本の首都、東京一極集中"],["神奈川県","横浜市","関東","京浜工業地帯、横浜港"],
-  ["新潟県","新潟市","中部","越後平野の米作り、佐渡島"],["富山県","富山市","中部","黒部ダム、チューリップ・ほたるいか"],
-  ["石川県","金沢市","中部","兼六園、輪島塗・九谷焼"],["福井県","福井市","中部","恐竜博物館、メガネフレーム日本一"],
-  ["山梨県","甲府市","中部","甲府盆地のぶどう・もも、富士山"],["長野県","長野市","中部","日本アルプス、野辺山原の抑制栽培"],
-  ["岐阜県","岐阜市","中部","白川郷の合掌造り、輪中"],["静岡県","静岡市","中部","茶・みかん、富士山、浜松の工業"],
-  ["愛知県","名古屋市","中部","中京工業地帯、自動車出荷額日本一"],["三重県","津市","近畿","伊勢神宮、志摩半島の真珠養殖"],
-  ["滋賀県","大津市","近畿","日本最大の湖・琵琶湖、彦根城"],["京都府","京都市","近畿","千年以上の古都、西陣織・清水寺"],
-  ["大阪府","大阪市","近畿","西日本最大の商業都市、阪神工業地帯"],["兵庫県","神戸市","近畿","明石市（東経135度）、姫路城・神戸港"],
-  ["奈良県","奈良市","近畿","平城京、東大寺の大仏、吉野の林業"],["和歌山県","和歌山市","近畿","みかん・梅の生産量日本一、紀伊山地"],
-  ["鳥取県","鳥取市","中国・四国","鳥取砂丘、二十世紀梨・らっきょう"],["島根県","松江市","中国・四国","出雲大社、石見銀山、宍道湖"],
-  ["岡山県","岡山市","中国・四国","水島の石油化学コンビナート、瀬戸大橋"],["広島県","広島市","中国・四国","かきの養殖日本一、厳島神社・原爆ドーム"],
-  ["山口県","山口市","中国・四国","秋吉台のカルスト台地、関門海峡"],["徳島県","徳島市","中国・四国","阿波おどり、鳴門のうず潮"],
-  ["香川県","高松市","中国・四国","面積最小の県、讃岐うどん、瀬戸大橋"],["愛媛県","松山市","中国・四国","みかんの段々畑、道後温泉、今治タオル"],
-  ["高知県","高知市","中国・四国","高知平野の促成栽培、四万十川"],["福岡県","福岡市","九州・沖縄","九州最大の都市、北九州工業地帯"],
-  ["佐賀県","佐賀市","九州・沖縄","吉野ヶ里遺跡、有田焼・伊万里焼"],["長崎県","長崎市","九州・沖縄","出島、リアス海岸、造船業"],
-  ["熊本県","熊本市","九州・沖縄","阿蘇山のカルデラ、熊本城、すいか"],["大分県","大分市","九州・沖縄","別府・湯布院の温泉、地熱発電"],
-  ["宮崎県","宮崎市","九州・沖縄","宮崎平野の促成栽培、マンゴー・畜産"],["鹿児島県","鹿児島市","九州・沖縄","シラス台地、桜島、種子島"],
-  ["沖縄県","那覇市","九州・沖縄","さとうきび、サンゴ礁、与那国島"]
+
+// 3-1. 化学式・元素記号・化学反応式（全46種）
+const CHEM_ITEMS = [
+  // 元素記号 (14)
+  { cat:"elem", name:"水素（元素）", formula:"H", hint:"最も軽い元素" },
+  { cat:"elem", name:"炭素（元素）", formula:"C", hint:"有機物に含まれる元素" },
+  { cat:"elem", name:"窒素（元素）", formula:"N", hint:"空気の約78%を占める元素" },
+  { cat:"elem", name:"酸素（元素）", formula:"O", hint:"燃焼や呼吸に必要な元素" },
+  { cat:"elem", name:"ナトリウム（元素）", formula:"Na", hint:"食塩などに含まれる金属元素" },
+  { cat:"elem", name:"マグネシウム（元素）", formula:"Mg", hint:"激しく光を出して燃える金属元素" },
+  { cat:"elem", name:"アルミニウム（元素）", formula:"Al", hint:"1円玉の材料の金属元素" },
+  { cat:"elem", name:"硫黄（元素）", formula:"S", hint:"黄色い非金属元素" },
+  { cat:"elem", name:"塩素（元素）", formula:"Cl", hint:"黄緑色の気体をつくる元素" },
+  { cat:"elem", name:"カルシウム（元素）", formula:"Ca", hint:"石灰石や骨に含まれる元素" },
+  { cat:"elem", name:"鉄（元素）", formula:"Fe", hint:"磁石につく代表的な金属元素" },
+  { cat:"elem", name:"銅（元素）", formula:"Cu", hint:"赤褐色の金属元素（10円玉）" },
+  { cat:"elem", name:"銀（元素）", formula:"Ag", hint:"電気を最もよく通す白い金属元素" },
+  { cat:"elem", name:"亜鉛（元素）", formula:"Zn", hint:"塩酸と反応して水素を出す金属元素" },
+  // 化学式 (20)
+  { cat:"form", name:"水素（気体・分子）", formula:"H₂", hint:"水素原子2個が結びついた分子" },
+  { cat:"form", name:"酸素（気体・分子）", formula:"O₂", hint:"酸素原子2個が結びついた分子" },
+  { cat:"form", name:"窒素（気体・分子）", formula:"N₂", hint:"窒素原子2個が結びついた分子" },
+  { cat:"form", name:"塩素（気体・分子）", formula:"Cl₂", hint:"塩素原子2個が結びついた分子" },
+  { cat:"form", name:"水", formula:"H₂O", hint:"水素2個と酸素1個" },
+  { cat:"form", name:"二酸化炭素", formula:"CO₂", hint:"炭素1個と酸素2個" },
+  { cat:"form", name:"アンモニア", formula:"NH₃", hint:"窒素1個と水素3個" },
+  { cat:"form", name:"塩化水素（塩酸の溶質）", formula:"HCl", hint:"水素1個と塩素1個" },
+  { cat:"form", name:"硫化水素", formula:"H₂S", hint:"腐卵臭の気体" },
+  { cat:"form", name:"塩化ナトリウム（食塩）", formula:"NaCl", hint:"ナトリウムと塩素の化合物" },
+  { cat:"form", name:"酸化銅", formula:"CuO", hint:"銅が酸化してできる黒い物質" },
+  { cat:"form", name:"酸化マグネシウム", formula:"MgO", hint:"マグネシウムが燃えてできる白い物質" },
+  { cat:"form", name:"酸化銀", formula:"Ag₂O", hint:"加熱すると銀と酸素に分解する黒い物質" },
+  { cat:"form", name:"硫化鉄", formula:"FeS", hint:"鉄と硫黄の化合でできる黒い物質" },
+  { cat:"form", name:"硫化銅", formula:"CuS", hint:"銅と硫黄の化合でできる物質" },
+  { cat:"form", name:"水酸化ナトリウム", formula:"NaOH", hint:"強いアルカリ性を示す物質" },
+  { cat:"form", name:"炭酸水素ナトリウム", formula:"NaHCO₃", hint:"ベーキングパウダーの主成分（重曹）" },
+  { cat:"form", name:"炭酸ナトリウム", formula:"Na₂CO₃", hint:"炭酸水素ナトリウムの熱分解で残る固体" },
+  { cat:"form", name:"炭酸カルシウム", formula:"CaCO₃", hint:"石灰石や貝がらの主成分" },
+  { cat:"form", name:"過酸化水素", formula:"H₂O₂", hint:"二酸化マンガンを加えると酸素を発生" },
+  // 化学反応式 (12)
+  { cat:"react", name:"水の電気分解", formula:"2H₂O → 2H₂ + O₂", hint:"水素と酸素が2:1で発生" },
+  { cat:"react", name:"酸化銀の熱分解", formula:"2Ag₂O → 4Ag + O₂", hint:"黒い酸化銀から白い銀と酸素" },
+  { cat:"react", name:"炭酸水素ナトリウムの熱分解", formula:"2NaHCO₃ → Na₂CO₃ + H₂O + CO₂", hint:"3種類の物質に分解" },
+  { cat:"react", name:"水素の燃焼（水の生成）", formula:"2H₂ + O₂ → 2H₂O", hint:"ポンと燃えて水ができる" },
+  { cat:"react", name:"炭素の完全燃焼", formula:"C + O₂ → CO₂", hint:"炭素と酸素が化合" },
+  { cat:"react", name:"銅の酸化", formula:"2Cu + O₂ → 2CuO", hint:"銅：酸素＝4：1" },
+  { cat:"react", name:"マグネシウムの酸化（燃焼）", formula:"2Mg + O₂ → 2MgO", hint:"マグネシウム：酸素＝3：2" },
+  { cat:"react", name:"鉄と硫黄の化合", formula:"Fe + S → FeS", hint:"加熱すると反応が自力で進む" },
+  { cat:"react", name:"銅と硫黄の化合", formula:"Cu + S → CuS", hint:"銅と硫黄が結びつく" },
+  { cat:"react", name:"酸化銅の炭素による還元", formula:"2CuO + C → 2Cu + CO₂", hint:"酸化銅が銅に還元、炭素がCO₂に酸化" },
+  { cat:"react", name:"酸化銅の水素による還元", formula:"CuO + H₂ → Cu + H₂O", hint:"酸化銅が銅に還元、水素が水に酸化" },
+  { cat:"react", name:"過酸化水素の分解（酸素発生）", formula:"2H₂O₂ → 2H₂O + O₂", hint:"二酸化マンガンが触媒" }
 ];
 
-const MAP_SYMBOLS = [
-  { name:"市役所", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="none" stroke="#111" stroke-width="3.5"/><circle cx="30" cy="30" r="8" fill="none" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"町村役場", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="16" fill="none" stroke="#111" stroke-width="4"/></svg>` },
-  { name:"小・中学校", svg:`<svg viewBox="0 0 60 60"><text x="30" y="42" text-anchor="middle" font-size="36" font-weight="800" fill="#111">文</text></svg>` },
-  { name:"高等学校", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#111" stroke-width="3"/><text x="30" y="40" text-anchor="middle" font-size="28" font-weight="800" fill="#111">文</text></svg>` },
-  { name:"病院", svg:`<svg viewBox="0 0 60 60"><path d="M12 12 H48 V36 L30 50 L12 36 Z" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 20 V36 M22 28 H38" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"郵便局", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#111" stroke-width="3"/><path d="M18 22 H42 M18 29 H42 M30 29 V43" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"警察署", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="20" fill="none" stroke="#111" stroke-width="3.5"/><path d="M16 16 L44 44 M44 16 L16 44" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"消防署", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 V48 M18 16 C18 28 42 28 42 16" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>` },
-  { name:"神社", svg:`<svg viewBox="0 0 60 60"><path d="M12 18 H48 M16 26 H44 M22 18 V48 M38 18 V48" fill="none" stroke="#111" stroke-width="4"/></svg>` },
-  { name:"寺院", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 V48 M12 30 H48 M30 12 H46 M30 48 H14 M12 30 V14 M48 30 V46" fill="none" stroke="#111" stroke-width="3.8"/></svg>` },
-  { name:"工場", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 10 V20 M30 40 V50 M10 30 H20 M40 30 H50 M16 16 L23 23 M37 37 L44 44 M44 16 L37 23 M23 37 L16 44" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"発電所", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 10 V20 M30 40 V50 M10 30 H20 M40 30 H50 M16 16 L23 23 M37 37 L44 44 M44 16 L37 23 M23 37 L16 44" stroke="#111" stroke-width="3"/><circle cx="30" cy="30" r="4" fill="#111"/></svg>` },
-  { name:"果樹園", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="34" r="14" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 20 V10 M30 14 L38 10" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
-  { name:"茶畑", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="20" r="5" fill="#111"/><circle cx="20" cy="38" r="5" fill="#111"/><circle cx="40" cy="38" r="5" fill="#111"/></svg>` },
-  { name:"桑畑", svg:`<svg viewBox="0 0 60 60"><path d="M30 48 V18 M30 28 L16 16 M30 28 L44 16" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>` },
-  { name:"田", svg:`<svg viewBox="0 0 60 60"><path d="M22 14 V46 M38 14 V46" stroke="#111" stroke-width="4.5" stroke-linecap="round"/></svg>` },
-  { name:"畑", svg:`<svg viewBox="0 0 60 60"><path d="M16 16 L30 44 L44 16" fill="none" stroke="#111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
-  { name:"広葉樹林", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="24" r="13" fill="none" stroke="#111" stroke-width="3.5"/><path d="M30 37 V50" stroke="#111" stroke-width="3.5"/></svg>` },
-  { name:"針葉樹林", svg:`<svg viewBox="0 0 60 60"><path d="M30 12 L16 38 M30 12 L44 38 M30 12 V50" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
-  { name:"老人ホーム", svg:`<svg viewBox="0 0 60 60"><path d="M12 28 L30 12 L48 28 V48 H12 Z" fill="none" stroke="#111" stroke-width="3.5"/><path d="M28 42 V28 C28 24 34 24 34 28" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/></svg>` },
-  { name:"図書館", svg:`<svg viewBox="0 0 60 60"><path d="M12 20 C20 16 26 18 30 22 C34 18 40 16 48 20 V44 C40 40 34 42 30 46 C26 42 20 40 12 44 Z M30 22 V46" fill="none" stroke="#111" stroke-width="3.2"/></svg>` },
-  { name:"博物館", svg:`<svg viewBox="0 0 60 60"><path d="M12 24 L30 12 L48 24 Z M14 46 H46 M18 24 V46 M30 24 V46 M42 24 V46" fill="none" stroke="#111" stroke-width="3.2"/></svg>` }
+// 3-2. 電気用図記号(14)＋天気記号(10)＝全24種SVG
+const SCI_SYMBOLS = [
+  // 電気用図記号 (14)
+  { cat:"elec", name:"電源（直流・電池1個）", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="34" y2="30" stroke="#111" stroke-width="3"/><line x1="34" y1="12" x2="34" y2="48" stroke="#111" stroke-width="3"/><line x1="46" y1="21" x2="46" y2="39" stroke="#111" stroke-width="5"/><line x1="46" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"スイッチ", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="34" x2="28" y2="34" stroke="#111" stroke-width="3"/><circle cx="28" cy="34" r="3.5" fill="#fff" stroke="#111" stroke-width="2.5"/><line x1="30" y1="32" x2="52" y2="18" stroke="#111" stroke-width="3"/><circle cx="54" cy="34" r="3.5" fill="#fff" stroke="#111" stroke-width="2.5"/><line x1="56" y1="34" x2="72" y2="34" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"豆電球", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="24" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="16" fill="none" stroke="#111" stroke-width="3"/><line x1="29" y1="19" x2="51" y2="41" stroke="#111" stroke-width="3"/><line x1="51" y1="19" x2="29" y2="41" stroke="#111" stroke-width="3"/><line x1="56" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"抵抗器（電熱線）", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><rect x="22" y="20" width="36" height="20" fill="none" stroke="#111" stroke-width="3"/><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"電流計", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="18" fill="none" stroke="#111" stroke-width="3"/><text x="40" y="38" text-anchor="middle" font-size="24" font-weight="800" fill="#111">A</text><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"電圧計", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="18" fill="none" stroke="#111" stroke-width="3"/><text x="40" y="38" text-anchor="middle" font-size="24" font-weight="800" fill="#111">V</text><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"モーター（電動機）", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="18" fill="none" stroke="#111" stroke-width="3"/><text x="40" y="38" text-anchor="middle" font-size="22" font-weight="800" fill="#111">M</text><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"検流計", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="18" fill="none" stroke="#111" stroke-width="3"/><text x="40" y="38" text-anchor="middle" font-size="23" font-weight="800" fill="#111">G</text><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"発光ダイオード（LED）", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="36" x2="28" y2="36" stroke="#111" stroke-width="3"/><polygon points="28,24 28,48 50,36" fill="none" stroke="#111" stroke-width="3"/><line x1="50" y1="24" x2="50" y2="48" stroke="#111" stroke-width="3"/><line x1="50" y1="36" x2="72" y2="36" stroke="#111" stroke-width="3"/><path d="M43,20 L53,10 M53,10 L47,10 M53,10 L53,16 M52,23 L62,13 M62,13 L56,13 M62,13 L62,19" fill="none" stroke="#111" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
+  { cat:"elec", name:"可変抵抗器", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="32" x2="22" y2="32" stroke="#111" stroke-width="3"/><rect x="22" y="22" width="36" height="20" fill="none" stroke="#111" stroke-width="3"/><line x1="58" y1="32" x2="72" y2="32" stroke="#111" stroke-width="3"/><line x1="20" y1="48" x2="60" y2="14" stroke="#111" stroke-width="2.8"/><polygon points="60,14 51,16 56,22" fill="#111"/></svg>` },
+  { cat:"elec", name:"導線の交差（接続あり）", svg:`<svg viewBox="0 0 80 60"><line x1="12" y1="30" x2="68" y2="30" stroke="#111" stroke-width="3"/><line x1="40" y1="8" x2="40" y2="52" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="5" fill="#111"/></svg>` },
+  { cat:"elec", name:"導線の交差（接続なし）", svg:`<svg viewBox="0 0 80 60"><line x1="12" y1="30" x2="68" y2="30" stroke="#111" stroke-width="3"/><line x1="40" y1="8" x2="40" y2="52" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"交流電源", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="30" x2="22" y2="30" stroke="#111" stroke-width="3"/><circle cx="40" cy="30" r="18" fill="none" stroke="#111" stroke-width="3"/><path d="M29,30 Q34.5,18 40,30 T51,30" fill="none" stroke="#111" stroke-width="3"/><line x1="58" y1="30" x2="72" y2="30" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"elec", name:"ブザー（電子オルゴール）", svg:`<svg viewBox="0 0 80 60"><line x1="8" y1="36" x2="28" y2="36" stroke="#111" stroke-width="3"/><line x1="52" y1="36" x2="72" y2="36" stroke="#111" stroke-width="3"/><path d="M24,36 A16,16 0 0,1 56,36 Z" fill="none" stroke="#111" stroke-width="3"/><line x1="28" y1="36" x2="28" y2="48" stroke="#111" stroke-width="3"/><line x1="52" y1="36" x2="52" y2="48" stroke="#111" stroke-width="3"/></svg>` },
+  // 天気記号 (10)
+  { cat:"weather", name:"快晴（雲量0〜1）", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/></svg>` },
+  { cat:"weather", name:"晴れ（雲量2〜8）", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><line x1="30" y1="12" x2="30" y2="48" stroke="#111" stroke-width="3.5"/></svg>` },
+  { cat:"weather", name:"くもり（雲量9〜10）", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><circle cx="30" cy="30" r="10" fill="none" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"weather", name:"雨", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#111" stroke="#111" stroke-width="3.5"/></svg>` },
+  { cat:"weather", name:"雪", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><line x1="12" y1="30" x2="48" y2="30" stroke="#111" stroke-width="3"/><line x1="17" y1="17" x2="43" y2="43" stroke="#111" stroke-width="3"/><line x1="43" y1="17" x2="17" y2="43" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"weather", name:"みぞれ", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><path d="M12,30 A18,18 0 0,0 48,30 Z" fill="#111"/><line x1="12" y1="30" x2="48" y2="30" stroke="#111" stroke-width="3"/><line x1="30" y1="30" x2="17" y2="17" stroke="#111" stroke-width="3"/><line x1="30" y1="30" x2="43" y2="17" stroke="#111" stroke-width="3"/></svg>` },
+  { cat:"weather", name:"霧（きり）", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><circle cx="30" cy="30" r="8.5" fill="#111"/></svg>` },
+  { cat:"weather", name:"雷（かみなり）", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><path d="M12,30 A18,18 0 0,0 48,30 Z" fill="#111"/></svg>` },
+  { cat:"weather", name:"にわか雨", svg:`<svg viewBox="0 0 64 60"><circle cx="24" cy="28" r="16" fill="#111" stroke="#111" stroke-width="3"/><text x="49" y="50" text-anchor="middle" font-size="22" font-weight="900" fill="#111">ニ</text></svg>` },
+  { cat:"weather", name:"ひょう", svg:`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18" fill="#fff" stroke="#111" stroke-width="3.5"/><polygon points="30,16 17,41 43,41" fill="#111"/></svg>` }
 ];
 
-const TIMELINE_DATA = [
-  { y:239, label:"3世紀ごろ", era:"古代", jp:"邪馬台国の女王<span class='red-term'>卑弥呼</span>が魏に使いを送る", world:"中国は三国時代（魏・呉・蜀）" },
-  { y:538, label:"538年ごろ", era:"古代", jp:"百済から日本へ<span class='red-term'>仏教</span>が伝わる", world:"ヨーロッパでフランク王国が拡大" },
-  { y:593, label:"593年", era:"古代", jp:"<span class='red-term'>聖徳太子</span>が摂政となる（遣隋使・十七条の憲法）", world:"中国で隋が南北朝を統一（589年）" },
-  { y:645, label:"645年", era:"古代", jp:"中大兄皇子らが蘇我氏を倒す（<span class='red-term'>大化の改新</span>）", world:"イスラム帝国が西アジアで拡大" },
-  { y:663, label:"663年", era:"古代", jp:"<span class='red-term'>白村江の戦い</span>で唐・新羅に大敗", world:"中国は唐の全盛期" },
-  { y:701, label:"701年", era:"古代", jp:"<span class='red-term'>大宝律令</span>が完成し律令国家が整う", world:"唐の制度が東アジアに広がる" },
-  { y:710, label:"710年", era:"古代", jp:"<span class='red-term'>平城京</span>へ遷都（奈良時代の始まり）", world:"イスラム勢力がイベリア半島へ進出" },
-  { y:743, label:"743年", era:"古代", jp:"<span class='red-term'>墾田永年私財法</span>（荘園の始まり）", world:"聖武天皇が東大寺の大仏造立を命じる" },
-  { y:794, label:"794年", era:"古代", jp:"桓武天皇が<span class='red-term'>平安京</span>へ遷都（平安時代）", world:"カール大帝が西ローマ皇帝に戴冠（800年）" },
-  { y:894, label:"894年", era:"古代", jp:"菅原道真の提案で<span class='red-term'>遣唐使</span>を停止", world:"唐が衰退し907年に滅亡" },
-  { y:1016, label:"11世紀前半", era:"古代", jp:"<span class='red-term'>藤原道長</span>が摂関政治の全盛期、国風文化", world:"中国は宋の時代（日宋貿易へ）" },
-  { y:1192, label:"1192年", era:"中世", jp:"<span class='red-term'>源頼朝</span>が征夷大将軍となり鎌倉幕府を開く", world:"ヨーロッパで十字軍の遠征が続く" },
-  { y:1221, label:"1221年", era:"中世", jp:"<span class='red-term'>承久の乱</span>で幕府が朝廷に勝利", world:"チンギス・ハンがモンゴル帝国を拡大" },
-  { y:1232, label:"1232年", era:"中世", jp:"北条泰時が<span class='red-term'>御成敗式目</span>を定める", world:"イギリスで大憲章マグナ・カルタ（1215年）" },
-  { y:1274, label:"1274・81年", era:"中世", jp:"<span class='red-term'>元寇</span>（文永の役・弘安の役）", world:"フビライ・ハンが中国に元を建国（1271年）" },
-  { y:1338, label:"1338年", era:"中世", jp:"<span class='red-term'>足利尊氏</span>が室町幕府を開く", world:"英仏で百年戦争始まる（1337年）" },
-  { y:1404, label:"1404年", era:"中世", jp:"足利義満が明と<span class='red-term'>勘合貿易</span>を開始", world:"イタリアでルネサンスが本格化" },
-  { y:1467, label:"1467年", era:"中世", jp:"<span class='red-term'>応仁の乱</span>が始まり戦国時代へ", world:"コロンブスがアメリカ大陸到達（1492年）" },
-  { y:1543, label:"1543年", era:"近世", jp:"種子島に<span class='red-term'>鉄砲</span>が伝来（1549年ザビエル来日）", world:"ルターの宗教改革（1517年）・大航海時代" },
-  { y:1582, label:"1582年", era:"近世", jp:"<span class='red-term'>本能寺の変</span>（織田信長倒れる）→豊臣秀吉が統一", world:"イギリスがスペイン無敵艦隊を破る（1588年）" },
-  { y:1600, label:"1600年", era:"近世", jp:"<span class='red-term'>関ヶ原の戦い</span>→1603年徳川家康が江戸幕府を開く", world:"イギリス東インド会社設立（1600年）" },
-  { y:1639, label:"1639年", era:"近世", jp:"ポルトガル船来航禁止で<span class='red-term'>鎖国</span>完成", world:"イギリスで清教徒革命（1642年）・名誉革命（1688年）" },
-  { y:1716, label:"1716年", era:"近世", jp:"徳川吉宗の<span class='red-term'>享保の改革</span>（のち寛政・天保）", world:"アメリカ独立宣言（1776年）・フランス革命（1789年）" },
-  { y:1853, label:"1853年", era:"幕末", jp:"アメリカの<span class='red-term'>ペリー</span>が黒船で浦賀に来航", world:"イギリス産業革命・アヘン戦争（1840年）" },
-  { y:1858, label:"1858年", era:"幕末", jp:"<span class='red-term'>日米修好通商条約</span>（不平等条約）・安政の大獄", world:"アメリカで南北戦争（1861年）" },
-  { y:1867, label:"1867年", era:"幕末", jp:"<span class='red-term'>大政奉還</span>・<span class='red-term'>王政復古の大号令</span>（江戸幕府滅亡）", world:"欧米列強の帝国主義・アジア進出が加速" }
+// 3-3. 実験手順並べ替え（全12テーマ）
+const EXP_FLOWS = [
+  { title:"顕微鏡の正しい使い方", steps:["接眼レンズ→対物レンズの順に取り付け、反射鏡で視野を明るくする","プレパラートをのせ、横から見ながら対物レンズを近づける","接眼レンズをのぞき、対物レンズを遠ざけながらピントを合わせる","低倍率から高倍率に変え、しぼりで明るさを調節する"] },
+  { title:"ガスバーナーの点火手順", steps:["ガス調節ねじ・空気調節ねじが閉まっていることを確認する","元栓とコックを開け、マッチに火をつけて斜め下から近づける","ガス調節ねじを開いて点火し、炎の大きさを調節する","ガス調節ねじをおさえながら空気調節ねじを開き、青い炎にする"] },
+  { title:"ガスバーナーの消火手順", steps:["ガス調節ねじをおさえながら、まず空気調節ねじを閉じる","ガス調節ねじを閉じて火を消す","ガス栓のコックを閉じる","最後にガスの元栓を閉じる"] },
+  { title:"葉の光合成でデンプンを調べる実験", steps:["日光を当てた葉を熱湯につけてやわらかくする","あたためたエタノールにつけて緑色の色素を抜く","湯で洗ってやわらかくし、ペトリ皿に広げる","ヨウ素液をつけて青紫色に変わるか観察する"] },
+  { title:"炭酸水素ナトリウムの熱分解", steps:["試験管の口を底より少し下げてスタンドに固定し加熱する","石灰水や塩化コバルト紙で発生した気体と液体を調べる","加熱をやめる前に、ガラス管を石灰水から抜く","ガスバーナーの火を消して、残った白い固体を調べる"] },
+  { title:"蒸留（水とエタノールの分離）", steps:["枝つきフラスコに混合液と沸騰石を入れ、温度計を枝の高さに合わせる","加熱して沸点の低いエタノールから順に気化させる","試験管に集まった液体を、温度帯ごとに3本に分けて取る","1本目の液体に脱脂綿を浸して火がつくか確かめる"] },
+  { title:"だ液によるデンプンの消化実験", steps:["デンプン溶液にだ液を加えた試験管と水を加えた試験管を用意する","両方の試験管を約40℃の湯に5〜10分ほどつけておく","それぞれの液を2つに分け、一方にヨウ素液を加える","もう一方にベネジクト液と沸騰石を加えて加熱し色の変化を見る"] },
+  { title:"酸化銅の炭素による還元", steps:["酸化銅と炭素の粉末をよく混ぜて試験管に入れる","試験管を加熱し、発生した気体を石灰水に通す","加熱をやめる前に、まずゴム管をピンチコックで閉じる（または管を抜く）","冷めてから試験管の中の固体を取り出し、赤褐色の銅を観察する"] },
+  { title:"火山岩・深成岩ができるまでの流れ（火成岩）", steps:["地下深くで高温の岩石が溶けてマグマができる","マグマが地下を上昇する（または地下深くにとどまる）","地表付近で急冷されると斑状組織の火山岩になる","地下深くでゆっくり冷えると等粒状組織の深成岩になる"] },
+  { title:"地層ができる流れ（河川〜海底）", steps:["岩石が風雨や温度変化でもろくなる（風化）","流水のはたらきで岩石が削られる（侵食）","削られた土砂が川の下流へ運ばれる（運搬）","河口から沖へれき・砂・泥の順に積もる（堆積）"] },
+  { title:"雲ができるまでのしくみ", steps:["太陽の光で地面や空気が温められ、上昇気流が起きる","上昇した空気はまわりの気圧が低いため膨張する","膨張した空気の温度が下がり、露点に達する","水蒸気がちりなどを核にして凝結し、小さな水滴（雲）になる"] },
+  { title:"温帯低気圧の通過による天気変化（南側を通過）", steps:["温暖前線が近づき、広い範囲で弱い雨が降り続く","温暖前線が通過し、南よりの風に変わって気温が上がる","寒冷前線が通過し、積乱雲により短時間の強い雨が降る","寒冷前線通過後、北よりの風に変わって気温が急降下し晴れる"] }
 ];
 
-const TIME_CITIES = [
-  { name:"ロンドン（イギリス）", lon:0, dir:"E", note:"本初子午線（経度0°）" },
-  { name:"パリ（フランス）", lon:15, dir:"E", note:"標準時子午線は東経15°" },
-  { name:"カイロ（エジプト）", lon:30, dir:"E", note:"標準時子午線は東経30°" },
-  { name:"バンコク（タイ）", lon:105, dir:"E", note:"標準時子午線は東経105°" },
-  { name:"北京（中国）", lon:120, dir:"E", note:"標準時子午線は東経120°" },
-  { name:"シドニー（オーストラリア）", lon:150, dir:"E", note:"標準時子午線は東経150°" },
-  { name:"ホノルル（ハワイ）", lon:-150, dir:"W", note:"標準時子午線は西経150°" },
-  { name:"ロサンゼルス（アメリカ）", lon:-120, dir:"W", note:"標準時子午線は西経120°" },
-  { name:"ニューヨーク（アメリカ）", lon:-75, dir:"W", note:"標準時子午線は西経75°" },
-  { name:"サンパウロ（ブラジル）", lon:-45, dir:"W", note:"標準時子午線は西経45°" }
+// 3-4. 必須公式・法則集
+const FORMULA_DATA = [
+  { f:"chem", name:"密度", eq:"密度(g/cm³) ＝ <span class='red-term'>質量(g) ÷ 体積(cm³)</span>", note:"物質固有の値。水は1.0g/cm³、Alは2.7、Feは7.9、Cuは8.9" },
+  { f:"chem", name:"質量パーセント濃度", eq:"濃度(%) ＝ <span class='red-term'>溶質(g) ÷ (溶媒＋溶質)(g) × 100</span>", note:"分母は「水の質量」ではなく「水溶液全体の質量」" },
+  { f:"chem", name:"銅と酸素の質量比", eq:"銅 ： 酸素 ： 酸化銅 ＝ <span class='red-term'>4 ： 1 ： 5</span>", note:"2Cu + O₂ → 2CuO（定比例の法則）" },
+  { f:"chem", name:"マグネシウムと酸素の比", eq:"Mg ： 酸素 ： 酸化Mg ＝ <span class='red-term'>3 ： 2 ： 5</span>", note:"2Mg + O₂ → 2MgO" },
+  { f:"phys", name:"フックの法則", eq:"ばねののび(cm) ∝ <span class='red-term'>ばねを引く力(N)</span>", note:"100gの物体にはたらく重力 ≒ 1N。自然長を引いてのびを求める" },
+  { f:"phys", name:"圧力", eq:"圧力(Pa) ＝ <span class='red-term'>力(N) ÷ 面積(m²)</span>", note:"1Pa ＝ 1N/m²。cm²をm²に直すときは ÷10000" },
+  { f:"phys", name:"音の速さと距離", eq:"距離(m) ＝ <span class='red-term'>音速(約340m/s) × 時間(秒)</span>", note:"やまびこ（反射音）は往復時間なので距離は半分にする" },
+  { f:"phys", name:"オームの法則", eq:"電圧(V) ＝ <span class='red-term'>抵抗(Ω) × 電流(A)</span>", note:"I ＝ V ÷ R、R ＝ V ÷ I。mAは1000で割ってAにする" },
+  { f:"phys", name:"直列回路の合成抵抗", eq:"R ＝ <span class='red-term'>R₁ ＋ R₂</span>", note:"電流はどこでも同じ、電圧は各部分の和" },
+  { f:"phys", name:"並列回路の合成抵抗", eq:"1/R ＝ <span class='red-term'>1/R₁ ＋ 1/R₂</span>", note:"2つなら R＝(R₁×R₂)/(R₁＋R₂)。電圧はどこでも同じ" },
+  { f:"phys", name:"電力", eq:"電力(W) ＝ <span class='red-term'>電圧(V) × 電流(A)</span>", note:"1秒あたりの電気エネルギー。W ＝ V × A" },
+  { f:"phys", name:"電力量・発熱量", eq:"熱量(J) ＝ <span class='red-term'>電力(W) × 時間(秒)</span>", note:"時間は必ず「秒」に直す。1Wh＝3600J、水1gを1℃上げるのに約4.2J" },
+  { f:"earth", name:"地震波の速さ", eq:"速さ(km/s) ＝ <span class='red-term'>進んだ距離(km) ÷ かかった時間(秒)</span>", note:"P波は速く(約6〜8km/s)、S波は遅い(約3〜4km/s)" },
+  { f:"earth", name:"初期微動継続時間", eq:"初期微動継続時間(秒) ∝ <span class='red-term'>震源からの距離(km)</span>", note:"距離が2倍になると初期微動継続時間も2倍になる" },
+  { f:"earth", name:"湿度", eq:"湿度(%) ＝ <span class='red-term'>水蒸気量 ÷ 飽和水蒸気量 × 100</span>", note:"気温が下がり露点に達すると湿度100%になる" }
 ];
 
 // =========================================================
 // 4. 学習データ＆設定（localStorage）
 // =========================================================
-const STORE_KEY = "jh_social_complete_v2";
+const STORE_KEY = "jh_science_complete_v1";
 let state = {
-  stats: {},       // { qId: { ok:0, ng:0, last: timestamp } }
-  weak: [],        // 苦手ID
-  memos: {},       // { qId: "メモ" }
+  stats: {},
+  weak: [],
+  memos: {},
   todayDate: "",
   todayCount: 0,
   goal: 20,
@@ -1263,12 +1309,19 @@ function toggleSound() {
   if (state.settings.sound) playTone(true);
 }
 
+function escHtml(str) {
+  return String(str == null ? "" : str)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
 // Web Audio API 効果音
 let audioCtx = null;
 function playTone(isOk) {
   if (!state.settings.sound) return;
   try {
     if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
     const osc = audioCtx.createOscillator();
     const gain = audioCtx.createGain();
     osc.connect(gain); gain.connect(audioCtx.destination);
@@ -1291,10 +1344,12 @@ function playTone(isOk) {
   } catch(e) {}
 }
 
+let toastTimer = null;
 function showToast(msg) {
   const t = document.getElementById("toast");
   t.textContent = msg; t.classList.add("show");
-  setTimeout(() => t.classList.remove("show"), 2000);
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 2000);
 }
 
 function recordStudyActivity(qId, isOk) {
@@ -1323,6 +1378,11 @@ function isMastered(qId) {
 // 5. ナビゲーション＆ホーム
 // =========================================================
 function switchView(id) {
+  if (id !== "quiz" && examTimer) {
+    clearInterval(examTimer);
+    examTimer = null;
+    resetQuizUI();
+  }
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + id).classList.add("active");
   document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === id));
@@ -1345,7 +1405,6 @@ function renderHome() {
   document.getElementById("st-acc").textContent = `累計正答率 ${acc}%`;
   document.getElementById("st-weak").textContent = state.weak.length;
 
-  // 分野別バー
   const fWrap = document.getElementById("home-field-bars");
   fWrap.innerHTML = Object.keys(FIELDS).map(fk => {
     const f = FIELDS[fk];
@@ -1361,7 +1420,6 @@ function renderHome() {
       </div>`;
   }).join("");
 
-  // 25単元マップ
   const filter = document.getElementById("home-unit-filter").value;
   const uGrid = document.getElementById("home-unit-grid");
   const targetUnits = filter === "all" ? UNITS : UNITS.filter(u => u.f === filter);
@@ -1403,7 +1461,6 @@ function quickStartUnit(field, unitId) {
   startQuiz();
 }
 
-// バックアップ・リセット・目標設定
 function openGoalModal() {
   document.getElementById("goal-input").value = state.goal;
   document.getElementById("goal-modal").classList.add("show");
@@ -1420,10 +1477,14 @@ function confirmReset() {
 }
 function exportJSON() {
   const blob = new Blob([JSON.stringify(state, null, 2)], { type:"application/json" });
+  const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = `social_master_backup_${todayStr()}.json`;
+  a.href = url;
+  a.download = `science_master_backup_${todayStr()}.json`;
+  document.body.appendChild(a);
   a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
   showToast("バックアップを保存しました");
 }
 function importJSON(e) {
@@ -1432,8 +1493,22 @@ function importJSON(e) {
   reader.onload = () => {
     try {
       const parsed = JSON.parse(reader.result);
-      if (parsed && typeof parsed === "object" && parsed.stats) {
-        state = Object.assign(state, parsed);
+      if (parsed && typeof parsed === "object" && parsed.stats && typeof parsed.stats === "object") {
+        state.stats = parsed.stats;
+        state.weak = Array.isArray(parsed.weak) ? parsed.weak : [];
+        state.memos = (parsed.memos && typeof parsed.memos === "object") ? parsed.memos : {};
+        state.goal = Number.isFinite(Number(parsed.goal)) ? Math.max(5, Math.min(200, Number(parsed.goal))) : 20;
+        state.streakDays = Number.isFinite(Number(parsed.streakDays)) ? Math.max(0, Number(parsed.streakDays)) : 0;
+        state.lastStudyDate = typeof parsed.lastStudyDate === "string" ? parsed.lastStudyDate : "";
+        const t = todayStr();
+        if (parsed.todayDate === t) {
+          state.todayDate = t;
+          state.todayCount = Number.isFinite(Number(parsed.todayCount)) ? Math.max(0, Number(parsed.todayCount)) : 0;
+        } else {
+          state.todayDate = t;
+          state.todayCount = 0;
+        }
+        state.settings = Object.assign({ theme:"light", font:1, sound:true }, parsed.settings || {});
         saveState(); applySettings(); renderHome(); showToast("データを復元しました！");
       } else showToast("ファイル形式が正しくありません");
     } catch(err) { showToast("読み込みに失敗しました"); }
@@ -1445,8 +1520,8 @@ function importJSON(e) {
 // =========================================================
 // 6. 演習・模擬テスト
 // =========================================================
-let quizMode = "choice"; // choice | input | exam
-let qList = [], qIdx = 0, qScore = 0, qWrong = [], qAnswered = false;
+let quizMode = "choice";
+let qList = [], qIdx = 0, qScore = 0, qWrong = [], qCorrectIds = new Set(), qAnswered = false;
 let examTimer = null, examSec = 0;
 
 function setQuizMode(m) {
@@ -1460,7 +1535,7 @@ function updateQuizUnitSelect() {
   const sc = document.getElementById("q-scope").value;
   const sel = document.getElementById("q-unit");
   sel.innerHTML = '<option value="all">指定なし</option>';
-  const list = ["world","japan","hist"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
+  const list = ["bio","chem","phys","earth"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
   list.forEach(u => {
     const o = document.createElement("option"); o.value = u.id; o.textContent = u.name; sel.appendChild(o);
   });
@@ -1514,7 +1589,7 @@ function startQuiz(customList = null) {
     if (cnt > 0 && pool.length > cnt) pool = pool.slice(0, cnt);
   }
 
-  qList = pool; qIdx = 0; qScore = 0; qWrong = [];
+  qList = pool; qIdx = 0; qScore = 0; qWrong = []; qCorrectIds = new Set();
   document.getElementById("quiz-setup").style.display = "none";
   document.getElementById("quiz-result").style.display = "none";
   document.getElementById("quiz-play").style.display = "block";
@@ -1522,12 +1597,19 @@ function startQuiz(customList = null) {
   clearInterval(examTimer);
   const tEl = document.getElementById("qp-timer");
   if (quizMode === "exam") {
-    examSec = qList.length * 25; // 1問25秒目安
+    examSec = qList.length * 25;
     tEl.style.display = "inline";
     updateExamTimer();
     examTimer = setInterval(() => {
       examSec--; updateExamTimer();
-      if (examSec <= 0) { clearInterval(examTimer); showQuizResult(); showToast("時間切れです！"); }
+      if (examSec <= 0) {
+        clearInterval(examTimer); examTimer = null;
+        for (let i = qIdx; i < qList.length; i++) {
+          const uq = qList[i];
+          if (!qCorrectIds.has(uq.id) && !qWrong.some(w => w.id === uq.id)) qWrong.push(uq);
+        }
+        showQuizResult(); showToast("時間切れです！");
+      }
     }, 1000);
   } else {
     tEl.style.display = "none";
@@ -1599,7 +1681,11 @@ function showQaHint() {
 }
 
 function normalizeAns(s) {
-  return s.trim().toLowerCase().replace(/[・\s　\-ー（）()]/g, "");
+  return s.trim().toLowerCase()
+    .replace(/[Ａ-Ｚａ-ｚ０-９]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0))
+    .replace(/->|⇒/g, "→").replace(/＞/g, ">").replace(/＜/g, "<").replace(/＋/g, "+")
+    .replace(/₂/g,"2").replace(/₃/g,"3").replace(/³|3乗/g,"3").replace(/²/g,"2")
+    .replace(/[・\s　\-ー（）()：:＝=]/g, "");
 }
 
 function submitQaInput() {
@@ -1631,7 +1717,7 @@ function finishQuestion(isOk) {
   const q = qList[qIdx];
   playTone(isOk);
   recordStudyActivity(q.id, isOk);
-  if (isOk) qScore++; else qWrong.push(q);
+  if (isOk) { qScore++; qCorrectIds.add(q.id); } else { qWrong.push(q); }
 
   const fb = document.getElementById("qp-fb");
   fb.className = "feedback-box show " + (isOk ? "ok" : "ng");
@@ -1669,9 +1755,10 @@ function nextQuestion() {
 }
 
 function showQuizResult() {
+  clearInterval(examTimer); examTimer = null;
   document.getElementById("quiz-play").style.display = "none";
   document.getElementById("quiz-result").style.display = "block";
-  const pct = Math.round((qScore / qList.length) * 100);
+  const pct = qList.length ? Math.round((qScore / qList.length) * 100) : 0;
   let r = "C", m = "解説を見直して再チャレンジしよう！";
   if (pct === 100) { r = "S"; m = "パーフェクト！素晴らしい実力です！"; }
   else if (pct >= 80) { r = "A"; m = "高得点！この調子で全単元マスターを目指そう！"; }
@@ -1681,18 +1768,17 @@ function showQuizResult() {
   document.getElementById("res-score").textContent = `${qScore} / ${qList.length} 問正解（${pct}%）`;
   document.getElementById("res-msg").textContent = m;
 
-  // 単元別正答率グラフ
   const uMap = {};
   qList.forEach(q => {
-    if (!uMap[q.u]) uMap[q.u] = { total:0, ng:0 };
+    if (!uMap[q.u]) uMap[q.u] = { total:0, ok:0 };
     uMap[q.u].total++;
+    if (qCorrectIds.has(q.id)) uMap[q.u].ok++;
   });
-  qWrong.forEach(q => { if (uMap[q.u]) uMap[q.u].ng++; });
   const chart = document.getElementById("res-unit-chart");
   chart.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">📊 単元別正答率</div>` +
     Object.keys(uMap).map(uId => {
       const u = UNITS.find(x => x.id === uId);
-      const ok = uMap[uId].total - uMap[uId].ng;
+      const ok = uMap[uId].ok;
       const p = Math.round((ok / uMap[uId].total) * 100);
       return `<div style="margin-bottom:8px; font-size:0.84rem;">
         <div style="display:flex; justify-content:space-between; font-weight:700;"><span>${u?u.name:uId}</span><span>${ok}/${uMap[uId].total} (${p}%)</span></div>
@@ -1716,7 +1802,7 @@ function showQuizResult() {
 }
 
 function retryWrong() { if (qWrong.length) startQuiz([...qWrong]); }
-function abortQuiz() { clearInterval(examTimer); resetQuizUI(); }
+function abortQuiz() { clearInterval(examTimer); examTimer = null; resetQuizUI(); }
 function resetQuizUI() {
   document.getElementById("quiz-play").style.display = "none";
   document.getElementById("quiz-result").style.display = "none";
@@ -1728,26 +1814,30 @@ function resetQuizUI() {
 // =========================================================
 function switchSpecial(id) {
   document.querySelectorAll("#view-special .sub-tab").forEach(b => b.classList.toggle("active", b.dataset.sp === id));
-  ["pref","map","sort","time"].forEach(k => document.getElementById("sp-"+k).style.display = k===id ? "block" : "none");
+  ["chem","sym","exp","calc"].forEach(k => document.getElementById("sp-"+k).style.display = k===id ? "block" : "none");
 }
 
-// 7-1. 47都道府県
-let curPref = null;
-function nextPrefQ() {
-  const reg = document.getElementById("pref-region").value;
-  const dir = document.getElementById("pref-dir").value;
-  const pool = reg === "all" ? PREFS : PREFS.filter(p => p[2] === reg);
-  curPref = pool[Math.floor(Math.random() * pool.length)];
-  const ask = dir === "p2c" ? curPref[0] : curPref[1];
-  const ans = dir === "p2c" ? curPref[1] : curPref[0];
-  document.getElementById("pref-q").textContent = dir === "p2c"
-    ? `「${ask}」の都道府県庁所在地はどこか？`
-    : `「${ask}」を都道府県庁所在地とする都道府県はどこか？`;
-  document.getElementById("pref-hint").textContent = `💡 特徴ヒント：${curPref[3]}（${curPref[2]}地方）`;
-  document.getElementById("pref-fb").className = "feedback-box";
+// 7-1. 化学式・化学反応式
+let lastChemName = "";
+function nextChemQ() {
+  const cat = document.getElementById("chem-cat").value;
+  const dir = document.getElementById("chem-dir").value;
+  const basePool = cat === "all" ? CHEM_ITEMS : CHEM_ITEMS.filter(x => x.cat === cat);
+  const pool = basePool.length > 1 ? basePool.filter(x => x.name !== lastChemName) : basePool;
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  lastChemName = target.name;
+  const ask = dir === "n2f" ? target.name : target.formula;
+  const ans = dir === "n2f" ? target.formula : target.name;
 
-  const wrongs = shuffle(PREFS.filter(p => p[0] !== curPref[0])).slice(0, 3).map(p => dir === "p2c" ? p[1] : p[0]);
-  const wrap = document.getElementById("pref-choices");
+  document.getElementById("chem-q").textContent = dir === "n2f"
+    ? `「${ask}」を表す記号・式はどれか？`
+    : `「${ask}」が表す物質名・反応はどれか？`;
+  document.getElementById("chem-hint").textContent = `💡 ヒント：${target.hint}`;
+  document.getElementById("chem-fb").className = "feedback-box";
+
+  const sameCatPool = CHEM_ITEMS.filter(x => x.cat === target.cat && x.name !== target.name);
+  const wrongs = shuffle(sameCatPool).slice(0, 3).map(x => dir === "n2f" ? x.formula : x.name);
+  const wrap = document.getElementById("chem-choices");
   wrap.innerHTML = "";
   shuffle([ans, ...wrongs]).forEach((txt, i) => {
     const btn = document.createElement("button");
@@ -1760,28 +1850,38 @@ function nextPrefQ() {
         const t = b.querySelector("span:last-child").textContent;
         if (t === ans) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
       });
-      const fb = document.getElementById("pref-fb");
+      const fb = document.getElementById("chem-fb");
       fb.className = "feedback-box show " + (ok ? "ok" : "ng");
       fb.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+ans+"」"}</div>
-        <button class="btn btn-primary btn-sm" onclick="nextPrefQ()">次の都道府県へ →</button>`;
+        <button class="btn btn-primary btn-sm" onclick="nextChemQ()">次の問題へ →</button>`;
     };
     wrap.appendChild(btn);
   });
 }
 
-// 7-2. 地図記号SVG
-function setMapMode(m) {
-  document.getElementById("map-m-q").classList.toggle("active", m==="quiz");
-  document.getElementById("map-m-c").classList.toggle("active", m==="catalog");
-  document.getElementById("map-quiz-area").style.display = m==="quiz" ? "block" : "none";
-  document.getElementById("map-catalog-area").style.display = m==="catalog" ? "block" : "none";
+// 7-2. 電気用図記号・天気記号SVG
+function setSymMode(m) {
+  document.getElementById("sym-m-q").classList.toggle("active", m==="quiz");
+  document.getElementById("sym-m-c").classList.toggle("active", m==="catalog");
+  document.getElementById("sym-quiz-area").style.display = m==="quiz" ? "block" : "none";
+  document.getElementById("sym-catalog-area").style.display = m==="catalog" ? "block" : "none";
 }
-function nextMapQ() {
-  const target = MAP_SYMBOLS[Math.floor(Math.random() * MAP_SYMBOLS.length)];
-  document.getElementById("map-svg-target").innerHTML = target.svg;
-  document.getElementById("map-fb").className = "feedback-box";
-  const wrongs = shuffle(MAP_SYMBOLS.filter(s => s.name !== target.name)).slice(0, 3).map(s => s.name);
-  const wrap = document.getElementById("map-choices");
+let lastSymName = "";
+function nextSymQ() {
+  const cat = document.getElementById("sym-cat").value;
+  const basePool = cat === "all" ? SCI_SYMBOLS : SCI_SYMBOLS.filter(s => s.cat === cat);
+  const pool = basePool.length > 1 ? basePool.filter(s => s.name !== lastSymName) : basePool;
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  lastSymName = target.name;
+  document.getElementById("sym-svg-target").innerHTML = target.svg;
+  document.getElementById("sym-prompt").textContent = target.cat === "elec"
+    ? "この電気用図記号は何を表しているか？"
+    : "この天気記号は何を表しているか？";
+  document.getElementById("sym-fb").className = "feedback-box";
+
+  const sameCat = SCI_SYMBOLS.filter(s => s.cat === target.cat && s.name !== target.name);
+  const wrongs = shuffle(sameCat).slice(0, 3).map(s => s.name);
+  const wrap = document.getElementById("sym-choices");
   wrap.innerHTML = "";
   shuffle([target.name, ...wrongs]).forEach((txt, i) => {
     const btn = document.createElement("button");
@@ -1794,105 +1894,236 @@ function nextMapQ() {
         const t = b.querySelector("span:last-child").textContent;
         if (t === target.name) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
       });
-      const fb = document.getElementById("map-fb");
+      const fb = document.getElementById("sym-fb");
       fb.className = "feedback-box show " + (ok ? "ok" : "ng");
       fb.innerHTML = `<div style="font-weight:800; margin-bottom:8px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+target.name+"」"}</div>
-        <button class="btn btn-primary btn-sm" onclick="nextMapQ()">次の地図記号へ →</button>`;
+        <button class="btn btn-primary btn-sm" onclick="nextSymQ()">次の記号へ →</button>`;
     };
     wrap.appendChild(btn);
   });
 }
-function renderMapCatalog() {
-  document.getElementById("map-catalog-grid").innerHTML = MAP_SYMBOLS.map(s => `
-    <div class="sym-card">${s.svg}<div style="font-weight:800; font-size:0.84rem; margin-top:4px;">${s.name}</div></div>
+function renderSymCatalog() {
+  const cat = document.getElementById("sym-cat").value;
+  const list = cat === "all" ? SCI_SYMBOLS : SCI_SYMBOLS.filter(s => s.cat === cat);
+  document.getElementById("sym-catalog-grid").innerHTML = list.map(s => `
+    <div class="sym-card">${s.svg}<div style="font-weight:800; font-size:0.82rem; margin-top:4px;">${s.name}</div></div>
   `).join("");
 }
 
-// 7-3. 歴史・時代順並べ替え
-let sortItems = [];
-function newSortQuestion() {
-  sortItems = shuffle(TIMELINE_DATA).slice(0, 4);
-  document.getElementById("sort-fb").className = "feedback-box";
-  document.getElementById("sort-check-btn").disabled = false;
-  renderSortList();
+// 7-3. 実験手順並べ替え
+let curExpTheme = null;
+let expItems = [];
+function newExpQuestion() {
+  const pool = (EXP_FLOWS.length > 1 && curExpTheme) ? EXP_FLOWS.filter(x => x.title !== curExpTheme.title) : EXP_FLOWS;
+  curExpTheme = pool[Math.floor(Math.random() * pool.length)];
+  const indexed = curExpTheme.steps.map((text, idx) => ({ order: idx, text }));
+  let shuffled = shuffle(indexed);
+  if (shuffled.every((it, i) => it.order === i)) {
+    [shuffled[0], shuffled[1]] = [shuffled[1], shuffled[0]];
+  }
+  expItems = shuffled;
+  document.getElementById("exp-theme").textContent = `テーマ：${curExpTheme.title}`;
+  document.getElementById("exp-fb").className = "feedback-box";
+  document.getElementById("exp-check-btn").disabled = false;
+  renderExpList();
 }
-function renderSortList() {
-  const wrap = document.getElementById("sort-list");
-  wrap.innerHTML = sortItems.map((item, i) => `
+function renderExpList() {
+  const wrap = document.getElementById("exp-list");
+  wrap.innerHTML = expItems.map((item, i) => `
     <div class="sort-item">
-      <div><span class="badge badge-hist" style="margin-right:8px;">${i+1}番目</span>${item.jp.replace(/<[^>]+>/g,"")}</div>
+      <div><span class="badge badge-chem" style="margin-right:8px;">手順${i+1}</span>${item.text}</div>
       <div class="sort-btns">
-        <button class="btn btn-outline btn-sm" onclick="moveSort(${i},-1)" ${i===0?"disabled":""}>▲</button>
-        <button class="btn btn-outline btn-sm" onclick="moveSort(${i},1)" ${i===3?"disabled":""}>▼</button>
+        <button class="btn btn-outline btn-sm" onclick="moveExp(${i},-1)" ${i===0?"disabled":""}>▲</button>
+        <button class="btn btn-outline btn-sm" onclick="moveExp(${i},1)" ${i===3?"disabled":""}>▼</button>
       </div>
     </div>
   `).join("");
 }
-function moveSort(idx, dir) {
+function moveExp(idx, dir) {
   const ni = idx + dir;
-  if (ni < 0 || ni >= sortItems.length) return;
-  [sortItems[idx], sortItems[ni]] = [sortItems[ni], sortItems[idx]];
-  renderSortList();
+  if (ni < 0 || ni >= expItems.length) return;
+  [expItems[idx], expItems[ni]] = [expItems[ni], expItems[idx]];
+  renderExpList();
 }
-function checkSortAnswer() {
-  document.getElementById("sort-check-btn").disabled = true;
-  const correct = [...sortItems].sort((a,b) => a.y - b.y);
-  const ok = sortItems.every((it, i) => it.y === correct[i].y);
+function checkExpAnswer() {
+  document.getElementById("exp-check-btn").disabled = true;
+  const ok = expItems.every((it, i) => it.order === i);
   playTone(ok);
-  const fb = document.getElementById("sort-fb");
+  const fb = document.getElementById("exp-fb");
   fb.className = "feedback-box show " + (ok ? "ok" : "ng");
-  fb.innerHTML = `<div style="font-weight:900; margin-bottom:8px;">${ok ? "⭕ 完璧！正しい古い順です！" : "❌ 惜しい！正しい古い順はこちら："}</div>` +
-    correct.map((c, i) => `<div style="font-size:0.88rem; margin-bottom:4px;"><strong>${i+1}. [${c.label}]</strong> ${c.jp.replace(/<[^>]+>/g,"")}</div>`).join("");
+  fb.innerHTML = `<div style="font-weight:900; margin-bottom:8px;">${ok ? "⭕ 完璧！正しい手順です！" : "❌ 惜しい！正しい手順はこちら："}</div>` +
+    curExpTheme.steps.map((s, i) => `<div style="font-size:0.88rem; margin-bottom:4px;"><strong>${i+1}.</strong> ${s}</div>`).join("");
 }
 
-// 7-4. 時差計算ランダムドリル
-function nextTimeQ() {
-  const city = TIME_CITIES[Math.floor(Math.random() * TIME_CITIES.length)];
-  const jpHour = Math.floor(Math.random() * 24);
-  const diff = (city.lon - 135) / 15; // 日本からの時差（時間）
-  let rawH = jpHour + diff;
-  let dayStr = "同じ日";
-  if (rawH < 0) { rawH += 24; dayStr = "前日"; }
-  else if (rawH >= 24) { rawH -= 24; dayStr = "翌日"; }
-  const ans = `${dayStr}の ${rawH}時`;
+// 7-4. 理科計算ランダムドリル
+function generateCalcProblem(type) {
+  const types = ["density","conc","ohm","quake","pressure"];
+  const chosen = type === "all" ? types[Math.floor(Math.random() * types.length)] : type;
 
-  document.getElementById("time-q").textContent = `日本（東経135度）が「10月10日の ${jpHour}時」のとき、${city.name}は何日の何時か？`;
-  document.getElementById("time-note").textContent = `※${city.note}。サマータイムは考慮しないものとする。`;
-  document.getElementById("time-fb").className = "feedback-box";
-
-  const wrongs = new Set();
-  while (wrongs.size < 3) {
-    const fakeOff = [-2,-1,1,2,3,-3][Math.floor(Math.random()*6)];
-    let fh = rawH + fakeOff, fd = dayStr;
-    if (fh < 0) { fh += 24; fd = dayStr==="同じ日"?"前日":"同じ日"; }
-    if (fh >= 24) { fh -= 24; fd = dayStr==="同じ日"?"翌日":"同じ日"; }
-    const cand = `${fd}の ${fh}時`;
-    if (cand !== ans) wrongs.add(cand);
+  if (chosen === "density") {
+    const samples = [
+      { name:"アルミニウム", d:2.7, v:[10,20,30,40,50] },
+      { name:"鉄", d:7.9, v:[10,20,30] },
+      { name:"銅", d:8.9, v:[10,20,30] },
+      { name:"エタノール", d:0.8, v:[25,50,100] },
+      { name:"ガラス", d:2.5, v:[12,20,40] }
+    ];
+    const s = samples[Math.floor(Math.random() * samples.length)];
+    const vol = s.v[Math.floor(Math.random() * s.v.length)];
+    const mass = Math.round(s.d * vol * 10) / 10;
+    const ans = `${s.d}g/cm³`;
+    const cands = new Set([ans]);
+    [0.5, -0.5, 1.0, 1.5, -0.3, 2.0].forEach(delta => {
+      if (cands.size < 4 && s.d + delta > 0.2) cands.add(`${Math.round((s.d + delta)*10)/10}g/cm³`);
+    });
+    return {
+      q: `質量 ${mass}g、体積 ${vol}cm³ の物体（${s.name}）の密度は何g/cm³か？`,
+      note: "※公式：密度(g/cm³) ＝ 質量(g) ÷ 体積(cm³)",
+      ans, choices: shuffle([...cands]),
+      exp: `① 密度 ＝ 質量 ÷ 体積<br>② ${mass}g ÷ ${vol}cm³ ＝ <strong>${ans}</strong>`
+    };
   }
-  const wrap = document.getElementById("time-choices");
+
+  if (chosen === "conc") {
+    const sets = [
+      [10, 90, 10], [20, 80, 20], [15, 85, 15], [25, 75, 25],
+      [30, 120, 20], [10, 190, 5], [40, 160, 20], [12, 68, 15], [24, 96, 20]
+    ];
+    const [solute, water, pct] = sets[Math.floor(Math.random() * sets.length)];
+    const total = solute + water;
+    const ans = `${pct}%`;
+    const cands = new Set([ans]);
+    const wrongByWater = Math.round((solute / water) * 100);
+    if (wrongByWater !== pct) cands.add(`${wrongByWater}%`);
+    [5, 10, 15, 20, 25, 30, 12].forEach(v => { if (cands.size < 4) cands.add(`${v}%`); });
+    return {
+      q: `水 ${water}g に食塩 ${solute}g をすべて溶かした食塩水の質量パーセント濃度は何%か？`,
+      note: "※公式：濃度(%) ＝ 溶質 ÷ (水＋溶質) × 100",
+      ans, choices: shuffle([...cands]),
+      exp: `① 水溶液全体の質量 ＝ ${water}g ＋ ${solute}g ＝ ${total}g<br>② 濃度 ＝ ${solute} ÷ ${total} × 100 ＝ <strong>${ans}</strong>`
+    };
+  }
+
+  if (chosen === "ohm") {
+    const sub = Math.floor(Math.random() * 3);
+    if (sub === 0) {
+      const rList = [5, 10, 15, 20, 25, 30, 40];
+      const iList = [0.2, 0.3, 0.4, 0.5, 0.6, 0.8];
+      const R = rList[Math.floor(Math.random() * rList.length)];
+      const I = iList[Math.floor(Math.random() * iList.length)];
+      const V = Math.round(R * I * 10) / 10;
+      const ans = `${V}V`;
+      const cands = new Set([ans]);
+      [Math.round(R/I*10)/10, Math.round(V*2*10)/10, Math.round((V+2)*10)/10, Math.round((V+4)*10)/10].forEach(x => {
+        if (cands.size < 4 && x > 0) cands.add(`${x}V`);
+      });
+      return {
+        q: `${R}Ω の抵抗に ${I}A の電流が流れているとき、この抵抗に加わる電圧は何Vか？`,
+        note: "※オームの法則：電圧(V) ＝ 抵抗(Ω) × 電流(A)",
+        ans, choices: shuffle([...cands]),
+        exp: `① V ＝ R × I<br>② ${R}Ω × ${I}A ＝ <strong>${ans}</strong>`
+      };
+    } else if (sub === 1) {
+      const pairs = [[6,20,0.3],[6,15,0.4],[6,12,0.5],[9,15,0.6],[12,20,0.6],[12,30,0.4],[10,25,0.4],[8,16,0.5]];
+      const [V, R, I] = pairs[Math.floor(Math.random() * pairs.length)];
+      const ans = `${I}A`;
+      const cands = new Set([ans]);
+      [0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.2].forEach(x => { if (cands.size < 4) cands.add(`${x}A`); });
+      return {
+        q: `${R}Ω の抵抗に ${V}V の電圧を加えたとき、流れる電流は何Aか？`,
+        note: "※オームの法則：電流(A) ＝ 電圧(V) ÷ 抵抗(Ω)",
+        ans, choices: shuffle([...cands]),
+        exp: `① I ＝ V ÷ R<br>② ${V}V ÷ ${R}Ω ＝ <strong>${ans}</strong>（${Math.round(I*1000)}mA）`
+      };
+    } else {
+      const V = [6, 12, 100][Math.floor(Math.random() * 3)];
+      const I = V === 100 ? [2, 5, 8, 12][Math.floor(Math.random() * 4)] : [0.5, 1.5, 2, 3][Math.floor(Math.random() * 4)];
+      const P = Math.round(V * I * 10) / 10;
+      const ans = `${P}W`;
+      const cands = new Set([ans]);
+      [P*2, P/2, P+10, P+20].forEach(x => { if (cands.size < 4 && x > 0) cands.add(`${Math.round(x*10)/10}W`); });
+      return {
+        q: `${V}V の電源につないで ${I}A の電流が流れる電熱線の電力は何Wか？`,
+        note: "※公式：電力(W) ＝ 電圧(V) × 電流(A)",
+        ans, choices: shuffle([...cands]),
+        exp: `① 電力 ＝ 電圧 × 電流<br>② ${V}V × ${I}A ＝ <strong>${ans}</strong>`
+      };
+    }
+  }
+
+  if (chosen === "quake") {
+    const sets = [
+      { d1:40, t1:5, d2:120, t2:15 },
+      { d1:60, t1:8, d2:150, t2:20 },
+      { d1:50, t1:6, d2:100, t2:12 },
+      { d1:45, t1:6, d2:135, t2:18 },
+      { d1:80, t1:10, d2:200, t2:25 }
+    ];
+    const s = sets[Math.floor(Math.random() * sets.length)];
+    const ans = `${s.t2}秒`;
+    const cands = new Set([ans]);
+    [s.t2 - 3, s.t2 + 3, s.t2 + 5, s.t2 - 2, s.t1 * 2].forEach(x => { if (cands.size < 4 && x > 0) cands.add(`${x}秒`); });
+    return {
+      q: `震源からの距離が ${s.d1}km の地点で初期微動継続時間が ${s.t1}秒だった。震源からの距離が ${s.d2}km の地点では初期微動継続時間は何秒か？`,
+      note: "※初期微動継続時間は震源からの距離に比例する。",
+      ans, choices: shuffle([...cands]),
+      exp: `① 距離の比：${s.d2}km ÷ ${s.d1}km ＝ ${s.d2/s.d1}倍<br>② 初期微動継続時間 ＝ ${s.t1}秒 × ${s.d2/s.d1} ＝ <strong>${ans}</strong>`
+    };
+  }
+
+  // pressure or sound
+  if (Math.random() < 0.5) {
+    const pairs = [[10, 0.02, 500], [12, 0.04, 300], [20, 0.05, 400], [15, 0.03, 500], [24, 0.04, 600], [18, 0.02, 900]];
+    const [F, S, P] = pairs[Math.floor(Math.random() * pairs.length)];
+    const ans = `${P}Pa`;
+    const cands = new Set([ans]);
+    [P/2, P*2, P+100, P-100].forEach(x => { if (cands.size < 4 && x > 0) cands.add(`${x}Pa`); });
+    return {
+      q: `底面積 ${S}m² の面に ${F}N の力が垂直にはたらいている。この面が受ける圧力は何Paか？`,
+      note: "※公式：圧力(Pa) ＝ 力(N) ÷ 面積(m²)",
+      ans, choices: shuffle([...cands]),
+      exp: `① 圧力 ＝ 力 ÷ 面積<br>② ${F}N ÷ ${S}m² ＝ <strong>${ans}</strong>`
+    };
+  } else {
+    const sec = [2, 3, 4, 5, 6][Math.floor(Math.random() * 5)];
+    const dist = 340 * sec;
+    const ans = `${dist}m`;
+    const cands = new Set([ans]);
+    [dist - 340, dist + 340, dist / 2, dist + 680].forEach(x => { if (cands.size < 4 && x > 0) cands.add(`${x}m`); });
+    return {
+      q: `花火の光が見えてから ${sec}秒後に音が聞こえた。花火が上がった場所までの距離はおよそ何mか？（音速は340m/sとする）`,
+      note: "※光の伝わる時間は無視できるものとする。",
+      ans, choices: shuffle([...cands]),
+      exp: `① 距離 ＝ 音の速さ × 時間<br>② 340m/s × ${sec}秒 ＝ <strong>${ans}</strong>`
+    };
+  }
+}
+
+function nextCalcQ() {
+  const type = document.getElementById("calc-type").value;
+  const prob = generateCalcProblem(type);
+  document.getElementById("calc-q").textContent = prob.q;
+  document.getElementById("calc-note").textContent = prob.note;
+  document.getElementById("calc-fb").className = "feedback-box";
+
+  const wrap = document.getElementById("calc-choices");
   wrap.innerHTML = "";
-  shuffle([ans, ...wrongs]).forEach((txt, i) => {
+  prob.choices.forEach((txt, i) => {
     const btn = document.createElement("button");
     btn.className = "choice-btn";
     btn.innerHTML = `<span class="choice-num">${i+1}</span><span>${txt}</span>`;
     btn.onclick = () => {
-      const ok = txt === ans; playTone(ok);
+      const ok = txt === prob.ans; playTone(ok);
       wrap.querySelectorAll("button").forEach(b => {
         b.disabled = true;
         const t = b.querySelector("span:last-child").textContent;
-        if (t === ans) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
+        if (t === prob.ans) b.classList.add("correct"); else if (b === btn && !ok) b.classList.add("wrong");
       });
-      const fb = document.getElementById("time-fb");
+      const fb = document.getElementById("calc-fb");
       fb.className = "feedback-box show " + (ok ? "ok" : "ng");
-      const lonDiff = Math.abs(135 - city.lon);
-      fb.innerHTML = `<div style="font-weight:900; margin-bottom:6px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+ans+"」"}</div>
-        <div style="font-size:0.88rem; margin-bottom:10px;">
-          <strong>【途中式】</strong><br>
-          ① 経度の差：|135° − (${city.lon}°)| ＝ ${lonDiff}°<br>
-          ② 時差：${lonDiff}° ÷ 15° ＝ ${Math.abs(diff)}時間（${city.name}は日本より${diff>=0?"進んでいる":"遅れている"}）<br>
-          ③ 時刻：${jpHour}時 ${diff>=0?"+":"−"} ${Math.abs(diff)}時間 ＝ <strong>${ans}</strong>
-        </div>
-        <button class="btn btn-primary btn-sm" onclick="nextTimeQ()">次の時差問題へ →</button>`;
+      fb.innerHTML = `<div style="font-weight:900; margin-bottom:6px;">${ok ? "⭕ 正解！" : "❌ 不正解… 正解は「"+prob.ans+"」"}</div>
+        <div style="font-size:0.88rem; margin-bottom:10px;"><strong>【途中式】</strong><br>${prob.exp}</div>
+        <button class="btn btn-primary btn-sm" onclick="nextCalcQ()">次の計算問題へ →</button>`;
     };
     wrap.appendChild(btn);
   });
@@ -1906,7 +2137,7 @@ function updateFcUnits() {
   const sc = document.getElementById("fc-scope").value;
   const sel = document.getElementById("fc-unit");
   sel.innerHTML = '<option value="all">すべて</option>';
-  const list = ["world","japan","hist"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
+  const list = ["bio","chem","phys","earth"].includes(sc) ? UNITS.filter(u => u.f === sc) : UNITS;
   list.forEach(u => { const o=document.createElement("option"); o.value=u.id; o.textContent=u.name; sel.appendChild(o); });
 }
 function initFlashcards() {
@@ -1915,7 +2146,7 @@ function initFlashcards() {
   fcQueue = QUESTIONS.filter(q => {
     if (sc === "weak" && !state.weak.includes(q.id)) return false;
     if (sc === "unlearned" && isMastered(q.id)) return false;
-    if (["world","japan","hist"].includes(sc) && q.f !== sc) return false;
+    if (["bio","chem","phys","earth"].includes(sc) && q.f !== sc) return false;
     if (un !== "all" && q.u !== un) return false;
     return true;
   });
@@ -1932,7 +2163,13 @@ function renderFc() {
   document.getElementById("fc-empty").style.display = "none";
   document.getElementById("fc-wrap").style.display = "block";
   const q = fcQueue[0];
-  document.getElementById("flashcard").classList.remove("flipped");
+  const card = document.getElementById("flashcard");
+  if (card.classList.contains("flipped")) {
+    card.style.transition = "none";
+    card.classList.remove("flipped");
+    void card.offsetWidth;
+    card.style.transition = "";
+  }
   const b = document.getElementById("fc-badge");
   b.className = "badge " + FIELDS[q.f].badge; b.textContent = FIELDS[q.f].name;
   document.getElementById("fc-term").textContent = q.a;
@@ -1949,14 +2186,14 @@ function answerFc(known) {
     state.weak = state.weak.filter(id => id !== q.id);
   } else {
     if (!state.weak.includes(q.id)) state.weak.push(q.id);
-    fcQueue.push(q); // 後ろへ回す
+    fcQueue.push(q);
   }
   saveState();
   renderFc();
 }
 
 // =========================================================
-// 9. 赤シート・重要比較表・要点まとめ・対比年表・検索
+// 9. 赤シート・重要比較表・要点まとめ・公式集・検索
 // =========================================================
 function toggleRedSheet() {
   const on = document.body.classList.toggle("red-on");
@@ -1971,55 +2208,56 @@ document.addEventListener("click", e => {
 
 function switchStudy(id) {
   document.querySelectorAll("#view-study .sub-tab").forEach(b => b.classList.toggle("active", b.dataset.st === id));
-  ["comp","summary","timeline","search"].forEach(k => document.getElementById("st-"+k).style.display = k===id ? "block" : "none");
+  ["comp","summary","formula","search"].forEach(k => document.getElementById("st-"+k).style.display = k===id ? "block" : "none");
   if (id === "search") runSearch();
 }
 
 function renderComparisons() {
   document.getElementById("st-comp").innerHTML = `
     <div class="card">
-      <div class="section-title">🏛️ 江戸の三大改革 比較表</div>
+      <div class="section-title">🧪 主な気体の発生法・性質・集め方 比較表</div>
       <div class="comp-table-wrap"><table class="comp-table">
-        <tr><th>改革名</th><th>時期・中心人物</th><th>主な政策・特徴</th></tr>
-        <tr><td><span class="red-term">享保の改革</span></td><td>1716年〜 / 8代将軍 <span class="red-term">徳川吉宗</span></td><td>倹約令、新田開発、上げ米の制、<span class="red-term">目安箱</span>、<span class="red-term">公事方御定書</span></td></tr>
-        <tr><td><span class="red-term">寛政の改革</span></td><td>1787年〜 / 老中 <span class="red-term">松平定信</span></td><td>倹約令、<span class="red-term">棄捐令</span>（旗本・御家人の借金帳消し）、囲い米、寛政異学の禁</td></tr>
-        <tr><td><span class="red-term">天保の改革</span></td><td>1841年〜 / 老中 <span class="red-term">水野忠邦</span></td><td>厳しい倹約令、<span class="red-term">株仲間の解散</span>、人返しの法（約2年で失敗）</td></tr>
+        <tr><th>気体（化学式）</th><th>発生方法</th><th>性質・確かめ方</th><th>集め方</th></tr>
+        <tr><td><span class="red-term">酸素 (O₂)</span></td><td>二酸化マンガン＋うすい過酸化水素水</td><td>助燃性（火のついた線香が激しく燃える）</td><td><span class="red-term">水上置換法</span></td></tr>
+        <tr><td><span class="red-term">二酸化炭素 (CO₂)</span></td><td>石灰石＋うすい塩酸</td><td>石灰水を白くにごらせる・弱酸性・空気より重い</td><td><span class="red-term">下方置換法</span>（水上可）</td></tr>
+        <tr><td><span class="red-term">水素 (H₂)</span></td><td>亜鉛・マグネシウム＋うすい塩酸</td><td>最も軽い・火を近づけるとポンと燃えて水ができる</td><td><span class="red-term">水上置換法</span></td></tr>
+        <tr><td><span class="red-term">アンモニア (NH₃)</span></td><td>塩化アンモニウム＋水酸化カルシウム（加熱）</td><td>刺激臭・水に非常に溶けやすい・アルカリ性（赤）</td><td><span class="red-term">上方置換法</span></td></tr>
+        <tr><td><span class="red-term">塩素 (Cl₂)</span></td><td>漂白剤＋酸性洗剤など（有毒）</td><td>黄緑色・刺激臭・漂白・殺菌作用・空気より重い</td><td><span class="red-term">下方置換法</span></td></tr>
       </table></div>
     </div>
     <div class="card">
-      <div class="section-title">🎨 日本の主な文化 比較表（飛鳥〜化政）</div>
+      <div class="section-title">🌋 火成岩の分類 比較表（白っぽい → 黒っぽい）</div>
       <div class="comp-table-wrap"><table class="comp-table">
-        <tr><th>文化名</th><th>時代・特色</th><th>代表作・人物</th></tr>
-        <tr><td><span class="red-term">天平文化</span></td><td>奈良時代 / 唐・シルクロードの影響、国際色豊か</td><td>東大寺大仏、正倉院、唐招提寺（鑑真）、『万葉集』</td></tr>
-        <tr><td><span class="red-term">国風文化</span></td><td>平安中期 / かな文字、日本独自の貴族文化</td><td>『源氏物語』（紫式部）、『枕草子』（清少納言）、平等院鳳凰堂</td></tr>
-        <tr><td><span class="red-term">鎌倉文化</span></td><td>鎌倉時代 / 武士の気風、力強く写実的</td><td>運慶・快慶の金剛力士像、『平家物語』、鎌倉新仏教（法然・親鸞ら）</td></tr>
-        <tr><td><span class="red-term">東山文化</span></td><td>室町後期 / 禅宗・わびさび、現在の和室の原型</td><td>銀閣（慈照寺）、<span class="red-term">書院造</span>、水墨画（雪舟） ※義満のころは金閣の北山文化</td></tr>
-        <tr><td><span class="red-term">桃山文化</span></td><td>安土桃山 / 大名・豪商の豪華で壮大な文化</td><td>姫路城、狩野永徳の障壁画、千利休のわび茶、かぶき踊り</td></tr>
-        <tr><td><span class="red-term">元禄文化</span></td><td>江戸前期 / 上方（京都・大坂）の町人文化</td><td>井原西鶴、近松門左衛門、<span class="red-term">松尾芭蕉</span>『奥の細道』、菱川師宣</td></tr>
-        <tr><td><span class="red-term">化政文化</span></td><td>江戸後期 / 江戸中心の庶民・町人文化</td><td><span class="red-term">葛飾北斎</span>、歌川広重、十返舎一九、国学（本居宣長）・蘭学（杉田玄白）</td></tr>
+        <tr><th>分類・冷え方・組織</th><th>白っぽい（無色鉱物多）</th><th>中間</th><th>黒っぽい（有色鉱物多）</th></tr>
+        <tr><td><span class="red-term">火山岩</span>（地表付近で急冷／<span class="red-term">斑状組織</span>）</td><td><span class="red-term">流紋岩</span></td><td><span class="red-term">安山岩</span></td><td><span class="red-term">玄武岩</span></td></tr>
+        <tr><td><span class="red-term">深成岩</span>（地下深くで徐冷／<span class="red-term">等粒状組織</span>）</td><td><span class="red-term">花こう岩</span></td><td><span class="red-term">閃緑岩</span></td><td><span class="red-term">はんれい岩</span></td></tr>
       </table></div>
     </div>
     <div class="card">
-      <div class="section-title">🌦️ 日本の6つの気候区分 比較表</div>
+      <div class="section-title">🌿 消化液・消化酵素・分解産物 比較表</div>
       <div class="comp-table-wrap"><table class="comp-table">
-        <tr><th>気候区分</th><th>特徴</th></tr>
-        <tr><td><span class="red-term">太平洋の気候</span></td><td>夏は南東季節風で降水量が多く、冬は乾燥して晴天が多い。</td></tr>
-        <tr><td><span class="red-term">日本海の気候</span></td><td>冬に北西季節風が対馬海流の湿気を含み、大雪（降水量多）になる。</td></tr>
-        <tr><td><span class="red-term">瀬戸内の気候</span></td><td>中国山地・四国山地に挟まれ、一年中降水量が少なく温暖。</td></tr>
-        <tr><td><span class="red-term">中央高地の気候</span></td><td>内陸で標高が高く、夏と冬・昼と夜の気温差が大きい。降水量少なめ。</td></tr>
-        <tr><td><span class="red-term">北海道の気候</span></td><td>亜寒帯に属し、梅雨や台風の影響が少なく冬は厳しい寒さ。</td></tr>
-        <tr><td><span class="red-term">南西諸島の気候</span></td><td>一年中温暖で降水量が多く、台風がよく通過する。</td></tr>
+        <tr><th>もとの養分</th><th>はたらく消化液（消化酵素）</th><th>最終的な分解産物</th><th>小腸の吸収先</th></tr>
+        <tr><td>デンプン</td><td>だ液・すい液（<span class="red-term">アミラーゼ</span>）など</td><td><span class="red-term">ブドウ糖</span></td><td>毛細血管</td></tr>
+        <tr><td>タンパク質</td><td>胃液（<span class="red-term">ペプシン</span>）・すい液（トリプシン）</td><td><span class="red-term">アミノ酸</span></td><td>毛細血管</td></tr>
+        <tr><td>脂肪</td><td>胆汁（酵素なし）＋すい液（<span class="red-term">リパーゼ</span>）</td><td><span class="red-term">脂肪酸＋モノグリセリド</span></td><td><span class="red-term">リンパ管</span></td></tr>
       </table></div>
     </div>
     <div class="card">
-      <div class="section-title">🌍 世界の気候帯 比較表</div>
+      <div class="section-title">⚡ 直列回路 vs 並列回路 比較表</div>
       <div class="comp-table-wrap"><table class="comp-table">
-        <tr><th>気候帯</th><th>主な気候区分と特徴</th></tr>
-        <tr><td><span class="red-term">熱帯</span></td><td>熱帯雨林気候（一年中高温多雨・スコール）／サバナ気候（雨季と乾季）</td></tr>
-        <tr><td><span class="red-term">乾燥帯</span></td><td>砂漠気候（ほとんど雨なし）／ステップ気候（短い草・遊牧）</td></tr>
-        <tr><td><span class="red-term">温帯</span></td><td>地中海性気候（夏乾燥・冬雨）／西岸海洋性気候（暖流と偏西風で冬温暖）／温暖湿潤気候</td></tr>
-        <tr><td><span class="red-term">冷帯（亜寒帯）</span></td><td>冬は長く厳しい寒さ、夏は短い。針葉樹林の<span class="red-term">タイガ</span>が広がる。</td></tr>
-        <tr><td><span class="red-term">寒帯</span></td><td>ツンドラ気候（夏だけコケ・永久凍土）／氷雪気候（一年中氷雪）</td></tr>
+        <tr><th>項目</th><th>直列回路</th><th>並列回路</th></tr>
+        <tr><td>電流 (I)</td><td><span class="red-term">どこでも同じ</span>（I ＝ I₁ ＝ I₂）</td><td>各枝の和（I ＝ I₁ ＋ I₂）</td></tr>
+        <tr><td>電圧 (V)</td><td>各部分の和（V ＝ V₁ ＋ V₂）</td><td><span class="red-term">どこでも同じ</span>（V ＝ V₁ ＝ V₂）</td></tr>
+        <tr><td>全体の抵抗 (R)</td><td>和（<span class="red-term">R ＝ R₁ ＋ R₂</span>）※大きくなる</td><td>逆数の和（<span class="red-term">1/R ＝ 1/R₁ ＋ 1/R₂</span>）※小さくなる</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="section-title">🌦️ 温暖前線 vs 寒冷前線 比較表</div>
+      <div class="comp-table-wrap"><table class="comp-table">
+        <tr><th>項目</th><th>温暖前線</th><th>寒冷前線</th></tr>
+        <tr><td>雲の種類</td><td><span class="red-term">乱層雲</span>など（うすく広く広がる）</td><td><span class="red-term">積乱雲</span>など（縦に厚く発達）</td></tr>
+        <tr><td>雨の降り方</td><td>広い範囲に長時間・おだやかな雨</td><td>せまい範囲に短時間・強い雨</td></tr>
+        <tr><td>通過後の変化</td><td>気温が<span class="red-term">上がり</span>、南よりの風に変わる</td><td>気温が<span class="red-term">急に下がり</span>、北よりの風に変わる</td></tr>
       </table></div>
     </div>`;
 }
@@ -2038,14 +2276,14 @@ function renderSummary() {
   }).join("");
 }
 
-function renderTimeline() {
-  const era = document.getElementById("tl-era-filter").value;
-  const list = era === "all" ? TIMELINE_DATA : TIMELINE_DATA.filter(t => t.era === era);
-  document.getElementById("tl-body").innerHTML = list.map(t => `
-    <div class="tl-grid">
-      <div><strong>${t.label}</strong> <span class="badge badge-hist">${t.era}</span></div>
-      <div>${t.jp}</div>
-      <div style="color:var(--text-muted);">${t.world}</div>
+function renderFormulas() {
+  const f = document.getElementById("fm-filter").value;
+  const list = f === "all" ? FORMULA_DATA : FORMULA_DATA.filter(x => x.f === f);
+  document.getElementById("fm-body").innerHTML = list.map(x => `
+    <div class="formula-grid">
+      <div><strong>${x.name}</strong> <span class="badge ${FIELDS[x.f].badge}">${FIELDS[x.f].name}</span></div>
+      <div class="formula-eq">${x.eq}</div>
+      <div style="color:var(--text-muted);">${x.note}</div>
     </div>
   `).join("");
 }
@@ -2065,7 +2303,7 @@ function runSearch() {
       </div>
       <div style="font-weight:700; font-size:0.88rem; margin-bottom:4px;">${q.q}</div>
       <div style="font-size:0.84rem; color:var(--text-muted); margin-bottom:8px;">${q.e}</div>
-      <input type="text" placeholder="📝 マイメモを入力（自動保存）" value="${(state.memos[q.id]||"").replace(/"/g,'&quot;')}"
+      <input type="text" placeholder="📝 マイメモを入力（自動保存）" value="${escHtml(state.memos[q.id]||"")}"
         style="font-size:0.82rem; padding:6px 10px;" oninput="saveMemoById(${q.id}, this.value)">
     </div>
   `).join("");
@@ -2078,13 +2316,19 @@ function saveMemoById(id, val) {
 // =========================================================
 // 10. キーボードショートカット
 // =========================================================
+document.querySelectorAll(".modal-overlay").forEach(ov => {
+  ov.addEventListener("click", e => { if (e.target === ov) ov.classList.remove("show"); });
+});
 document.addEventListener("keydown", e => {
+  if (e.isComposing || e.keyCode === 229) return;
+  if (e.key === "Escape") {
+    document.querySelectorAll(".modal-overlay.show").forEach(ov => ov.classList.remove("show"));
+    return;
+  }
   const tag = document.activeElement.tagName;
-  // 暗記カード Space反転
   if (document.getElementById("view-cards").classList.contains("active") && e.code === "Space" && tag !== "INPUT") {
     e.preventDefault(); flipFc(); return;
   }
-  // クイズプレイ中
   if (document.getElementById("view-quiz").classList.contains("active") && document.getElementById("quiz-play").style.display === "block") {
     if (!qAnswered && (quizMode === "choice" || quizMode === "exam") && ["1","2","3","4"].includes(e.key)) {
       const btns = document.querySelectorAll("#qp-choices .choice-btn");
@@ -2107,14 +2351,14 @@ window.onload = function() {
   updateQuizUnitSelect();
   updateFcUnits();
   renderHome();
-  nextPrefQ();
-  nextMapQ();
-  renderMapCatalog();
-  newSortQuestion();
-  nextTimeQ();
+  nextChemQ();
+  nextSymQ();
+  renderSymCatalog();
+  newExpQuestion();
+  nextCalcQ();
   renderComparisons();
   renderSummary();
-  renderTimeline();
+  renderFormulas();
 };
 </script>
 </body>
